@@ -1,0 +1,31 @@
+{
+ "images": {
+  "copied": 562,
+  "skipped": 363,
+  "old": 196,
+  "missing": [],
+  "game": [],
+  "junkRemoved": 0
+ },
+ "texts": {
+  "sources": {
+   "page": 732
+  },
+  "snapshotFix": 0,
+  "offPageFix": 0
+ },
+ "counts": {
+  "pageCards": 732,
+  "staying": 217,
+  "timewarp": 230,
+  "buddy": 114,
+  "overrides": 384,
+  "changed": 79,
+  "removed": 166,
+  "snapshotCards": 881,
+  "missingV1": [],
+  "excelRows": 942,
+  "excelFilesOnDisk": 942
+ },
+ "notes": []
+}

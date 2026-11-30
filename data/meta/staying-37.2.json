@@ -1,0 +1,2951 @@
+{
+ "patch": "37.2",
+ "count": 217,
+ "source": "https://hsbg.cards/zh-cn/patch-notes/37.2",
+ "cards": [
+  {
+   "id": 119996,
+   "name": "夺金健将",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "圣盾。本随从始终为金色，但不会获取三连奖励。",
+   "textHtml": "<b>圣盾</b>。本随从始终为金色，但不会获取三连奖励。",
+   "keywords": [
+    "Divine Shield"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 110101,
+   "name": "拔线机",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "圣盾。亡语：召唤一个1/1的微型机器人。",
+   "textHtml": "<b>圣盾</b>。<b>亡语：</b>召唤一个1/1的微型机器人。",
+   "keywords": [
+    "Divine Shield",
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 64054,
+   "name": "爆裂飓风",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "圣盾，风怒",
+   "textHtml": "<b>圣盾，风怒</b>",
+   "keywords": [
+    "Divine Shield",
+    "Windfury"
+   ],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 116734,
+   "name": "沙丘土著",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "战吼：使酒馆中的元素在本局对战中获得+1/+1。",
+   "textHtml": "<b>战吼：</b>使酒馆中的元素在本局对战中获得+1/+1。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 120677,
+   "name": "好斗的斥候",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "战斗开始时：如果本随从在你的手牌中，召唤一个它的复制。",
+   "textHtml": "<b>战斗开始时：</b>如果本随从在你的手牌中，召唤一个它的复制。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104551,
+   "name": "无害的骨颅",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "亡语：召唤两个1/1的骷髅。",
+   "textHtml": "<b>亡语：</b>召唤两个1/1的骷髅。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 131718,
+   "name": "欢悦",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "战吼：使你的神明获得+2/+1。",
+   "textHtml": "<b>战吼：</b>使你的<b>神明</b>获得+2/+1。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 98582,
+   "name": "催眠机器人",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "磁力\n在你的回合结束时，获得+1生命值。",
+   "textHtml": "<b>磁力</b>\n在你的回合结束时，获得+1生命值。",
+   "keywords": [
+    "End of Turn",
+    "Magnetic"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117553,
+   "name": "厄运先知",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "战吼：你购买的下一张酒馆法术牌消耗的铸币减少（1）枚。",
+   "textHtml": "<b>战吼：</b>你购买的下一张酒馆法术牌消耗的铸币减少（1）枚。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Demon",
+    "Naga"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 105251,
+   "name": "过路旅客",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "每回合中你的队伍第一次传递时，获得+1/+2。",
+   "textHtml": "每回合中你的队伍第一次<b>传递</b>时，获得+1/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 70143,
+   "name": "剃刀沼泽地卜师",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "战吼：获取2张\n鲜血宝石。",
+   "textHtml": "<b>战吼：</b>获取2张\n<b>鲜血宝石</b>。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 95246,
+   "name": "复活的骑兵",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "嘲讽，复生",
+   "textHtml": "<b>嘲讽</b>，<b>复生</b>",
+   "keywords": [
+    "Taunt",
+    "Reborn"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122568,
+   "name": "獠牙露营者",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "进击：本随从对自身使用一张鲜血宝石。",
+   "textHtml": "<b>进击：</b>本随从对自身使用一张<b>鲜血宝石</b>。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 59670,
+   "name": "愤怒编织者",
+   "cardType": "minion",
+   "tier": 1,
+   "text": "在你使用一张恶魔牌后，对你的英雄造成1点伤害并获得+2/+2。",
+   "textHtml": "在你使用一张恶魔牌后，对你的英雄造成1点伤害并获得+2/+2。",
+   "keywords": [],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122864,
+   "name": "新生幼苗",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "发现一个等级1的随从。",
+   "textHtml": "<b>发现</b>一个等级1的随从。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104502,
+   "name": "附魔链索",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "随机偷取酒馆中的一个随从。",
+   "textHtml": "随机偷取酒馆中的一个随从。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 103791,
+   "name": "强固",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "使一个随从获得+3生命值和\n嘲讽。",
+   "textHtml": "使一个随从获得+3生命值和\n<b>嘲讽</b>。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 103793,
+   "name": "招募新人",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "随机获取一张等级1的随从牌。",
+   "textHtml": "随机获取一张等级1的随从牌。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104436,
+   "name": "酒馆币",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "获得1枚铸币。",
+   "textHtml": "获得1枚铸币。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105752,
+   "name": "香蕉果盘",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "使一个随从获得+2/+2。",
+   "textHtml": "使一个随从获得+2/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105903,
+   "name": "意外之果",
+   "cardType": "spell",
+   "tier": 1,
+   "text": "使酒馆中的随从获得+1/+2。",
+   "textHtml": "使酒馆中的随从获得+1/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 132756,
+   "name": "锈水爆破手",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "战吼：获取一张上锁宝箱。如果你已有宝箱，改为使其提前1回合打开。",
+   "textHtml": "<b>战吼：</b>获取一张上锁宝箱。如果你已有宝箱，改为使其提前1回合打开。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 131696,
+   "name": "蚀脑怪",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "发动（0）：弃掉一张牌以使你的神明获得+2/+2。",
+   "textHtml": "<b>发动（0）：</b>弃掉一张牌以使你的<b>神明</b>获得+2/+2。",
+   "keywords": [
+    "Activate"
+   ],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 133434,
+   "name": "迷诱咒术师",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "发动（2）：偷取酒馆中攻击力最高的\n随从牌。",
+   "textHtml": "<b>发动（2）：</b>偷取酒馆中攻击力最高的\n随从牌。",
+   "keywords": [
+    "Activate"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 100026,
+   "name": "电音合成师",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "战吼，战斗开始时：使你的其他龙获得+1/+1。",
+   "textHtml": "<b>战吼，战斗开始时：</b>使你的其他龙获得+1/+1。",
+   "keywords": [
+    "Battlecry",
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 116736,
+   "name": "火焰投球手",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "当你出售本随从时，使你的随从获得+1攻击力。提升你此后投球手的效果。",
+   "textHtml": "当你出售本随从时，使你的随从获得+1攻击力。提升你此后投球手的效果。",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132802,
+   "name": "鱼饵",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "本随从无法获得属性值。亡语：使击杀本随从的随从获得+5/+5。",
+   "textHtml": "<i>本随从无法获得属性值</i>。<b>亡语：</b>使击杀本随从的随从获得+5/+5。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104538,
+   "name": "热心的沙龙酒保",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "战吼：你的队友获取一张酒馆币。",
+   "textHtml": "<b>战吼：</b>你的队友获取一张酒馆币。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 117326,
+   "name": "聚积风暴",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "当你出售\n本随从时，你的队友会获得1枚铸币。（每回合都会提升！）",
+   "textHtml": "当你出售\n本随从时，你的队友会获得1枚铸币。<i>（每回合都会提升！）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104957,
+   "name": "大方的地卜师",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "亡语：\n你和你的队友各获取一张鲜血宝石。",
+   "textHtml": "<b>亡语：</b>\n你和你的队友各获取一张<b>鲜血宝石</b>。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 98939,
+   "name": "哼鸣蜂鸟",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "战斗开始时：在本场战斗的剩余时间内，你的野兽拥有+1攻击力。",
+   "textHtml": "<b>战斗开始时：</b>在本场战斗的剩余时间内，你的野兽拥有+1攻击力。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 130075,
+   "name": "实验室助理",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "战吼：在你的下3次刷新中各添加一个恶魔饲料。",
+   "textHtml": "<b>战吼：</b>在你的下3次<b>刷新</b>中各添加一个恶魔<b>饲料</b>。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 115678,
+   "name": "机械侏儒解译者",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "每当你使用或磁力吸附一个机械时，使其获得+3/+1。",
+   "textHtml": "每当你使用或<b>磁力吸附</b>一个机械时，使其获得+3/+1。",
+   "keywords": [],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 95267,
+   "name": "死亡群居蛛魔",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "战吼：在本局对战中，你的亡灵拥有+1攻击力（无论它们在哪）。",
+   "textHtml": "<b>战吼：</b>在本局对战中，你的亡灵拥有+1攻击力<i>（无论它们在哪）</i>。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 97604,
+   "name": "耐心的侦查员",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "当你出售本随从时，发现一个等级1的随从。（每回合都会提升！）",
+   "textHtml": "当你出售本随从时，<b>发现</b>一个等级1的随从。<i>（每回合都会提升！）</i>",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 70157,
+   "name": "路霸野猪人",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "进击：获取一张\n鲜血宝石。",
+   "textHtml": "<b>进击：</b>获取一张\n<b>鲜血宝石</b>。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 95280,
+   "name": "血色骷髅",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "复生。亡语：使一个友方亡灵获得+1/+2。",
+   "textHtml": "<b>复生</b>。<b>亡语：</b>使一个友方亡灵获得+1/+2。",
+   "keywords": [
+    "Deathrattle",
+    "Reborn"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 64038,
+   "name": "商贩元素",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "当你出售\n本随从时，获取一张3/3的元素牌。",
+   "textHtml": "当你出售\n本随从时，获取一张3/3的元素牌。",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117667,
+   "name": "冰雪投球手",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "当你出售本随从时，使你的随从获得+1生命值。提升你此后投球手的效果。",
+   "textHtml": "当你出售本随从时，使你的随从获得+1生命值。提升你此后投球手的效果。",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 100949,
+   "name": "灵魂回溯者",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "在你的英雄\n受到伤害后，回溯该伤害并使本随从获得\n+2生命值。",
+   "textHtml": "在你的英雄\n受到伤害后，回溯该伤害并使本随从获得\n+2生命值。",
+   "keywords": [],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 87060,
+   "name": "塔德",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "当你出售本随从时，随机获取一张鱼人牌。",
+   "textHtml": "当你出售本随从时，随机获取一张鱼人牌。",
+   "keywords": [],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 72062,
+   "name": "泰蕾苟萨",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "本随从可永久保留战斗阶段获得的额外关键词和属性值。",
+   "textHtml": "本随从可永久保留战斗阶段获得的<b><b>额外关键词</b></b>和属性值。",
+   "keywords": [],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 109879,
+   "name": "巨饿冬鳍鱼人",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "嘲讽。每当本随从受到伤害，使你手牌中的一张随从牌获得+2/+1。",
+   "textHtml": "<b>嘲讽</b>。每当本随从受到伤害，使你手牌中的一张随从牌获得+2/+1。",
+   "keywords": [
+    "Taunt"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 103619,
+   "name": "远行者周卓",
+   "cardType": "minion",
+   "tier": 2,
+   "text": "每回合中有一次免费传递。（还剩1次！）",
+   "textHtml": "每回合中有一次免费<b>传递</b>。<i>（还剩1次！）</i>",
+   "keywords": [
+    "Pass"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105664,
+   "name": "主厨甄选",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "选择一个随从。获取相同类型的另一张随从牌。",
+   "textHtml": "选择一个随从。获取相同类型的另一张随从牌。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104559,
+   "name": "拼命发掘",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "获得1枚铸币。购买本牌会消耗生命值，而非铸币。",
+   "textHtml": "获得1枚铸币。购买本牌会消耗生命值，而非铸币。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104446,
+   "name": "快速浏览",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "获得2次免费的刷新。",
+   "textHtml": "获得2次免费的<b>刷新</b>。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 131152,
+   "name": "暴风城之力",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "随机使四个友方随从获得+1/+2。",
+   "textHtml": "随机使四个友方随从获得+1/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 127288,
+   "name": "搜寻时光",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "发现一张你当前等级的随从牌，将其锁入你的手牌1个\n回合。",
+   "textHtml": "<b>发现</b>一张你当前等级的随从牌，将其锁入你的手牌1个\n回合。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104029,
+   "name": "钻探原油",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "你的铸币上限提高1枚。",
+   "textHtml": "你的铸币上限提高1枚。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 133369,
+   "name": "赢家的面包",
+   "cardType": "spell",
+   "tier": 2,
+   "text": "使一个随从获得+2/+3。如果你赢得了下一场战斗，在你的下个回合开始时再使其获得+4/+6。",
+   "textHtml": "使一个随从获得+2/+3。如果你赢得了下一场战斗，在你的下个回合开始时再使其获得+4/+6。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 132213,
+   "name": "深渊使者",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "发动（0）：弃一张牌以随机获取一张酒馆法术牌。",
+   "textHtml": "<b>发动（0）：</b>弃一张牌以随机获取一张酒馆法术牌。",
+   "keywords": [
+    "Activate"
+   ],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 98576,
+   "name": "手风琴机器人",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "磁力。在你的回合开始时，获得1枚铸币。",
+   "textHtml": "<b>磁力</b>。在你的回合开始时，获得1枚铸币。",
+   "keywords": [
+    "Start of Turn",
+    "Magnetic"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 95006,
+   "name": "琥珀卫士",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "嘲讽。战斗开始时：使另一条友方的龙获得+2/+2和圣盾。",
+   "textHtml": "<b>嘲讽</b>。<b>战斗开始时：</b>使另一条友方的龙获得+2/+2和<b>圣盾</b>。",
+   "keywords": [
+    "Taunt",
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122674,
+   "name": "蓝色雏龙",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "进击：在本局对战中，你的酒馆法术使随从额外获得+1\n生命值。",
+   "textHtml": "<b>进击：</b>在本局对战中，你的酒馆法术使随从额外获得+1\n生命值。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 123637,
+   "name": "底栖饲育者",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在你的回合结束时，你和你的队友各随机获取一张等级1的牌。",
+   "textHtml": "在你的回合结束时，你和你的队友各随机获取一张等级1的牌。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 65031,
+   "name": "致命的孢子",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "烈毒",
+   "textHtml": "<b>烈毒</b>",
+   "keywords": [
+    "Venomous"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104610,
+   "name": "变装盗墓贼",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "战吼：消灭一个友方亡灵以获取一张它的原始版复制。",
+   "textHtml": "<b>战吼：</b>消灭一个友方亡灵以获取一张它的原始版复制。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104545,
+   "name": "护雏的龙希尔",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在你的回合结束时，使你的队友的随从获得+1攻击力。",
+   "textHtml": "在你的回合结束时，使你的队友的随从获得+1攻击力。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 113154,
+   "name": "无畏的食客",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "抉择：在本局对战中，你的鲜血宝石使随从额外获得+1/+1；或者获取4张鲜血宝石。",
+   "textHtml": "<b>抉择：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+1/+1；或者获取4张<b>鲜血宝石</b>。",
+   "keywords": [
+    "Choose One"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 95265,
+   "name": "断手被遗忘者",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "亡语：召唤一只2/1并具有复生的手。",
+   "textHtml": "<b>亡语：</b>召唤一只2/1并具有<b>复生</b>的手。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 103666,
+   "name": "钢铁场地管理员",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "战吼：获取2张强固。",
+   "textHtml": "<b>战吼：</b>获取2张强固。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105435,
+   "name": "跳跳娃娃",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在本随从第一次被出售后，传递本随从。",
+   "textHtml": "在本随从第一次被出售后，<b>传递</b>本随从。",
+   "keywords": [
+    "Pass"
+   ],
+   "minionTypes": [
+    "All"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132758,
+   "name": "铐住的哗变者",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "亡语：获取一张上锁宝箱。如果你已有宝箱，改为使其提前1回合打开。",
+   "textHtml": "<b>亡语：</b>获取一张上锁宝箱。如果你已有宝箱，改为使其提前1回合打开。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 99199,
+   "name": "舞蹈王子玛克扎尔",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "每回合中，有两次刷新会消耗生命值，而非铸币。（还剩2次！）",
+   "textHtml": "每回合中，有两次<b>刷新</b>会消耗生命值，而非铸币。<i>（还剩2次！）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104764,
+   "name": "重伤的强盗",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "发动（0）：弃掉一张牌以获取3张鲜血宝石。",
+   "textHtml": "<b>发动（0）：</b>弃掉一张牌以获取3张<b><b>鲜血宝石</b>。</b>",
+   "keywords": [
+    "Activate"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 108992,
+   "name": "木乃伊工匠",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "亡语：使一个不同的友方亡灵获得复生。",
+   "textHtml": "<b>亡语：</b>使一个不同的友方亡灵获得<b>复生</b>。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 105799,
+   "name": "兽人指挥",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "战吼：使一个随从获得+2/+2（在本局对战中，你的队伍每使用过一张兽人指挥都会提升）。",
+   "textHtml": "<b>战吼：</b>使一个随从获得+2/+2<i>（在本局对战中，你的队伍每使用过一张兽人指挥都会提升）</i>。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105714,
+   "name": "打劫共犯",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在你的回合开始时，你和你的队友各获得1枚铸币。",
+   "textHtml": "在你的回合开始时，你和你的队友各获得1枚铸币。",
+   "keywords": [
+    "Start of Turn"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 112364,
+   "name": "义肢假手",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "磁力。复生\n可以磁力吸附在机械或亡灵上。",
+   "textHtml": "<b>磁力</b>。<b>复生</b>\n可以<b>磁力吸附</b>在机械或亡灵上。",
+   "keywords": [
+    "Reborn",
+    "Magnetic"
+   ],
+   "minionTypes": [
+    "Undead",
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 105646,
+   "name": "滩涂跳跳鱼",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在本随从被传递后，获得+4/+4。",
+   "textHtml": "在本随从被<b>传递</b>后，获得+4/+4。",
+   "keywords": [],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 108909,
+   "name": "机变甲虫",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "抉择：使一只野兽获得+1/+1和复生；或者+4攻击力和风怒。",
+   "textHtml": "<b>抉择：</b>使一只野兽获得+1/+1和<b>复生</b>；或者+4攻击力和<b>风怒</b>。",
+   "keywords": [
+    "Choose One"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 103676,
+   "name": "时空船长钩尾",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "每当你施放一个酒馆法术，使你的随从获得+1攻击力。",
+   "textHtml": "每当你施放一个酒馆法术，使你的随从获得+1攻击力。",
+   "keywords": [],
+   "minionTypes": [
+    "Dragon",
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132897,
+   "name": "受困的钟舌恶魔",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "亡语：在你的下3次刷新中各添加一个恶魔饲料。",
+   "textHtml": "<b>亡语：</b>在你的下3次<b>刷新</b>中各添加一个恶魔<b>饲料</b>。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 134693,
+   "name": "虚空祭神复制师",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在你弃掉一张牌后，传递一张该牌的原始版复制。（每回合一次。）",
+   "textHtml": "在你弃掉一张牌后，<b>传递</b>一张该牌的原始版复制。<i>（每回合一次。）</i>",
+   "keywords": [
+    "Pass"
+   ],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126169,
+   "name": "幼体水波",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "亡语：在本局对战中，在酒馆刷新后，使酒馆中一个随机随从获得+4/+4。",
+   "textHtml": "<b>亡语：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+4/+4。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117353,
+   "name": "摩托水手",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "亡语：你的队伍升级酒馆所需的铸币减少（1）枚。",
+   "textHtml": "<b>亡语：</b>你的队伍升级酒馆所需的铸币减少（1）枚。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 64189,
+   "name": "野火元素",
+   "cardType": "minion",
+   "tier": 3,
+   "text": "在本随从攻击并消灭一个随从后，对一个相邻的敌人造成超过目标生命值的伤害。",
+   "textHtml": "在本随从攻击并消灭一个随从后，对一个相邻的敌人造成超过目标生命值的伤害。",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 103779,
+   "name": "慎重投资",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "下回合获得2枚铸币。",
+   "textHtml": "下回合获得2枚铸币。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 122185,
+   "name": "友方悬赏令",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "随机获取一张你的多数随从的类型的随从牌。",
+   "textHtml": "随机获取一张你的多数随从的类型的随从牌。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 122182,
+   "name": "生命悬赏令",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使四个友方随从获得+4生命值。",
+   "textHtml": "使四个友方随从获得+4生命值。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 122183,
+   "name": "敌对悬赏令",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使四个友方随从获得+4攻击力。",
+   "textHtml": "使四个友方随从获得+4攻击力。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105267,
+   "name": "自负",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "如果你在你下一场战斗中获胜，获得3枚铸币。如果平局，获得1枚。",
+   "textHtml": "如果你在你下一场战斗中获胜，获得3枚铸币。如果平局，获得1枚。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105669,
+   "name": "位面望远镜",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "发现一个你的多数随从的类型的随从。",
+   "textHtml": "<b>发现</b>一个你的多数随从的类型的随从。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 119470,
+   "name": "泉水传送",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "传递酒馆里的一个随从。",
+   "textHtml": "<b>传递</b>酒馆里的一个随从。",
+   "keywords": [
+    "Pass"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 133711,
+   "name": "维修作业",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使一个随从获得+4/+8。",
+   "textHtml": "使一个随从获得+4/+8。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 113901,
+   "name": "稳健异变",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "选择一个随从，随机将其变形成为高一级的随从并保留其属性值。",
+   "textHtml": "选择一个随从，随机将其变形成为高一级的随从并保留其属性值。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 120940,
+   "name": "海鲜乱炖",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使一个随从获得+1/+1。你的战队中每有一个不同的额外关键词，重复一次。",
+   "textHtml": "使一个随从获得+1/+1。你的战队中每有一个不同的<b>额外关键词</b>，重复一次。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 122184,
+   "name": "谋私悬赏令",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使你最左边的随从获得+6/+6。",
+   "textHtml": "使你最左边的随从获得+6/+6。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 109230,
+   "name": "闪亮的戒指",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使你的随从获得+1/+1。",
+   "textHtml": "使你的随从获得+1/+1。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105276,
+   "name": "富足之杖",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使酒馆中的随从在本局对战中获得+2/+2。",
+   "textHtml": "使酒馆中的随从在本局对战中获得+2/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 117573,
+   "name": "时间管理",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "抉择：使你的随从获得+2/+2；或者在你的下个回合开始时，使你的随从获得+2/+2，触发两次。",
+   "textHtml": "<b>抉择：</b>使你的随从获得+2/+2；或者在你的下个回合开始时，使你的随从获得+2/+2，触发两次。",
+   "keywords": [
+    "Choose One"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105667,
+   "name": "搞怪裤",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "使一个随从获得+1/+2和嘲讽。如果它已经拥有嘲讽，则移除。",
+   "textHtml": "使一个随从获得+1/+2和<b>嘲讽</b>。如果它已经拥有<b>嘲讽</b>，则移除。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 122186,
+   "name": "财富悬赏令",
+   "cardType": "spell",
+   "tier": 3,
+   "text": "获得2枚铸币。",
+   "textHtml": "获得2枚铸币。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 121687,
+   "name": "灰烬腐蚀者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "在你的英雄受到伤害后，回溯该伤害并使酒馆中的随从在本回合中获得+1/+2。",
+   "textHtml": "在你的英雄受到伤害后，回溯该伤害并使酒馆中的随从在本回合中获得+1/+2。",
+   "keywords": [],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 98824,
+   "name": "香蕉猛猿",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "在战斗中，在你召唤一只野兽后，使其攻击力翻倍。",
+   "textHtml": "在战斗中，在你召唤一只野兽后，使其攻击力翻倍。",
+   "keywords": [],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122179,
+   "name": "顶尖大盗",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "进击：随机获取一张悬赏令。",
+   "textHtml": "<b>进击：</b>随机获取一张<b>悬赏令</b>。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 99035,
+   "name": "刀剑收藏家",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "同时对其攻击目标相邻的敌人造成伤害。",
+   "textHtml": "同时对其攻击目标相邻的敌人造成伤害。",
+   "keywords": [],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 70173,
+   "name": "狂棍野猪人",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "风怒。进击：本随从对你的所有其他随从各使用一张鲜血宝石。",
+   "textHtml": "<b>风怒</b>。<b>进击：</b>本随从对你的所有其他随从各使用一张<b>鲜血宝石</b>。",
+   "keywords": [
+    "Windfury",
+    "Rally"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 133703,
+   "name": "砰砰箱",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "嘲讽。战斗开始时：对所有其他随从造成3点伤害。",
+   "textHtml": "<b>嘲讽</b>。<b>战斗开始时：</b>对所有其他随从造成3点伤害。",
+   "keywords": [
+    "Taunt",
+    "Start of Combat"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 98509,
+   "name": "裁脍鱼人",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "当本牌在你手牌中时，在你使用一张鱼人牌后，获得+6/+6。",
+   "textHtml": "当本牌在你手牌中时，在你使用一张鱼人牌后，获得+6/+6。",
+   "keywords": [],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126816,
+   "name": "转运构筑机",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "亡语：随机获取一张磁力扩音机。",
+   "textHtml": "<b>亡语：</b>随机获取一张<b>磁力</b>扩音机。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 131710,
+   "name": "克熙尔割喉者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "每当你弃掉一张牌，使本随从和你的神明获得+4/+4。",
+   "textHtml": "每当你弃掉一张牌，使本随从和你的<b>神明</b>获得+4/+4。",
+   "keywords": [],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126175,
+   "name": "爆焰灯神",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战吼：在本局对战中，在酒馆刷新后，使酒馆中一个随机随从获得+10/+10。",
+   "textHtml": "<b>战吼：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+10/+10。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 130796,
+   "name": "附魔哨卫",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "磁力。你的酒馆法术使随从额外获得+1/+1。",
+   "textHtml": "<b>磁力</b>。你的酒馆法术使随从额外获得+1/+1。",
+   "keywords": [
+    "Aura",
+    "Magnetic"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132182,
+   "name": "无面行动者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "当你出售本随从时，随机获取2张畸变怪。当你使用其中一张时，弃掉另一张。",
+   "textHtml": "当你出售本随从时，随机获取2张畸变怪。当你使用其中一张时，弃掉另一张。",
+   "keywords": [],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104593,
+   "name": "活泼的淡水元素",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "亡语：你和你的队友各获得两次免费的刷新。",
+   "textHtml": "<b>亡语：</b>你和你的队友各获得两次免费的<b>刷新</b>。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126924,
+   "name": "魔焰执行者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "在你的回合结束时，吞食酒馆中生命值最高的随从以获得其\n属性值。",
+   "textHtml": "在你的回合结束时，吞食酒馆中生命值最高的随从以获得其\n属性值。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Elemental",
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104766,
+   "name": "地卜大师鲁古格",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "圣盾。每当一张鲜血宝石被用于本随从时，本随从对一个不同的友方随从使用一张鲜血宝石。",
+   "textHtml": "<b>圣盾</b>。每当一张<b>鲜血宝石</b>被用于本随从时，本随从对一个不同的友方随从使用一张<b>鲜血宝石</b>。",
+   "keywords": [
+    "Divine Shield"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 120689,
+   "name": "戈姆蛴食客",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "嘲讽。战吼，亡语：获取一张海鲜乱炖。",
+   "textHtml": "<b>嘲讽</b>。<b>战吼，亡语：</b>获取一张海鲜乱炖。",
+   "keywords": [
+    "Taunt",
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104959,
+   "name": "墓后解说员",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "复仇（3）：你的队友获取一张其多数随从的类型的随从牌。",
+   "textHtml": "<b>复仇（3）：</b>你的队友获取一张其多数随从的类型的随从牌。",
+   "keywords": [
+    "Avenge"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 98889,
+   "name": "火药运输工",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "每当你花掉5枚铸币，使你的海盗获得+3/+1。（还剩5枚！）",
+   "textHtml": "每当你花掉5枚铸币，使你的海盗获得+3/+1。<i>（还剩5枚！）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132800,
+   "name": "猎头狮鹫",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "进击：随机获取一张野兽牌。",
+   "textHtml": "<b>进击：</b>随机获取一张野兽牌。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126966,
+   "name": "英勇的逆袭者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "潜行。进击：获得目标的攻击力。",
+   "textHtml": "<b>潜行</b>。<b>进击：</b>获得目标的攻击力。",
+   "keywords": [
+    "Stealth",
+    "Rally"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 132899,
+   "name": "鬼影幻术师",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "亡语：获取一张理性癫狂。",
+   "textHtml": "<b>亡语：</b>获取一张理性癫狂。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 99232,
+   "name": "奇瑰打击乐手",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战吼：\n发现一张恶魔牌，对你的英雄造成等同于其等级的伤害。",
+   "textHtml": "<b><b>战吼：\n</b>发现</b>一张恶魔牌，对你的英雄造成等同于其等级的伤害。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 99011,
+   "name": "苦情民谣歌手",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战吼：使一个海盗获得+2生命值。（在本回合中你每花费一枚铸币都会提升！）",
+   "textHtml": "<b>战吼：</b>使一个海盗获得+2生命值。<i>（在本回合中你每花费一枚铸币都会提升！）</i>",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117336,
+   "name": "螳螂妖国王",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "在你的队伍传递后，\n直到下个回合，随机从烈毒，嘲讽或圣盾中获得一种。",
+   "textHtml": "在你的队伍<b>传递</b>后，\n直到下个回合，随机从<b>烈毒</b>，<b>嘲讽</b>或<b>圣盾</b>中获得一种。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 121508,
+   "name": "噬渊施法者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战吼：消灭一个\n友方亡灵以发现一张亡灵牌。",
+   "textHtml": "<b>战吼：</b>消灭一个\n友方亡灵以<b>发现</b>一张亡灵牌。",
+   "keywords": [
+    "Battlecry",
+    "Discover"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132215,
+   "name": "摧心招募者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "发动（0）：弃一张牌以随机获取一张畸变怪。",
+   "textHtml": "<b>发动（0）：</b>弃一张牌以随机获取一张畸变怪。",
+   "keywords": [
+    "Activate"
+   ],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104550,
+   "name": "镜中鬼怪",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "当你购买或发现本随从时，获取一张额外复制并传递。",
+   "textHtml": "当你购买或<b>发现</b>本随从时，获取一张额外复制并<b>传递</b>。",
+   "keywords": [
+    "Discover",
+    "Pass"
+   ],
+   "minionTypes": [
+    "All"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 108463,
+   "name": "执念诗心龙",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "圣盾。相邻的龙可永久保留战斗阶段获得的额外关键词和属性值。",
+   "textHtml": "<b>圣盾</b>。相邻的龙可永久保留战斗阶段获得的<b><b>额外关键词</b></b>和属性值。",
+   "keywords": [
+    "Divine Shield"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126451,
+   "name": "疫病行尸",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "亡语：在本局对战中，你的亡灵拥有+2攻击力，无论它们在哪。（如果在战斗之外触发，改为+4！）",
+   "textHtml": "<b>亡语：</b>在本局对战中，你的亡灵拥有+2攻击力，无论它们在哪。<i>（如果在战斗之外触发，改为+4！）</i>",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126667,
+   "name": "剃刀沼泽舞扇者",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战吼，亡语：获取一张鲜血宝石弹幕。",
+   "textHtml": "<b>战吼，亡语：</b>获取一张鲜血宝石弹幕。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132985,
+   "name": "符文奥术师",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战斗开始时：施放闪亮的戒指，触发\n两次。",
+   "textHtml": "<b>战斗开始时：</b>施放闪亮的戒指，触发\n两次。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117334,
+   "name": "萨莱因铭文师",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "在本局对战中，每有一个你的队伍的萨莱因铭文师死亡，便拥有+4/+4（无论本随从在哪）。",
+   "textHtml": "在本局对战中，每有一个你的队伍的萨莱因铭文师死亡，便拥有+4/+4<i>（无论本随从在哪）</i>。",
+   "keywords": [
+    "Aura"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117328,
+   "name": "狡捷灵蛇",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "亡语：你的队友随机获取一张亡语\n随从牌。",
+   "textHtml": "<b>亡语：</b>你的队友随机获取一张<b>亡语</b>\n随从牌。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 64077,
+   "name": "酒馆旋风",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "战吼：随机获取一张元素牌。",
+   "textHtml": "<b>战吼：</b>随机获取一张元素牌。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 92406,
+   "name": "蓝壳始祖龟",
+   "cardType": "minion",
+   "tier": 4,
+   "text": "如果你输掉了上一场战斗，出售本随从可以获得5枚铸币。",
+   "textHtml": "如果你输掉了上一场战斗，出售本随从可以获得5枚铸币。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 110400,
+   "name": "克隆螺号",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "随机获取一张鱼人牌和一张它的复制。",
+   "textHtml": "随机获取一张鱼人牌和一张它的复制。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104445,
+   "name": "防御者的仪式",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "使一个随从获得+7/+7和嘲讽。",
+   "textHtml": "使一个随从获得+7/+7和<b>嘲讽</b>。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 126909,
+   "name": "乘借东风",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "在本局对战中，在酒馆刷新后，使酒馆中一个随机随从获得+9/+9。",
+   "textHtml": "在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+9/+9。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 130312,
+   "name": "艾欧娜尔的眷顾",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "选择一个随从。在本局对战中，使酒馆中该类型的随从获得+3/+3。",
+   "textHtml": "选择一个随从。在本局对战中，使酒馆中该类型的随从获得+3/+3。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 110642,
+   "name": "查抄宝石",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "本牌对一个随从使用3张鲜血宝石，并使其偷取相邻随从的所有鲜血宝石。",
+   "textHtml": "本牌对一个随从使用3张<b>鲜血宝石</b>，并使其偷取相邻随从的所有<b>鲜血宝石</b>。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 132903,
+   "name": "理性癫狂",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "选择一个友方恶魔，使其吞食酒馆中的2个随机随从并获得其属性值和额外关键词。",
+   "textHtml": "选择一个友方恶魔，使其吞食酒馆中的2个随机随从并获得其属性值和<b><b>额外关键词</b></b>。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105271,
+   "name": "乱放的茶具",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "使每个类型的各一个友方随从获得+3/+3。",
+   "textHtml": "使每个类型的各一个友方随从获得+3/+3。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104472,
+   "name": "自然祝福",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "选择一个随从，使所有该类型的随从获得+2/+2。",
+   "textHtml": "选择一个随从，使所有该类型的随从获得+2/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 120900,
+   "name": "变换之潮",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "使一个随从获得+1/+1，触发两次。如果该随从是纳迦，重复此效果。",
+   "textHtml": "使一个随从获得+1/+1，触发两次。如果该随从是纳迦，重复此效果。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 110406,
+   "name": "恶鳞套餐",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "随机获取3张塑造法术的\n法术牌。",
+   "textHtml": "随机获取3张<b>塑造法术</b>的\n法术牌。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 117670,
+   "name": "寒热骤变",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "获取一张火焰投球手和一张冰雪投球手。",
+   "textHtml": "获取一张火焰投球手和一张冰雪投球手。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 126957,
+   "name": "惊扰墓穴",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "发现一张亡灵牌。如果你在本回合中使用发现的这张牌，则该随从会死亡。",
+   "textHtml": "<b>发现</b>一张亡灵牌。如果你在本回合中使用发现的这张牌，则该随从会死亡。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 133371,
+   "name": "武器锻造",
+   "cardType": "spell",
+   "tier": 4,
+   "text": "获取3张尖利箭矢。",
+   "textHtml": "获取3张尖利箭矢。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 126173,
+   "name": "空气亡魂",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "在你花掉7枚铸币后，施放乘借东风。（还剩7枚！）",
+   "textHtml": "在你花掉7枚铸币后，施放乘借东风。<i>（还剩7枚！）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 96786,
+   "name": "布莱恩·铜须",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "你的战吼会触发\n两次。",
+   "textHtml": "你的<b>战吼</b>会触发\n两次。",
+   "keywords": [
+    "Aura"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 134695,
+   "name": "克拉西斯破坏者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼，亡语，进击：使你的队伍的神明获得+4/+4。",
+   "textHtml": "<b>战吼，亡语，进击：</b>使你的队伍的<b>神明</b>获得+4/+4。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry",
+    "Rally"
+   ],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126641,
+   "name": "狂热变装鱼人",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "圣盾。战斗开始时：获得你手牌中攻击力\n最高的随从牌的攻击力。",
+   "textHtml": "<b>圣盾</b>。<b>战斗开始时：</b>获得你手牌中攻击力\n最高的随从牌的攻击力。",
+   "keywords": [
+    "Divine Shield",
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126860,
+   "name": "龙族看护员",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼，亡语：随机获取一张多彩幼龙。",
+   "textHtml": "<b>战吼，亡语：</b>随机获取一张<b>多彩幼龙</b>。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 101314,
+   "name": "达卡莱附魔师",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "你的回合结束效果会触发两次。",
+   "textHtml": "你的回合结束效果会触发两次。",
+   "keywords": [
+    "Aura"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 120213,
+   "name": "火鳞囤积者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼，亡语：获取一张闪亮的戒指。",
+   "textHtml": "<b>战吼，亡语：</b>获取一张闪亮的戒指。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Naga",
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 59687,
+   "name": "阴森巨蟒",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "亡语：随机召唤\n2个亡语随从。",
+   "textHtml": "<b>亡语：</b>随机召唤\n2个<b>亡语</b>随从。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 60630,
+   "name": "奥术守护者卡雷苟斯",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "在你触发一个战吼后，使你的龙获得+2/+2。",
+   "textHtml": "在你触发一个<b>战吼</b>后，使你的龙获得+2/+2。",
+   "keywords": [],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 90425,
+   "name": "莽神火车王",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "亡语：消灭击杀本随从的随从。",
+   "textHtml": "<b>亡语：</b>消灭击杀本随从的随从。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 107939,
+   "name": "活化艾泽里特",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "每当你施放一个酒馆法术，使酒馆中的元素在本局对战中获得+3/+3。",
+   "textHtml": "每当你施放一个酒馆法术，使酒馆中的元素在本局对战中获得+3/+3。",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 106320,
+   "name": "堕落者信使",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼：在本局对战中，你的队伍酒馆中的随从拥有+3/+2。",
+   "textHtml": "<b>战吼：</b>在本局对战中，你的队伍酒馆中的随从拥有+3/+2。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 131692,
+   "name": "蛊心魔古厄夏",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "每当你弃掉一张牌，使你的其他随从获得+4/+4。",
+   "textHtml": "每当你弃掉一张牌，使你的其他随从获得+4/+4。",
+   "keywords": [],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 60028,
+   "name": "蛮鱼斥候",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼：如果你控制着其他鱼人，发现一张鱼人牌。",
+   "textHtml": "<b>战吼：</b>如果你控制着其他鱼人，<b>发现</b>一张鱼人牌。",
+   "keywords": [
+    "Battlecry",
+    "Discover"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122520,
+   "name": "骄傲的私掠者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "你的悬赏令会施放\n两次。",
+   "textHtml": "你的<b>悬赏令</b>会施放\n两次。",
+   "keywords": [
+    "Aura"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122562,
+   "name": "剃刀沼泽织藤者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "进击：本随从对自身使用4张永久的鲜血宝石。",
+   "textHtml": "<b>进击：</b>本随从对自身使用4张永久的<b>鲜血宝石</b>。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104466,
+   "name": "竞技表演者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼：发现一张酒馆法术牌。",
+   "textHtml": "<b>战吼：</b><b>发现</b>一张酒馆法术牌。",
+   "keywords": [
+    "Battlecry",
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 122566,
+   "name": "鲜血精研者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "进击：在本局对战中，你的鲜血宝石使随从额外获得+1/+1。",
+   "textHtml": "<b>进击：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+1/+1。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117332,
+   "name": "无私的观光客",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼：你的队伍的铸币上限提高（1）枚。",
+   "textHtml": "<b>战吼：</b>你的队伍的铸币上限提高（1）枚。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 130996,
+   "name": "下水道老鼠头目",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "亡语：召唤两只下水道老鼠。下水道老鼠能召唤2/3并具有嘲讽的乌龟。",
+   "textHtml": "<b>亡语：</b>召唤两只下水道老鼠。下水道老鼠能召唤2/3并具有<b>嘲讽</b>的乌龟。",
+   "keywords": [
+    "Deathrattle"
+   ],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 133026,
+   "name": "萨满招潮者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "每当你对一个鱼人施放法术，使你手牌中和场上的鱼人获得+3/+4。",
+   "textHtml": "每当你对一个鱼人施放法术，使你手牌中和场上的鱼人获得+3/+4。",
+   "keywords": [],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122177,
+   "name": "船难海贼",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "战吼，亡语：随机获取一张悬赏令。",
+   "textHtml": "<b>战吼，亡语：</b>随机获取一张<b>悬赏令</b>。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 104561,
+   "name": "增援系统",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "在你的回合结束时，使你的队友战队中的一个随从获得圣盾。",
+   "textHtml": "在你的回合结束时，使你的队友战队中的一个随从获得<b>圣盾</b>。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 97408,
+   "name": "提图斯·瑞文戴尔",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "你的亡语额外触发一次。",
+   "textHtml": "你的<b>亡语</b>额外触发一次。",
+   "keywords": [
+    "Aura"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105835,
+   "name": "井边许愿者",
+   "cardType": "minion",
+   "tier": 5,
+   "text": "塑造法术：传递一个不同的非金色随从。",
+   "textHtml": "<b>塑造法术：</b><b>传递</b>一个不同的非金色随从。",
+   "keywords": [
+    "Spellcraft",
+    "Pass"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 103785,
+   "name": "护甲储备",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "将你的护甲值变为5点。",
+   "textHtml": "将你的护甲值变为5点。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 117671,
+   "name": "折价合集",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "发现一张随从牌。你的队友会获取其余选项。",
+   "textHtml": "<b>发现</b>一张随从牌。你的队友会获取其余选项。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 127503,
+   "name": "诺兹多姆的子嗣",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "战斗开始时：使你最左边的随从的攻击力翻倍。",
+   "textHtml": "<b>战斗开始时：</b>使你最左边的随从的攻击力翻倍。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 100899,
+   "name": "祈请吞噬者",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "出售一个友方随从，使一个随机友方随从获得其属性值。",
+   "textHtml": "出售一个友方随从，使一个随机友方随从获得其属性值。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105265,
+   "name": "预订遗体",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "发现一张亡语随从牌。",
+   "textHtml": "<b>发现</b>一张<b>亡语</b>随从牌。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 132153,
+   "name": "腐蚀的铸币",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "获得2枚铸币。如果你弃掉本牌，你的铸币上限提高2枚。",
+   "textHtml": "获得2枚铸币。如果你弃掉本牌，你的铸币上限提高2枚。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 110407,
+   "name": "腐化糕点",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "选择一个友方恶魔，使其吞食酒馆中的3个随机随从，获得其属性值。",
+   "textHtml": "选择一个友方恶魔，使其吞食酒馆中的3个随机随从，获得其属性值。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 117584,
+   "name": "森林秘宝",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "抉择：使一个随从获得+6/+6，触发两次；或者使你的随从获得+2/+2。",
+   "textHtml": "<b>抉择：</b>使一个随从获得+6/+6，触发两次；或者使你的随从获得+2/+2。",
+   "keywords": [
+    "Choose One"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104448,
+   "name": "点金之触",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "随机使酒馆中的一个随从变为\n金色。",
+   "textHtml": "随机使酒馆中的一个随从变为\n金色。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 105264,
+   "name": "猎头招聘",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "发现一张战吼随从牌。",
+   "textHtml": "<b>发现</b>一张<b>战吼</b>随从牌。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 119471,
+   "name": "水晶传送",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "传递一个友方非金色随从。",
+   "textHtml": "<b>传递</b>一个友方非金色随从。",
+   "keywords": [
+    "Pass"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 130713,
+   "name": "女王的命令",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "使你的随从获得+2/+2。使你的所有纳迦额外获得+2/+2。",
+   "textHtml": "使你的随从获得+2/+2。使你的所有纳迦额外获得+2/+2。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104494,
+   "name": "顶尖好酒",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "刷新酒馆，\n使其中变为酒馆\n法术牌。",
+   "textHtml": "<b>刷新</b>酒馆，\n使其中变为酒馆\n法术牌。",
+   "keywords": [
+    "Refresh"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 100910,
+   "name": "身份揭晓",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "发现一个新的英雄技能。",
+   "textHtml": "<b>发现</b>一个新的英雄技能。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104560,
+   "name": "优势压制",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "战斗开始时：随机将一个敌方随从的生命值变为1。",
+   "textHtml": "<b>战斗开始时：</b>随机将一个敌方随从的生命值变为1。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 127506,
+   "name": "黄金狂潮",
+   "cardType": "spell",
+   "tier": 5,
+   "text": "使你的随从获得+3/+3。使你的金色随从额外获得+3/+3。",
+   "textHtml": "使你的随从获得+3/+3。使你的金色随从额外获得+3/+3。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 130298,
+   "name": "巴琳达·斯通赫尔斯",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "你的以友方随从为目标的法术会施放\n两次。",
+   "textHtml": "你的以友方随从为目标的法术会施放\n两次。",
+   "keywords": [
+    "Aura"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 98948,
+   "name": "合唱鱼人",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "战斗开始时：获得你手牌中所有随从牌的属性值。",
+   "textHtml": "<b>战斗开始时：</b>获得你手牌中所有随从牌的属性值。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 123841,
+   "name": "黑暗炫魔",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你的队友出售一个随从后，获得该随从的属性值。（每回合一次。）",
+   "textHtml": "在你的队友出售一个随从后，获得该随从的属性值。<i>（每回合一次。）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 115610,
+   "name": "致命打击者",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "复仇（4）：随机获取一张亡灵牌。亡语：从你的手牌中召唤它，其登场仅限本场战斗。",
+   "textHtml": "<b>复仇（4）：</b>随机获取一张亡灵牌。<b>亡语：</b>从你的手牌中召唤它，其登场仅限本场战斗。",
+   "keywords": [
+    "Deathrattle",
+    "Avenge"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 126733,
+   "name": "被遗忘者纺织工",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你施放一个酒馆法术后，你的亡灵在本局对战中拥有+3攻击力（无论它们\n在哪）。",
+   "textHtml": "在你施放一个酒馆法术后，你的亡灵在本局对战中拥有+3攻击力<i>（无论它们\n在哪）</i>。",
+   "keywords": [],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 133329,
+   "name": "守门融合怪",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "每当你对本随从施放一个法术，本随从施放乱放的茶具。",
+   "textHtml": "每当你对本随从施放一个法术，本随从施放乱放的茶具。",
+   "keywords": [],
+   "minionTypes": [
+    "All"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117492,
+   "name": "忠实的帮凶",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你的回合结束时，本随从对你的队友的所有随从各使用一张鲜血宝石。",
+   "textHtml": "在你的回合结束时，本随从对你的队友的所有随从各使用一张<b>鲜血宝石</b>。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 80755,
+   "name": "鲜血勇士",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "战吼，亡语：在本局对战中，你的鲜血宝石使随从额外获得+1/+1。",
+   "textHtml": "<b>战吼，亡语：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+1/+1。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 122516,
+   "name": "空军上将罗杰斯",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你花掉9枚铸币后，随机获取一张悬赏令。（还剩9枚！）",
+   "textHtml": "在你花掉9枚铸币后，随机获取一张<b>悬赏令</b>。<i>（还剩9枚！）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 131716,
+   "name": "疑之影",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "每当一张牌被置入你的手牌，使你的神明获得+4/+5。",
+   "textHtml": "每当一张牌被置入你的手牌，使你的<b>神明</b>获得+4/+5。",
+   "keywords": [],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 117359,
+   "name": "转运反应堆",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "磁力。在本局对战中，你的队伍每传递过一次，便拥有+3/+3（无论本随从在哪）。",
+   "textHtml": "<b>磁力</b>。在本局对战中，你的队伍每<b>传递</b>过一次，便拥有+3/+3<i>（无论本随从在哪）。</i>",
+   "keywords": [
+    "Aura",
+    "Magnetic"
+   ],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 130662,
+   "name": "扭曲的愤怒卫士",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你出售一个随从后，在你的下一次刷新中添加一个恶魔饲料。",
+   "textHtml": "在你出售一个随从后，在你的下一次<b>刷新</b>中添加一个恶魔<b>饲料</b>。",
+   "keywords": [
+    "Refresh"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 132983,
+   "name": "无羁雷暴",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你使用3张元素牌后，获得酒馆中生命值最高的随从的属性值。（还剩3张！）",
+   "textHtml": "在你使用3张元素牌后，获得酒馆中生命值最高的随从的属性值。<i>（还剩3张！）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Elemental"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 87084,
+   "name": "小瞎眼",
+   "cardType": "minion",
+   "tier": 6,
+   "text": "在你的回合结束时，触发相邻随从的战吼。",
+   "textHtml": "在你的回合结束时，触发相邻随从的<b>战吼</b>。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 109232,
+   "name": "艾泽里特强化",
+   "cardType": "spell",
+   "tier": 6,
+   "text": "使你的随从获得+2/+2，触发\n两次。",
+   "textHtml": "使你的随从获得+2/+2，触发\n两次。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 100601,
+   "name": "大地母亲之眼",
+   "cardType": "spell",
+   "tier": 6,
+   "text": "选择一个等级4或以下的友方随从，将其变为金色。",
+   "textHtml": "选择一个等级4或以下的友方随从，将其变为金色。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 100911,
+   "name": "哈缪尔遗失的法杖",
+   "cardType": "spell",
+   "tier": 6,
+   "text": "选择一个随从。刷新酒馆，使其中的牌变为该类型的随从。",
+   "textHtml": "选择一个随从。<b>刷新</b>酒馆，使其中的牌变为该类型的随从。",
+   "keywords": [
+    "Refresh"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 104601,
+   "name": "完美形象",
+   "cardType": "spell",
+   "tier": 6,
+   "text": "将一个随从的属性值变为20/20。",
+   "textHtml": "将一个随从的属性值变为20/20。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 97539,
+   "name": "杉德尔船长",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "战吼：使一个等级6或以下的友方随从变为金色。",
+   "textHtml": "<b>战吼：</b>使一个等级6或以下的友方随从变为金色。",
+   "keywords": [
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Pirate"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 103698,
+   "name": "萨格拉斯的勇士",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "战吼，亡语：使酒馆中的随从在本局对战中获得+12/+12。",
+   "textHtml": "<b>战吼，亡语：</b>使酒馆中的随从在本局对战中获得+12/+12。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry"
+   ],
+   "minionTypes": [
+    "Demon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 127494,
+   "name": "未来鱼人",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "在你的回合结束时，使你手牌中最左边的随从牌获得本随从的属性值。",
+   "textHtml": "在你的回合结束时，使你手牌中最左边的随从牌获得本随从的属性值。",
+   "keywords": [
+    "End of Turn"
+   ],
+   "minionTypes": [
+    "Murloc"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 127107,
+   "name": "莱，至高守护者",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "战吼，亡语，进击：随机获取一张等级6的随从牌。",
+   "textHtml": "<b>战吼，亡语，进击：</b>随机获取一张等级6的随从牌。",
+   "keywords": [
+    "Deathrattle",
+    "Battlecry",
+    "Rally"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 132636,
+   "name": "囚牢恶霸",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "进击：召唤一个具有本随从属性值的魔像，并使其率先攻击目标。",
+   "textHtml": "<b>进击：</b>召唤一个具有本随从属性值的魔像，并使其率先攻击目标。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Quilboar"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 103700,
+   "name": "黑曜石掠夺者",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "进击：对目标及一个相邻的随从造成等同于本随从攻击力的伤害。",
+   "textHtml": "<b>进击：</b>对目标及一个相邻的随从造成等同于本随从攻击力的伤害。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "Dragon"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 98713,
+   "name": "极性B-Box拳手",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "每当你对一个不同的随从磁力吸附时，还会对本随从磁力吸附。",
+   "textHtml": "每当你对一个不同的随从<b>磁力吸附</b>时，还会对本随从<b>磁力吸附</b>。",
+   "keywords": [],
+   "minionTypes": [
+    "Mech"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 107944,
+   "name": "流沙幻象",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "战斗开始时：变形成为你的队友生命值最高的随从的复制。",
+   "textHtml": "<b>战斗开始时：</b>变形成为你的队友生命值最高的随从的复制。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 131720,
+   "name": "惧之煞",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "每当你施放一个酒馆法术，使你的随从和神明获得+3/+3。",
+   "textHtml": "每当你施放一个酒馆法术，使你的随从和<b>神明</b>获得+3/+3。",
+   "keywords": [],
+   "minionTypes": [
+    "Aberration"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 127113,
+   "name": "坚韧的科多兽",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "在战斗中，在你召唤一个不同的随从后，使其获得本随从的双倍最大属性值。（每场战斗限3次。）",
+   "textHtml": "在战斗中，在你召唤一个不同的随从后，使其获得本随从的双倍最大属性值。<i>（每场战斗限3次。）</i>",
+   "keywords": [],
+   "minionTypes": [
+    "Beast"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 119666,
+   "name": "缝合回收者",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "战斗开始时：消灭本随从左边的随从。亡语：召唤被消灭随从的完全相同的复制。（缝合回收者除外。）",
+   "textHtml": "<b>战斗开始时：</b>消灭本随从左边的随从。<b>亡语：</b>召唤被消灭随从的完全相同的复制。<i>（缝合回收者除外。）</i>",
+   "keywords": [
+    "Deathrattle",
+    "Start of Combat"
+   ],
+   "minionTypes": [
+    "Undead"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 127109,
+   "name": "最后的生物",
+   "cardType": "minion",
+   "tier": 7,
+   "text": "进击：使每个类型的各一个友方随从永久获得+10/+10并提升此效果。",
+   "textHtml": "<b>进击：</b>使每个类型的各一个友方随从永久获得+10/+10并提升此效果。",
+   "keywords": [
+    "Rally"
+   ],
+   "minionTypes": [
+    "All"
+   ],
+   "inSnapshot": true
+  },
+  {
+   "id": 119718,
+   "name": "降圣仪式",
+   "cardType": "spell",
+   "tier": 7,
+   "text": "发现一个等级7的随从。",
+   "textHtml": "<b>发现</b>一个等级7的随从。",
+   "keywords": [
+    "Discover"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 130527,
+   "name": "展馆餐具",
+   "cardType": "spell",
+   "tier": 7,
+   "text": "使你的随从获得+3/+3。每有一个不同的友方随从类型，重复一次。",
+   "textHtml": "使你的随从获得+3/+3。每有一个不同的友方随从类型，重复一次。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 103796,
+   "name": "神圣赠礼",
+   "cardType": "spell",
+   "tier": 7,
+   "text": "使一个随从获得圣盾。",
+   "textHtml": "使一个随从获得<b>圣盾</b>。",
+   "keywords": [],
+   "minionTypes": [],
+   "inSnapshot": true
+  },
+  {
+   "id": 119599,
+   "name": "分享关爱",
+   "cardType": "spell",
+   "tier": 7,
+   "text": "战斗开始时：你最左边的随从会获得等同于距其最近的敌方随从的属性值。",
+   "textHtml": "<b>战斗开始时：</b>你最左边的随从会获得等同于距其最近的敌方随从的属性值。",
+   "keywords": [
+    "Start of Combat"
+   ],
+   "minionTypes": [],
+   "inSnapshot": true
+  }
+ ]
+}

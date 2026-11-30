@@ -1,0 +1,12 @@
+{
+  "name": "taverncas-api",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js"
+  },
+  "dependencies": {
+    "fastify": "^5.1.0"
+  }
+}

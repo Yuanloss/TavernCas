@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>TavernCas · 机制看板</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .mec-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); }
+  .mec {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px;
+  }
+  .mec-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .mec-name { font-size: 17px; font-weight: 600; }
+  .mec-tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; font-weight: 700; }
+  .mec-tag.new { background: #12351f; color: #58d68d; }
+  .mec-tag.returning { background: #33290f; color: var(--accent); }
+  .mec-tag.existing { background: var(--panel-2); color: var(--muted); }
+  .mec-tag.retired { background: #3a1c1c; color: #ec7063; }
+  .mec-desc { color: var(--text); font-size: 14px; line-height: 1.7; margin: 0 0 10px; }
+  .mec-stats { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+  .mec-cards { display: flex; flex-wrap: wrap; gap: 6px; }
+  .mec-cards a {
+    font-size: 12px; color: var(--accent); text-decoration: none; cursor: pointer;
+    border: 1px solid var(--accent-dim); border-radius: 999px; padding: 2px 9px;
+  }
+  .mec-cards a:hover { background: var(--accent-dim); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img class="logo" src="/icon.png" alt="TavernCas" width="38" height="38">
+    <div class="brand-text">
+      <h1>机制看板</h1>
+      <p>酒馆战棋 · 新旧机制与关联卡牌</p>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <span class="snapshot-meta" id="meta"></span>
+    <button class="ghost" id="backBtn">返回资料库</button>
+  </div>
+</header>
+<nav class="toolbar">
+  <div class="toolbar-row">
+    <div class="tabs" id="statusTabs"></div>
+    <div class="spacer"></div>
+    <input id="search" type="search" placeholder="搜索机制名称或说明">
+  </div>
+</nav>
+<main>
+  <div class="mec-grid" id="grid"></div>
+</main>
+<script src="/shell.js" type="module"></script>
+<script src="/mechanics.js" type="module"></script>
+</body>
+</html>

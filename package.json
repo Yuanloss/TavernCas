@@ -1,0 +1,28 @@
+{
+  "name": "taverncas",
+  "private": true,
+  "version": "0.3.1",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "fetch": "node tools/fetch.mjs",
+    "fetch:baseline": "node tools/fetch-baseline.mjs",
+    "pack": "node tools/pack.mjs",
+    "import-pack": "node tools/import-pack.mjs",
+    "package:lite": "node tools/package.mjs",
+    "package:full": "node tools/package.mjs --full",
+    "package:exe": "node tools/build-exe.mjs",
+    "package:standalone": "node tools/build-standalone-exe.mjs",
+    "package:desktop": "node tools/build-desktop.mjs",
+    "start:desktop": "electron .",
+    "manifest": "node tools/build-manifest.mjs",
+    "mock:update": "node tools/mock-update-server.mjs"
+  },
+  "dependencies": {
+    "electron": "^45.5.0",
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6",
+    "resedit-cli": "^3.1.1"
+  },
+  "main": "main.mjs"
+}

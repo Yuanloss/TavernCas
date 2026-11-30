@@ -1,0 +1,15 @@
+node_modules/
+dist/
+logs/
+build/
+网页数据/
+*.log
+*.tmp
+*.ps1.bak
+__pycache__/
+data/images/
+data/meta/hsjson-latest.json
+data/meta/bgdb-372.json
+data/meta/removed-art-report.json
+s-*.png
+dump.html

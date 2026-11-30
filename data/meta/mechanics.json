@@ -1,0 +1,186 @@
+[
+ {
+  "id": "mission",
+  "name": "使命",
+  "status": "new",
+  "season": "S15",
+  "aliases": [
+   "使命"
+  ],
+  "desc": "给随从一个目标，完成目标即获得一次性奖励；部分卡会显示剩余计数（还剩 X！）。"
+ },
+ {
+  "id": "sturdy",
+  "name": "坚韧",
+  "status": "new",
+  "season": "S15",
+  "aliases": [
+   "坚韧"
+  ],
+  "desc": "随从被攻击时受到的伤害减半（向上取整）。本季加入额外关键词池，潜行暂时轮换移除。"
+ },
+ {
+  "id": "incantation",
+  "name": "元素祈咒",
+  "status": "new",
+  "season": "S15",
+  "aliases": [
+   "祈咒"
+  ],
+  "desc": "四种酒馆法术（土/火/气/水），使随从获得属性值；若该随从是元素，还会获得额外关键词直到下回合。"
+ },
+ {
+  "id": "distortion",
+  "name": "时空扭曲",
+  "status": "returning",
+  "season": "S15",
+  "aliases": [
+   "时空扭曲",
+   "时光标记"
+  ],
+  "desc": "第 6、9 回合光顾时空扭曲酒馆，用时光标记购买鲍勃酒馆里通常不会供应的特殊卡牌。本季返场，饰品玩法同时轮换下线。"
+ },
+ {
+  "id": "trinket",
+  "name": "饰品",
+  "status": "retired",
+  "season": "S15",
+  "aliases": [
+   "饰品"
+  ],
+  "desc": "上一季的饰品玩法，本季随时空扭曲酒馆返场而轮换下线；资料库里仍保留历史饰品，便于对比回顾。",
+  "cardTypes": [
+   "饰品"
+  ]
+ },
+ {
+  "id": "anomaly",
+  "name": "畸变（模式）",
+  "status": "existing",
+  "season": "",
+  "aliases": [
+   "畸变"
+  ],
+  "desc": "开局生效的全局规则；本季神明召唤不再共用同一规则，不同神明所需的畸变怪死亡数不同。",
+  "cardTypes": [
+   "畸变"
+  ]
+ },
+ {
+  "id": "progressive",
+  "name": "进击",
+  "status": "existing",
+  "season": "",
+  "keywordId": 360,
+  "aliases": [
+   "进击"
+  ],
+  "desc": "攻击时触发的额外效果关键词。"
+ },
+ {
+  "id": "avenge",
+  "name": "复仇（X）",
+  "status": "existing",
+  "season": "",
+  "keywordId": 198,
+  "aliases": [
+   "复仇"
+  ],
+  "desc": "X 个友方随从死亡后触发一次效果。"
+ },
+ {
+  "id": "bloodgem",
+  "name": "鲜血宝石",
+  "status": "existing",
+  "season": "",
+  "keywordId": 109,
+  "aliases": [
+   "鲜血宝石"
+  ],
+  "desc": "可施放的资源牌，为随从提供属性值，多个种族有联动。"
+ },
+ {
+  "id": "spellcraft",
+  "name": "塑造法术",
+  "status": "existing",
+  "season": "",
+  "keywordId": 234,
+  "aliases": [
+   "塑造法术"
+  ],
+  "desc": "随从每回合提供一张临时酒馆法术。"
+ },
+ {
+  "id": "magnetic",
+  "name": "磁力",
+  "status": "existing",
+  "season": "",
+  "keywordId": 66,
+  "aliases": [
+   "磁力"
+  ],
+  "desc": "可与其他机械合并，把属性与效果叠加。"
+ },
+ {
+  "id": "reborn",
+  "name": "复生",
+  "status": "existing",
+  "season": "",
+  "keywordId": 78,
+  "aliases": [
+   "复生"
+  ],
+  "desc": "死亡后以 1 点生命复活一次。"
+ },
+ {
+  "id": "venomous",
+  "name": "烈毒",
+  "status": "existing",
+  "season": "",
+  "keywordId": 261,
+  "aliases": [
+   "烈毒"
+  ],
+  "desc": "造成伤害后若目标存活则直接消灭（本季改名自剧毒体系）。"
+ },
+ {
+  "id": "refresh",
+  "name": "刷新",
+  "status": "existing",
+  "season": "",
+  "keywordId": 196,
+  "aliases": [
+   "刷新"
+  ],
+  "desc": "与刷新酒馆相关的触发效果。"
+ },
+ {
+  "id": "quest",
+  "name": "任务与奖励",
+  "status": "existing",
+  "season": "",
+  "keywordId": 31,
+  "aliases": [
+   "任务："
+  ],
+  "desc": "开局接取任务，完成后获得对应奖励；资料库中任务与奖励分列两类卡牌。",
+  "cardTypes": [
+   "任务",
+   "奖励"
+  ]
+ },
+ {
+  "name": "神明（旧神）",
+  "desc": "克苏恩 / 亚煞极 / 恩佐斯这类「旧神」卡：需要若干友方「畸变怪」死亡后召唤，与畸变模式无关。",
+  "id": "old-gods",
+  "status": "existing",
+  "season": "S15",
+  "aliases": [
+   "神明",
+   "旧神",
+   "克苏恩",
+   "亚煞极",
+   "恩佐斯"
+  ]
+ }
+]

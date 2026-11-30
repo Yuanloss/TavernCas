@@ -1,0 +1,2583 @@
+[
+ {
+  "name": "恶臭侵蚀怪",
+  "section": "被移除的随从",
+  "hsId": "BG36_112",
+  "dbfId": 133096,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "战吼：获取一张腐泥侵蚀。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "强制躺平怪",
+  "section": "被移除的随从",
+  "hsId": "BG36_101",
+  "dbfId": 131700,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 2,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "亡语：随机获取一张消耗1枚铸币的酒馆法术牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "残忍的精神鞭笞者",
+  "section": "被移除的随从",
+  "hsId": "BG36_108",
+  "dbfId": 131714,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 1,
+  "health": 2,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "每当你施放一个酒馆法术，使本随从和你的神明获得+1/+2。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "梦魇侵蚀怪",
+  "section": "被移除的随从",
+  "hsId": "BG36_115",
+  "dbfId": 133102,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "在你的回合结束时，获取一张腐泥侵蚀。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "寄生血肉兽幼崽",
+  "section": "被移除的随从",
+  "hsId": "BG36_114",
+  "dbfId": 133100,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 6,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "在你的回合结束时，使你最左边的随从获得+2/+2。（在本局对战中你每弃掉一张牌都会提升！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "心灵爆破专家",
+  "section": "被移除的随从",
+  "hsId": "BG36_102",
+  "dbfId": 131702,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 8,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "在本随从攻击后，对生命值最高的敌方随从造成等同于本随从攻击力的伤害。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "无面转化者",
+  "section": "被移除的随从",
+  "hsId": "BG36_318",
+  "dbfId": 132331,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 5,
+  "health": 5,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "亡语：使你的神明获得+2/+1。（在本局对战中你每施放一个酒馆法术都会提升！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "神秘的克熙尔",
+  "section": "被移除的随从",
+  "hsId": "BG36_320",
+  "dbfId": 134497,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 7,
+  "health": 7,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "在你的回合结束时，弃掉你最左边的3张酒馆法术牌。每弃掉一张，便获得+7/+7。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "恩拉其唤冰者",
+  "section": "被移除的随从",
+  "hsId": "BG36_300",
+  "dbfId": 132136,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 3,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "发动（0）：弃一张牌。在本局对战中，你的酒馆法术使随从额外获得+1/+1。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "恩拉其工兵",
+  "section": "被移除的随从",
+  "hsId": "BG36_103",
+  "dbfId": 131704,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 3,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "战吼，亡语：获取一张供能腔。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗傀儡师",
+  "section": "被移除的随从",
+  "hsId": "BG36_104",
+  "dbfId": 131706,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 8,
+  "health": 4,
+  "minionTypeId": 126,
+  "minionTypeIds": [
+   126
+  ],
+  "text": "亡语：在本局对战中，你的酒馆法术使随从额外获得+4生命值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "嗡鸣害虫",
+  "section": "被移除的随从",
+  "hsId": "BG31_803",
+  "dbfId": 116240,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 1,
+  "health": 1,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "嘲讽。亡语：召唤一只2/2的甲虫。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "翩飞蝙蝠",
+  "section": "被移除的随从",
+  "hsId": "BG36_200",
+  "dbfId": 132792,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 1,
+  "health": 4,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "进击：召唤一只1/1的野兽。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "森林游虫",
+  "section": "被移除的随从",
+  "hsId": "BG31_801",
+  "dbfId": 115577,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 1,
+  "health": 1,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "战吼：在本局对战中，你的甲虫拥有+2/+1。亡语：召唤一只2/2的甲虫。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "深潜狮子鱼",
+  "section": "被移除的随从",
+  "hsId": "BG36_201",
+  "dbfId": 132794,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 3,
+  "health": 4,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "发动（2）：选择酒馆中的一张牌，将其替换为鱼饵并使你最左边的野兽攻击该鱼饵。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "美味龙虾",
+  "section": "被移除的随从",
+  "hsId": "BG36_202",
+  "dbfId": 132796,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 2,
+  "health": 1,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "亡语：随机使一只友方野兽获得+2/+1。提升你此后美味龙虾的效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "狼宝宝",
+  "section": "被移除的随从",
+  "hsId": "BG36_207",
+  "dbfId": 132806,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 6,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "进击：使你的其他随从获得+4/+1。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "啮笼鼠",
+  "section": "被移除的随从",
+  "hsId": "BG36_211",
+  "dbfId": 133041,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 2,
+  "health": 7,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "每当一只友方野兽攻击，使你的野兽获得+2/+1。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "囤食土狼",
+  "section": "被移除的随从",
+  "hsId": "BG36_210",
+  "dbfId": 133039,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 6,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "进击：召唤一只美味龙虾。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "尖利的鲨鱼",
+  "section": "被移除的随从",
+  "hsId": "BG36_206",
+  "dbfId": 132804,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "当你出售本随从时，刷新酒馆且其中有一个鱼饵，并使你最左边的野兽攻击该鱼饵。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "绿松石飞掠虫",
+  "section": "被移除的随从",
+  "hsId": "BG31_809",
+  "dbfId": 119255,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 5,
+  "health": 5,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "亡语：在本局对战中，你的甲虫拥有+5/+5。召唤一只2/2的甲虫。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "逐亡陆行鸟",
+  "section": "被移除的随从",
+  "hsId": "BG36_208",
+  "dbfId": 132808,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 10,
+  "health": 11,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "在一个友方进击随从攻击后，触发你最左边的亡语。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "暴虐巨蝎",
+  "section": "被移除的随从",
+  "hsId": "BG36_209",
+  "dbfId": 132949,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 6,
+  "health": 7,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "在一个友方随从攻击后，在本局对战中，你的甲虫拥有+4/+4。亡语：召唤一只2/2的甲虫。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "心灵泥魔",
+  "section": "被移除的随从",
+  "hsId": "BG23_357",
+  "dbfId": 93321,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 3,
+  "health": 2,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "战吼：选择一个友方恶魔，使其吞食酒馆中的一个随从，获得其属性值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "虔诚的萨特唤魔者",
+  "section": "被移除的随从",
+  "hsId": "BG33_155",
+  "dbfId": 122586,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 4,
+  "health": 4,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "在另一个友方恶魔造成伤害后，永久获得+2/+2。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "牺牲的愤怒卫士",
+  "section": "被移除的随从",
+  "hsId": "BG36_362",
+  "dbfId": 134405,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 6,
+  "health": 3,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "亡语：使酒馆中的随从在本局对战中获得+2/+1。发动（1）：提升此效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "缚魂狱卒",
+  "section": "被移除的随从",
+  "hsId": "BG36_503",
+  "dbfId": 132306,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 3,
+  "health": 5,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "发动（2）：你的恶魔各吞食酒馆中的一个随从，获得其属性值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "灵巧的逃亡者",
+  "section": "被移除的随从",
+  "hsId": "BG36_621",
+  "dbfId": 133705,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 8,
+  "health": 8,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "发动（1）：使酒馆中的所有随从获得+8/+8，嘲讽，圣盾或风怒。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "邪能野猪人",
+  "section": "被移除的随从",
+  "hsId": "BG28_633",
+  "dbfId": 110664,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 2,
+  "health": 6,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15,
+   43
+  ],
+  "text": "在你施放4个法术后，吞食酒馆中的一个随从，获得其属性值。（还剩4个！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "贪食的乌祖尔",
+  "section": "被移除的随从",
+  "hsId": "BG21_004",
+  "dbfId": 72060,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 6,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "嘲讽。在你使用一张恶魔牌后，随机吞食酒馆中的一个随从，获得其属性值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "艾瑞达逃脱大师",
+  "section": "被移除的随从",
+  "hsId": "BG36_733",
+  "dbfId": 133028,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 5,
+  "health": 10,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "在你的英雄受到5点伤害后，获取一张腐化糕点。（还剩5点！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "微光护卫者",
+  "section": "被移除的随从",
+  "hsId": "BG29_888",
+  "dbfId": 113346,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 1,
+  "health": 4,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "进击：获得+2攻击力。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "青铜守卫",
+  "section": "被移除的随从",
+  "hsId": "BGS_034",
+  "dbfId": 60558,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 2,
+  "health": 1,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "圣盾，复生",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "受雇坐骑",
+  "section": "被移除的随从",
+  "hsId": "BG36_240",
+  "dbfId": 132951,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 5,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "发动（2）：随机获取一张多彩幼龙。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "咆哮募兵龙",
+  "section": "被移除的随从",
+  "hsId": "BG29_816",
+  "dbfId": 109806,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 2,
+  "health": 8,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "每当另一条友方的龙攻击时，使其获得+3/+1。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "青铜时光行者",
+  "section": "被移除的随从",
+  "hsId": "BG36_242",
+  "dbfId": 132955,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "进击：随机获取一张多彩幼龙。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "天诞逃生飞龙",
+  "section": "被移除的随从",
+  "hsId": "BG36_243",
+  "dbfId": 132957,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 7,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "发动（1）：触发一个友方随从的进击效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "希望信使",
+  "section": "被移除的随从",
+  "hsId": "BG36_364",
+  "dbfId": 134411,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 3,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "战斗开始时：使你的随从获得+4/+3。（在一个友方随从失去圣盾后永久提升！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "赤红守备巨龙",
+  "section": "被移除的随从",
+  "hsId": "BG36_241",
+  "dbfId": 132953,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 9,
+  "health": 7,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "圣盾。风怒。进击：施放威猛龙息。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "英勇的巢母",
+  "section": "被移除的随从",
+  "hsId": "BG36_849",
+  "dbfId": 134494,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 7,
+  "health": 7,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "进击：获得圣盾。战斗开始时：立即发起攻击。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "空气投球手",
+  "section": "被移除的随从",
+  "hsId": "BG36_181",
+  "dbfId": 133455,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 6,
+  "health": 6,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "当你出售本随从时，使你的随从获得+2/+2。提升你此后投球手的效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "守护者艾库隆",
+  "section": "被移除的随从",
+  "hsId": "BG31_812",
+  "dbfId": 115585,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 3,
+  "health": 1,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "圣盾每当你使用一张元素牌，直到下个回合，使其获得圣盾。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "魔网浮灵",
+  "section": "被移除的随从",
+  "hsId": "BG35_881",
+  "dbfId": 130294,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 6,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "战吼，亡语：获取一张奥术吸收。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "活体监牢",
+  "section": "被移除的随从",
+  "hsId": "BG36_180",
+  "dbfId": 133453,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "发动（1）：获得你在本回合中购买的下一个随从的属性值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "刷新畸体",
+  "section": "被移除的随从",
+  "hsId": "BGS_116",
+  "dbfId": 64042,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "战吼：获得2次免费的刷新。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "火焰之地的逸火",
+  "section": "被移除的随从",
+  "hsId": "BG35_882",
+  "dbfId": 130296,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 5,
+  "health": 7,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "战吼：获取一张燃焰。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "惊喜元素",
+  "section": "被移除的随从",
+  "hsId": "BG26_175",
+  "dbfId": 101280,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 8,
+  "health": 8,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "圣盾。可以与任意元素三连。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "极紫外升腾者",
+  "section": "被移除的随从",
+  "hsId": "BG31_810",
+  "dbfId": 115581,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 8,
+  "health": 8,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "战斗开始时：使你的其他元素获得+4/+4。（在你使用一张元素牌后提升！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "蓝色扩音机",
+  "section": "被移除的随从",
+  "hsId": "BG34_170t2",
+  "dbfId": 126824,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 1,
+  "health": 3,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "磁力。本随从第一次被使用或磁力吸附时，你的扩音机在本局对战中拥有+3生命值（无论它们在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "绿色扩音机",
+  "section": "被移除的随从",
+  "hsId": "BG34_170t3",
+  "dbfId": 126826,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "磁力。本随从第一次被使用或磁力吸附时，你的扩音机在本局对战中拥有+1/+1（无论它们在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "红色扩音机",
+  "section": "被移除的随从",
+  "hsId": "BG34_170t",
+  "dbfId": 126822,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 3,
+  "health": 1,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "磁力。本随从第一次被使用或磁力吸附时，你的扩音机在本局对战中拥有+3攻击力（无论它们在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "自动加速机",
+  "section": "被移除的随从",
+  "hsId": "BG34_170",
+  "dbfId": 126814,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "战吼：随机获取一张磁力扩音机。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "铁血防御机",
+  "section": "被移除的随从",
+  "hsId": "BG34_405",
+  "dbfId": 129269,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 5,
+  "health": 4,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "当本随从拥有圣盾时，拥有嘲讽。复仇（3）：获得圣盾。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "复映无人机",
+  "section": "被移除的随从",
+  "hsId": "BG36_506",
+  "dbfId": 132312,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 5,
+  "health": 2,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "圣盾。发动（1）：在本回合中，对本随从的下一个磁力吸附额外触发一次。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "机鳍鱼人",
+  "section": "被移除的随从",
+  "hsId": "BG36_764",
+  "dbfId": 133283,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 6,
+  "health": 5,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17,
+   14
+  ],
+  "text": "在你的回合结束时，获取两张消耗为（1）的酒馆法术牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "炫彩机器人",
+  "section": "被移除的随从",
+  "hsId": "BG36_853",
+  "dbfId": 132893,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 5,
+  "health": 5,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "每当你对机械施放法术，对其磁力吸附一个5/5的卫星。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "蓄能女沙皇",
+  "section": "被移除的随从",
+  "hsId": "BG28_741",
+  "dbfId": 110321,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 1,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "圣盾。每当你施放一个酒馆法术时，使你具有圣盾的随从获得+4攻击力。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "机智的机器人",
+  "section": "被移除的随从",
+  "hsId": "BG36_366",
+  "dbfId": 134415,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 8,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "在你的回合结束时，随机为本随从磁力吸附一个扩音机，并获取一张该扩音机的复制。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "火花破坏机",
+  "section": "被移除的随从",
+  "hsId": "BG36_851",
+  "dbfId": 132676,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 8,
+  "health": 8,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "每当你使用一张机械牌，对其磁力吸附一个2/2的卫星并提升此效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "自动起床号",
+  "section": "被移除的随从",
+  "hsId": "BG36_367",
+  "dbfId": 134417,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 4,
+  "health": 8,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "在你购买3张牌后，随机为本随从磁力吸附一个扩音机，并获取一张该扩音机的复制。（还剩3张！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "坠落的飞天魔像",
+  "section": "被移除的随从",
+  "hsId": "BG35_342",
+  "dbfId": 130798,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 4,
+  "health": 2,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "圣盾。在本局对战中，你每触发过一次亡语，便拥有+4/+2（无论本随从在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "多面辅助无人机",
+  "section": "被移除的随从",
+  "hsId": "BG26_152",
+  "dbfId": 98588,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "在你的回合结束时，你的随从每拥有一个磁力效果，使其获得+4/+5。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "摩拉克力斯",
+  "section": "被移除的随从",
+  "hsId": "BG27_023",
+  "dbfId": 103712,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 5,
+  "health": 3,
+  "minionTypeId": 14,
+  "minionTypeIds": [
+   14
+  ],
+  "text": "每当本随从消灭一个随从时，使你手牌中的一张随从牌获得+3/+3。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "海藻护卫",
+  "section": "被移除的随从",
+  "hsId": "BG36_701",
+  "dbfId": 132883,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 5,
+  "health": 5,
+  "minionTypeId": 14,
+  "minionTypeIds": [
+   14
+  ],
+  "text": "发动（1）：触发一个友方随从的战吼。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "暮光猎潮者",
+  "section": "被移除的随从",
+  "hsId": "BG36_703",
+  "dbfId": 132989,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 3,
+  "health": 7,
+  "minionTypeId": 14,
+  "minionTypeIds": [
+   14
+  ],
+  "text": "每当你对本随从施放法术，使你手牌中最左边的随从牌获得+9/+9。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "怒胆喷毒鱼人",
+  "section": "被移除的随从",
+  "hsId": "BG33_318",
+  "dbfId": 122219,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 1,
+  "health": 10,
+  "minionTypeId": 14,
+  "minionTypeIds": [
+   14
+  ],
+  "text": "烈毒。进击：使另一个友方鱼人获得烈毒。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "下水道逃生鱼人",
+  "section": "被移除的随从",
+  "hsId": "BG36_700",
+  "dbfId": 132881,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 7,
+  "health": 7,
+  "minionTypeId": 14,
+  "minionTypeIds": [
+   14
+  ],
+  "text": "发动（1）：使另一个鱼人获得+7/+7和一个随机额外关键词。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "魔鳍真菌学家",
+  "section": "被移除的随从",
+  "hsId": "BG33_891",
+  "dbfId": 122277,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 4,
+  "health": 8,
+  "minionTypeId": 14,
+  "minionTypeIds": [
+   14
+  ],
+  "text": "每回合一次。在你购买一个酒馆法术后，获取一张1/1的鱼人并教会它该法术。（还剩1次！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "南海卖艺者",
+  "section": "被移除的随从",
+  "hsId": "BG26_135",
+  "dbfId": 98501,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 3,
+  "health": 1,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "战吼：下回合获得1枚铸币。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "机智的船难海盗",
+  "section": "被移除的随从",
+  "hsId": "BG36_342",
+  "dbfId": 132921,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 2,
+  "health": 3,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "发动（2）：发现一张酒馆法术牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "艾萨拉的刀客",
+  "section": "被移除的随从",
+  "hsId": "BG33_830",
+  "dbfId": 123325,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 6,
+  "health": 4,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "战吼：在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "贪婪的诈骗犯",
+  "section": "被移除的随从",
+  "hsId": "BG36_369",
+  "dbfId": 134421,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 7,
+  "health": 7,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "如果本随从为金色，当你出售本随从时，发现一个等级7的随从。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "海上勒索师",
+  "section": "被移除的随从",
+  "hsId": "BG36_524",
+  "dbfId": 132764,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 7,
+  "health": 7,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "在本局对战中，你每使用一张金色随从牌，便拥有+7/+7（无论本随从在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "精英导航员",
+  "section": "被移除的随从",
+  "hsId": "BG32_231",
+  "dbfId": 119986,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 5,
+  "health": 5,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "战吼：使一个等级4或以下的友方海盗变为金色。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "上进的逃兵",
+  "section": "被移除的随从",
+  "hsId": "BG36_523",
+  "dbfId": 132762,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 7,
+  "health": 5,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "在你花掉5枚铸币后，获取一张上锁宝箱。如果你已有宝箱，改为使其提前1回合打开。（还剩5枚！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "舰长尤朵拉",
+  "section": "被移除的随从",
+  "hsId": "BG33_828",
+  "dbfId": 123595,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 10,
+  "health": 3,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "亡语：使你的随从获得+8/+8，金色随从可永久保留此效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "安静的投递员",
+  "section": "被移除的随从",
+  "hsId": "BG36_343",
+  "dbfId": 132923,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 7,
+  "health": 7,
+  "minionTypeId": 23,
+  "minionTypeIds": [
+   23
+  ],
+  "text": "战吼：随机获取一张等级4的金色随从牌，该金色随从牌不会获得三连奖励。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "坑谷矿工",
+  "section": "被移除的随从",
+  "hsId": "BG31_320",
+  "dbfId": 116182,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 2,
+  "health": 2,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "抉择：获取2张鲜血宝石；或者获取一张宝石特训。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "惊异长牙猪",
+  "section": "被移除的随从",
+  "hsId": "BG33_430",
+  "dbfId": 122098,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 2,
+  "health": 5,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "每当另一个友方随从攻击，本随从对其使用一张鲜血宝石。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "健身搏猪",
+  "section": "被移除的随从",
+  "hsId": "BG31_326",
+  "dbfId": 116434,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 4,
+  "health": 4,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "在你的回合结束时，获取一张宝石特训。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "狡猾的渗透者",
+  "section": "被移除的随从",
+  "hsId": "BG36_330",
+  "dbfId": 132630,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "抉择：获得2次免费的刷新；或者获取3张鲜血宝石。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "刺棘开拓者",
+  "section": "被移除的随从",
+  "hsId": "BG31_327",
+  "dbfId": 116190,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 4,
+  "health": 5,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "每回合中有一张抉择牌可以同时拥有两种效果。（还剩1张！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "堑壕斗士",
+  "section": "被移除的随从",
+  "hsId": "BG34_684",
+  "dbfId": 126671,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "在你的回合结束时，获取一张查抄宝石。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "棘刺挖掘工",
+  "section": "被移除的随从",
+  "hsId": "BG36_331",
+  "dbfId": 132632,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 3,
+  "health": 6,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "进击：随机获取一张抉择牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "圈套陷阱师",
+  "section": "被移除的随从",
+  "hsId": "BG36_332",
+  "dbfId": 132634,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 4,
+  "health": 4,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "抉择：随机获取一张野猪人牌；或者使你的铸币上限提高1枚。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "热气球测绘员",
+  "section": "被移除的随从",
+  "hsId": "BG30_121",
+  "dbfId": 113152,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 3,
+  "health": 7,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "从你手牌中使用的鲜血宝石会额外施放一次。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "极速野猪骑士",
+  "section": "被移除的随从",
+  "hsId": "BG31_323",
+  "dbfId": 116195,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 6,
+  "health": 8,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "在你使用一张抉择牌后，本随从对你的所有野猪人各使用2张鲜血宝石。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "老牌恶匪",
+  "section": "被移除的随从",
+  "hsId": "BG36_341",
+  "dbfId": 132929,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 8,
+  "health": 8,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "抉择：本随从对你的所有随从各使用3张鲜血宝石；或者施放3次鲜血宝石弹幕。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "得胜的地卜术师",
+  "section": "被移除的随从",
+  "hsId": "BG36_370",
+  "dbfId": 134423,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 10,
+  "health": 10,
+  "minionTypeId": 43,
+  "minionTypeIds": [
+   43
+  ],
+  "text": "发动（2）：获取6张鲜血宝石。对你最左边的随从施放手牌中放不下的宝石。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "永恒骑士",
+  "section": "被移除的随从",
+  "hsId": "BG25_008",
+  "dbfId": 95261,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 4,
+  "health": 2,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "在本局对战中，每有一个友方永恒骑士死亡，便拥有+4/+2（无论本随从在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "遗骸看管者",
+  "section": "被移除的随从",
+  "hsId": "BG30_125",
+  "dbfId": 113158,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "亡语：召唤三个1/1的骷髅。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "丧钟死灵",
+  "section": "被移除的随从",
+  "hsId": "BG36_511",
+  "dbfId": 132322,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 3,
+  "health": 6,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "发动（1）：使一个不同的友方亡灵获得复生，然后消灭该亡灵以获得+4/+4。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "友善的恶鬼",
+  "section": "被移除的随从",
+  "hsId": "BG32_880",
+  "dbfId": 120219,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 6,
+  "health": 3,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "亡语：在本局对战中，你酒馆法术使随从额外获得+1攻击力。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "障蔽女妖",
+  "section": "被移除的随从",
+  "hsId": "BG36_514",
+  "dbfId": 133081,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 8,
+  "health": 8,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "在一个友方随从复生后，获得圣盾和+8/+8。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "德鲁斯特堕落屠夫",
+  "section": "被移除的随从",
+  "hsId": "BG32_324",
+  "dbfId": 120104,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 2,
+  "health": 7,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "复仇（4）：获取一张宰割。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "永恒召唤者",
+  "section": "被移除的随从",
+  "hsId": "BG25_009",
+  "dbfId": 95263,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 8,
+  "health": 1,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "复生。亡语：召唤1个永恒骑士。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "永恒大亨",
+  "section": "被移除的随从",
+  "hsId": "BG34_403",
+  "dbfId": 129263,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 4,
+  "health": 8,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "复仇（5）：召唤一个永恒骑士并使其立即发起攻击。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "小巫妖囤积者",
+  "section": "被移除的随从",
+  "hsId": "BG36_848",
+  "dbfId": 134492,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 9,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "复仇（3）：获取本场战斗中在你初始战队中的一个随从的一张原始版复制。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时尚魅影",
+  "section": "被移除的随从",
+  "hsId": "BG36_515",
+  "dbfId": 133083,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 6,
+  "health": 8,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "在一个友方随从复生后，使你最右边的亡灵获得等同于复生的随从攻击力的属性值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗悖论体",
+  "section": "被移除的随从",
+  "hsId": "BG36_360",
+  "dbfId": 134401,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 1,
+  "health": 1,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "在每局对战中，本随从都有不同的黑暗之赐，属性值和等级！",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗悖论体",
+  "section": "被移除的随从",
+  "hsId": "BG36_360t3",
+  "dbfId": 134704,
+  "type": "MINION",
+  "tier": 2,
+  "attack": 6,
+  "health": 2,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "每当你使用一张牌，获得+2生命值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗悖论体",
+  "section": "被移除的随从",
+  "hsId": "BG36_360t6",
+  "dbfId": 134710,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 4,
+  "health": 4,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "在本局对战中，你每触发过一次战吼，便拥有+4/+4（无论本随从在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗悖论体",
+  "section": "被移除的随从",
+  "hsId": "BG36_360t5",
+  "dbfId": 134708,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 2,
+  "health": 6,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "进击：随机获取一张你的多数随从的类型的随从牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗悖论体",
+  "section": "被移除的随从",
+  "hsId": "BG36_360t4",
+  "dbfId": 134706,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 8,
+  "health": 4,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "圣盾。本随从的圣盾承受3次伤害才会破灭。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "梦魇茶客",
+  "section": "被移除的随从",
+  "hsId": "BG32_111",
+  "dbfId": 120754,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "战吼，亡语：获取一张乱放的茶具。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "黑暗悖论体",
+  "section": "被移除的随从",
+  "hsId": "BG36_360t9",
+  "dbfId": 134716,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 10,
+  "health": 2,
+  "minionTypeId": 26,
+  "minionTypeIds": [
+   26
+  ],
+  "text": "亡语：召唤一个具有本随从属性值的魔像。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "可疑的监狱守卫",
+  "section": "被移除的随从",
+  "hsId": "BG36_345",
+  "dbfId": 132915,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "发动（1）：使另一个随从获得+3/+3。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "水果商贩",
+  "section": "被移除的随从",
+  "hsId": "BG36_346",
+  "dbfId": 132917,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 6,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "发动（1）：获取2张香蕉果盘。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "神圣先锋",
+  "section": "被移除的随从",
+  "hsId": "BG36_372",
+  "dbfId": 134409,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 10,
+  "health": 10,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "圣盾。如果你的生命值小于或等于15点，拥有+30/+30。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "胡蒙格斯",
+  "section": "被移除的随从",
+  "hsId": "BG32_341",
+  "dbfId": 121640,
+  "type": "MINION",
+  "tier": 4,
+  "attack": 5,
+  "health": 5,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "圣盾。你的酒馆法术使随从额外获得+1/+2。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "灾变先锋",
+  "section": "被移除的随从",
+  "hsId": "BG35_123",
+  "dbfId": 130884,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 10,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "在你的回合结束时，获取你施放的上一个酒馆法术的一张复制。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "红衣纳迪娜",
+  "section": "被移除的随从",
+  "hsId": "BGS_040",
+  "dbfId": 60629,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 8,
+  "health": 4,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "亡语：使3条友方的龙获得圣盾。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "泰瑞尔",
+  "section": "被移除的随从",
+  "hsId": "BG36_356",
+  "dbfId": 133438,
+  "type": "MINION",
+  "tier": 6,
+  "attack": 10,
+  "health": 10,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "发动（1）：将另一个随从的属性值变为50/50。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "联盟旗帜",
+  "section": "被移除的法术",
+  "hsId": "BG31_880",
+  "dbfId": 117567,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 1,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "抉择：使一个随从获得+3/+1；或者+1/+3。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "鲜血宝石弹幕",
+  "section": "被移除的法术",
+  "hsId": "BG34_689",
+  "dbfId": 126676,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 4,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "在本局对战中，在酒馆刷新后，使其中的随从获得+2/+2的鲜血宝石。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "甲虫恩泽",
+  "section": "被移除的法术",
+  "hsId": "BG28_603",
+  "dbfId": 110401,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 4,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "当你在战斗中有空位时，召唤两只2/2的甲虫并使其获得嘲讽。（还剩2只！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "无限潜力",
+  "section": "被移除的法术",
+  "hsId": "BG31_890",
+  "dbfId": 115910,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 4,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "抉择：发现一张你当前等级的随从牌；或者一张你当前等级的酒馆法术牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "威猛龙息",
+  "section": "被移除的法术",
+  "hsId": "BG36_246",
+  "dbfId": 132995,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 4,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "使你的随从获得+3/+2。对你的龙重复一次。对你具有圣盾的随从重复一次。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "腐泥侵蚀",
+  "section": "被移除的法术",
+  "hsId": "BG36_301t",
+  "dbfId": 132140,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 4,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "使你的随从获得+1/+1。如果你弃掉本牌，则施放两次。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "宰割",
+  "section": "被移除的法术",
+  "hsId": "BG28_604",
+  "dbfId": 110412,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 5,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "消灭一个友方亡灵。在本局对战中，你的亡灵拥有+8攻击力（无论它们在哪）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "供能腔",
+  "section": "被移除的法术",
+  "hsId": "BG36_371",
+  "dbfId": 134496,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 5,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "使你的神明获得+7/+7。如果你弃掉本牌，则施放两次。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "范达尔的佑护",
+  "section": "被移除的法术",
+  "hsId": "BG31_892",
+  "dbfId": 116221,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 6,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "发现一张抉择牌，这张牌会同时拥有两种效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲孢子蝠",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Giant_582",
+  "dbfId": 127719,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 9,
+  "health": 2,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "嘲讽。亡语：随机获取一张消耗为（2）或以上的酒馆法术牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲龙崽",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Giant_029",
+  "dbfId": 126511,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 3,
+  "health": 3,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "战斗开始时：使本随从和相邻的随从获得等同于你当前等级的属性值。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲红色雏龙",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Giant_091",
+  "dbfId": 127515,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 4,
+  "health": 6,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "战斗开始时：随机对两个敌方随从造成3点伤害。（在你使用一张龙牌后提升！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲飓风",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Giant_012",
+  "dbfId": 126346,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 6,
+  "health": 1,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "圣盾。风怒。复生",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲入殓师",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Giant_332",
+  "dbfId": 127446,
+  "type": "MINION",
+  "tier": 3,
+  "attack": 10,
+  "health": 10,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "每回合中，你召唤的一个随从获得复生。（还剩1个！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "弗洛格尔之力",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_HeroPowerSpell_016",
+  "dbfId": 127400,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 3,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "购买时施放将“愿者上钩”变为你的第二英雄技能。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲之果",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Treasure_620",
+  "dbfId": 129090,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 3,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "在本局对战中，在酒馆刷新后，施放意外之果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲戒指",
+  "section": "被移除的小型时空扭曲卡牌",
+  "hsId": "BG34_Treasure_608",
+  "dbfId": 127968,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 3,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "获取一张闪亮的戒指。在每个回合开始时重复一次。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲九蛙",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_309",
+  "dbfId": 127794,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 12,
+  "health": 12,
+  "minionTypeId": 20,
+  "minionTypeIds": [
+   20
+  ],
+  "text": "在你购买随从牌后，随机获取一张相同等级的酒馆法术牌。（还剩9张！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲书画家",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_PreMadeChamp_091",
+  "dbfId": 127976,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 12,
+  "health": 14,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "战吼，亡语，进击：随机获取一张酒馆法术牌。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲粗鄙小鬼",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_674",
+  "dbfId": 129083,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 12,
+  "health": 12,
+  "minionTypeId": 15,
+  "minionTypeIds": [
+   15
+  ],
+  "text": "亡语：召唤2个具有本随从最大属性值的小鬼。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲暮喉龙",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_PreMadeChamp_020",
+  "dbfId": 126563,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 14,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "复仇（1）：使你的龙获得+6/+4。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲钩尾",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_015",
+  "dbfId": 126349,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 12,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24,
+   23
+  ],
+  "text": "每当你施放一个酒馆法术，使你的随从获得+2/+2。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲增强幼龙",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_088",
+  "dbfId": 127133,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 6,
+  "minionTypeId": 24,
+  "minionTypeIds": [
+   24
+  ],
+  "text": "战斗开始时：使你的随从获得+5/+5。在你的回合结束时，提升此效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲艾库隆",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_040",
+  "dbfId": 126523,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 7,
+  "health": 4,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "圣盾。每当你使用一张随从牌，使其获得圣盾。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲岩石幼龙",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_675",
+  "dbfId": 129098,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 6,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18,
+   24
+  ],
+  "text": "战斗开始时：获得你在本回合中出售的所有随从的属性值。（0/0）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲旋流",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_686",
+  "dbfId": 129105,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 9,
+  "health": 9,
+  "minionTypeId": 18,
+  "minionTypeIds": [
+   18
+  ],
+  "text": "在本局对战中，你的元素使随从额外获得+3/+3。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲飓风机甲",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_599",
+  "dbfId": 127778,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 7,
+  "health": 5,
+  "minionTypeId": 17,
+  "minionTypeIds": [
+   17
+  ],
+  "text": "战斗开始时：复制你最左边的两个亡语（其他飓风机甲的除外）。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲暴亡龙践踏者",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_654",
+  "dbfId": 128175,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 6,
+  "health": 12,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11,
+   20
+  ],
+  "text": "在你召唤一个随从后，使你的随从永久获得+4攻击力。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲恶鬼",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_034",
+  "dbfId": 126516,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 10,
+  "health": 6,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "亡语：在本局对战中，你的酒馆法术使随从额外获得+2/+2。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲电台明星",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_330",
+  "dbfId": 127447,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 1,
+  "health": 1,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "亡语：获取击杀本随从的敌方随从的一张复制。复制具有所有生命值和附加效果。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲幸运彩蛋",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Giant_683",
+  "dbfId": 129124,
+  "type": "MINION",
+  "tier": 5,
+  "attack": 2,
+  "health": 2,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "两回合后，从三个等级7的金色随从中选择一个并变形成为该随从。（还剩2回合！）",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲克隆装置",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Treasure_302",
+  "dbfId": 127423,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 5,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "选择一个友方随从，召唤一个完全相同的复制。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "时空扭曲螺号",
+  "section": "被移除的大型时空扭曲卡牌",
+  "hsId": "BG34_Treasure_951",
+  "dbfId": 127706,
+  "type": "BATTLEGROUND_SPELL",
+  "tier": 5,
+  "attack": null,
+  "health": null,
+  "minionTypeId": 0,
+  "minionTypeIds": [
+   0
+  ],
+  "text": "选择一个友方鱼人，召唤一个完全相同的复制。",
+  "source": "hsbg.cards 37.2"
+ },
+ {
+  "name": "扩音机肖像",
+  "section": "被移除的小型饰品",
+  "hsId": "BG36_MagicItem_423",
+  "dbfId": 134439,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "随机获取一张磁力扩音机。在每个回合开始时，再获取一张。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "法术扳手",
+  "section": "被移除的小型饰品",
+  "hsId": "BG32_MagicItem_170",
+  "dbfId": 120864,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "在你使用一张磁力随从牌后，随机对一个友方机械施放维修作业。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "精神鞭笞者肖像",
+  "section": "被移除的小型饰品",
+  "hsId": "BG36_MagicItem_402",
+  "dbfId": 134638,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张残忍的精神鞭笞者。你的残忍的精神鞭笞者还会使相邻的随从获得属性值。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "狮子鱼肖像",
+  "section": "被移除的小型饰品",
+  "hsId": "BG36_MagicItem_201",
+  "dbfId": 133388,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张深潜狮子鱼。每当一只友方野兽攻击，使其获得+4/+2。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "透视玻璃杯",
+  "section": "被移除的小型饰品",
+  "hsId": "BG36_MagicItem_303",
+  "dbfId": 133346,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "随机获取一张抉择牌。在每个回合\n开始时，再获取一张。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "永恒肖像",
+  "section": "被移除的小型饰品",
+  "hsId": "BG30_MagicItem_301",
+  "dbfId": 111388,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张永恒骑士。战斗开始时：使你的永恒骑士获得嘲讽和复生。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "甲虫之戒",
+  "section": "被移除的小型饰品",
+  "hsId": "BG32_MagicItem_860",
+  "dbfId": 120760,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "复仇（5）：召唤一只2/2的甲虫，使其获得嘲讽。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "甲虫之戒",
+  "section": "被移除的大型饰品",
+  "hsId": "BG32_MagicItem_860",
+  "dbfId": 120760,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "复仇（5）：召唤一只2/2的甲虫，使其获得嘲讽。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "屠夫钩镰",
+  "section": "被移除的大型饰品",
+  "hsId": "BG30_MagicItem_406",
+  "dbfId": 111502,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张宰割。在每个回合开始时，再获取一张。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "转化者肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_600",
+  "dbfId": 134453,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张无面转化者。战斗开始时：使你的无面转化者获得复生。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "女沙皇肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG32_MagicItem_283",
+  "dbfId": 121130,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张蓄能女沙皇。你的蓄能女沙皇还会使随从获得生命值。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "逃兵肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_363",
+  "dbfId": 133714,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张\n金色的上进的逃兵。你的上锁宝箱提前1回合打开。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "永恒肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG30_MagicItem_301",
+  "dbfId": 111388,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张永恒骑士。战斗开始时：使你的永恒骑士获得嘲讽和复生。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "透视玻璃杯",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_303",
+  "dbfId": 133346,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "随机获取一张抉择牌。在每个回合\n开始时，再获取一张。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "飞天魔像肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG35_MagicItem_740",
+  "dbfId": 131138,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张坠落的飞天魔像。战斗开始时：使你的随从获得“亡语：使你的随从永久获得+3/+3。”",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "尖利肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_450",
+  "dbfId": 134637,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取2张尖利的鲨鱼。每当一个鱼饵死亡，使你的野兽获得+4/+4并提升此效果。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "测绘员肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG30_MagicItem_943",
+  "dbfId": 117856,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张热气球测绘员。从你手牌中使用的鲜血宝石使随从额外获得+6/+6。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "开拓者标签",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_308",
+  "dbfId": 133380,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "你的抉择牌同时拥有两种效果。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "扩音机肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_423",
+  "dbfId": 134439,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "随机获取一张磁力扩音机。在每个回合开始时，再获取一张。",
+  "source": "官方公告 37.2"
+ },
+ {
+  "name": "腐泥肖像",
+  "section": "被移除的大型饰品",
+  "hsId": "BG36_MagicItem_430",
+  "dbfId": 134443,
+  "type": "BATTLEGROUND_TRINKET",
+  "tier": null,
+  "attack": null,
+  "health": null,
+  "text": "获取一张腐泥侵蚀。在你弃掉一张法术牌后，获取一张腐泥侵蚀。",
+  "source": "官方公告 37.2"
+ }
+]

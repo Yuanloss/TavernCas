@@ -1,0 +1,373 @@
+{
+ "patch": "37.2",
+ "version": 1,
+ "cards": [
+  {
+   "name": "旅游大奖得主",
+   "before": "在你的回合开始时，如果本随从在上一场战斗中存活下来，将其移除并获取一份三连奖励。",
+   "after": "使命：一旦本随从在战斗中存活，获取一份三连奖励。",
+   "afterImage": "113128.webp",
+   "beforeImage": "113128-n.webp",
+   "afterImageId": "113128"
+  },
+  {
+   "name": "螳螂妖女皇",
+   "before": "战斗开始时：你每有一个随从类型，便从+5/+5，风怒，复生或嘲讽中获得一项。",
+   "after": "战斗开始时：你每有一个随从类型，获得+5/+5和一个随机额外关键词。",
+   "afterImage": "old-86783-mantid-queen.webp",
+   "beforeImage": "86783-n.webp",
+   "afterImageId": "86783"
+  },
+  {
+   "name": "魔刃豹",
+   "before": "召唤四只0/2并具有嘲讽的豹宝宝。",
+   "after": "亡语：召唤四只0/1并具有嘲讽的豹宝宝。",
+   "afterImage": "new-98831-manasaber.webp",
+   "beforeImage": "98831-n.webp",
+   "afterImageId": "98831"
+  },
+  {
+   "name": "金色魔刃豹",
+   "before": "召唤四只0/2并具有嘲讽的豹宝宝。",
+   "after": "亡语：召唤四只0/1并具有嘲讽的豹宝宝。"
+  },
+  {
+   "name": "巨大的金刚鹦鹉",
+   "before": "[等级4] 5/4。",
+   "after": "[等级3] 4/3。",
+   "afterImage": "old-62230-monstrous-macaw.webp",
+   "beforeImage": "62230-n.webp",
+   "afterImageId": "62230"
+  },
+  {
+   "name": "影舞者",
+   "before": "[等级5] 5/3。",
+   "after": "[等级4] 4/3。",
+   "afterImage": "old-120662-shadowdancer.webp",
+   "beforeImage": "120662-n.webp",
+   "afterImageId": "120662"
+  },
+  {
+   "name": "梦境审判官",
+   "before": "[等级6] 6/6。",
+   "after": "[等级5] 5/5。",
+   "afterImage": "old-120664-dream-inquisitor.webp",
+   "beforeImage": "120664-n.webp",
+   "afterImageId": "120664"
+  },
+  {
+   "name": "翡翠始祖雏龙",
+   "before": "0/4。在你的回合结束时，获得+1攻击力。",
+   "after": "0/3。在你的回合结束时，获得+1/+1。",
+   "afterImage": "old-105523-emerald-proto-whelp.webp",
+   "beforeImage": "105523-n.webp",
+   "afterImageId": "105523"
+  },
+  {
+   "name": "高效机师",
+   "before": "[等级4]战吼：触发一个友方随从的回合结束效果（小瞎眼除外）。",
+   "after": "[等级5]发动（1）：触发另一个友方随从的回合结束时效果。",
+   "afterImage": "old-116025-efficient-engineer.webp",
+   "beforeImage": "116025-n.webp",
+   "afterImageId": "116025"
+  },
+  {
+   "name": "虚空幼龙",
+   "before": "4/8。在你的回合结束时，使你的龙获得+1攻击力并提升此效果。",
+   "after": "4/12。在你的回合结束时，使你的龙获得+2/+2并提升此效果。",
+   "afterImage": "old-92397-nether-drake.webp",
+   "beforeImage": "92397-n.webp",
+   "afterImageId": "92397"
+  },
+  {
+   "name": "生火专家",
+   "before": "[等级6]",
+   "after": "[等级5]",
+   "afterImage": "old-105852-ignition-specialist.webp",
+   "beforeImage": "105852-n.webp",
+   "afterImageId": "105852"
+  },
+  {
+   "name": "温和的灯神",
+   "before": "[等级6]战吼，亡语：随机获取一张元素牌。",
+   "after": "[等级5]亡语：随机获取一张元素牌。",
+   "afterImage": "old-64062-gentle-djinni.webp",
+   "beforeImage": "64062-n.webp",
+   "afterImageId": "64062"
+  },
+  {
+   "name": "神圣火花机器人",
+   "before": "[等级5] 4/2。",
+   "after": "[等级4] 4/1。",
+   "afterImage": "old-123644-divine-sparkbot.webp",
+   "beforeImage": "123644-n.webp",
+   "afterImageId": "123644"
+  },
+  {
+   "name": "废铁枪骑士",
+   "before": "[等级6] 8/7。",
+   "after": "[等级5] 5/5。",
+   "afterImage": "old-126830-junk-jouster.webp",
+   "beforeImage": "126830-n.webp",
+   "afterImageId": "126830"
+  },
+  {
+   "name": "原始鱼人画家",
+   "before": "3/8。在你使用一张等级3或以下的牌后，使你的鱼人获得+3/+3。",
+   "after": "3/7。在你使用一张等级3或以下的牌后，使你的鱼人获得+4/+4。",
+   "afterImage": "old-122281-primitive-painter.webp",
+   "beforeImage": "122281-n.webp",
+   "afterImageId": "122281"
+  },
+  {
+   "name": "佩吉·斯特迪伯",
+   "before": "2/1。每当一张卡牌被置入你的手牌，使另一个友方海盗获得+2/+1。",
+   "after": "2/2。每当一张卡牌被置入你的手牌，使另一个友方海盗获得+2/+2。",
+   "afterImage": "old-97535-peggy-sturdybone.webp",
+   "beforeImage": "97535-n.webp",
+   "afterImageId": "97535"
+  },
+  {
+   "name": "老迈的船长",
+   "before": "[等级2] 2/3。每当你施放一个酒馆法术，获得+1/+1。",
+   "after": "[等级6] 6/6。每当你施放一个酒馆法术，使你的海盗获得+3/+2。",
+   "afterImage": "old-122921-wizened-captain.webp",
+   "beforeImage": "122921-n.webp",
+   "afterImageId": "122921"
+  },
+  {
+   "name": "血吻督军",
+   "before": "每当一个友方野猪人攻击，本随从对你的所有随从各使用2张鲜血宝石。",
+   "after": "每当一个友方进击随从攻击，本随从对你的所有随从各使用3张鲜血宝石。",
+   "afterImage": "old-122564-bloodsnout-warlord.webp",
+   "beforeImage": "122564-n.webp",
+   "afterImageId": "122564"
+  },
+  {
+   "name": "雷鸣憎恶",
+   "before": "[等级4]在战斗中，每当你召唤一个随从，使其获得+3/+3。如果你没有空位，则本随从永久获得+3/+3。",
+   "after": "[等级5]每当你召唤一个亡灵，永久获得+2/+2。（如果放不下，改为+6/+6！）",
+   "afterImage": "old-113156-thundering-abomination.webp",
+   "beforeImage": "113156-n.webp",
+   "afterImageId": "113156"
+  },
+  {
+   "name": "古墓捣蛋鬼",
+   "before": "[等级5]每当你即将召唤随从且你的战队放不下时，使你的随从永久获得+2/+2。",
+   "after": "[等级6]每当你即将召唤放不下的随从，使你的随从永久获得+2/+2。",
+   "afterImage": "old-114379-catacomb-crasher.webp",
+   "beforeImage": "114379-n.webp",
+   "afterImageId": "114379"
+  },
+  {
+   "name": "新锐植物学家",
+   "before": "[等级2] 3/4。抉择：在本局对战中，你的酒馆法术使随从额外获得+1攻击力；或者+1生命值。",
+   "after": "[等级3] 4/5。抉择：在本局对战中，你的酒馆法术使随从额外获得+2攻击力；或者+2生命值。",
+   "afterImage": "old-120223-intrepid-botanist.webp",
+   "beforeImage": "120223-n.webp",
+   "afterImageId": "120223"
+  },
+  {
+   "name": "辛多雷直射手",
+   "before": "进击：移除目标的复生和嘲讽。",
+   "after": "进击：移除目标的所有额外关键词。",
+   "afterImage": "old-95286-sindorei-straight-shot.webp",
+   "beforeImage": "95286-n.webp",
+   "afterImageId": "95286"
+  },
+  {
+   "name": "财宝鹦鹉",
+   "before": "一旦本随从造成35点伤害，获取一张点金之触。（还剩35点！）",
+   "after": "使命：一旦本随从造成35点伤害，获取一张点金之触。（还剩35点！）",
+   "afterImage": "132987.webp",
+   "beforeImage": "132987-n.webp",
+   "afterImageId": "132987"
+  },
+  {
+   "name": "邪火咒龙",
+   "before": "[等级5] 6/5。",
+   "after": "[等级6] 8/7。",
+   "afterImage": "old-120299-felfire-conjurer.webp",
+   "beforeImage": "120299-n.webp",
+   "afterImageId": "120299"
+  },
+  {
+   "name": "亚煞极",
+   "before": "亡语：召唤你在本场战斗中死亡的前2个畸变怪，且其具有其最大属性值（神明除外）。",
+   "after": "亡语：召唤你在本场战斗中死亡的前2个畸变怪，且其具有其最大属性值（神明除外）。",
+   "note": "开发团队注释：仅为表述改动。",
+   "afterImage": "132532.webp",
+   "beforeImage": "66196-n.webp",
+   "afterImageId": "66196"
+  },
+  {
+   "name": "克苏恩",
+   "before": "在本随从被唤醒后，使你的其他随从获得属性值，获得的总量为本随从的属性值。",
+   "after": "在本随从被唤醒后，使你的其他随从获得属性值，获得的总量为本随从的属性值。",
+   "note": "开发团队注释：仅为表述改动。",
+   "afterImage": "130610.webp",
+   "beforeImage": "58535-n.webp",
+   "afterImageId": "58535"
+  },
+  {
+   "name": "虚悯者",
+   "before": "当你出售本随从时，获取一张0/2并具有嘲讽的触手。",
+   "after": "当你出售本随从时，获取一张1/1的触手。",
+   "afterImage": "old-131694-zoatroid.webp",
+   "beforeImage": "131694-n.webp",
+   "afterImageId": "131694"
+  },
+  {
+   "name": "孢林卵怪",
+   "before": "亡语：召唤一条0/2并具有嘲讽的触手。使你的随从获得+1攻击力。",
+   "after": "亡语：召唤一条1/1的触手。使你的随从获得+1攻击力。",
+   "afterImage": "old-133104-underrot-spawn.webp",
+   "beforeImage": "133104-n.webp",
+   "afterImageId": "133104"
+  },
+  {
+   "name": "飘荡祭品",
+   "before": "",
+   "after": "现在拥有嘲讽词条。",
+   "afterImage": "old-133098-drifting-sacrifice.webp",
+   "beforeImage": "133098-n.webp",
+   "afterImageId": "133098"
+  },
+  {
+   "name": "预言者阿菲拉斯",
+   "before": "每当你弃掉一张牌，使你的神明获得+2/+1并提升此效果。",
+   "after": "每当你弃掉一张牌，使你的神明获得+1/+1并提升此效果。",
+   "afterImage": "old-130620-harbinger-aphlass.webp",
+   "beforeImage": "130620-n.webp",
+   "afterImageId": "130620"
+  },
+  {
+   "name": "深潜巨兽",
+   "before": "3/9。每当你召唤野兽时，使其获得+3攻击力并永久提升此效果。",
+   "after": "3/8。每当你召唤野兽时，使其获得+2攻击力并永久提升此效果。",
+   "afterImage": "old-130711-lurking-leviathan.webp",
+   "beforeImage": "130711-n.webp",
+   "afterImageId": "130711"
+  },
+  {
+   "name": "巨狼戈德林",
+   "before": "[等级5] 7/7。亡语：在本局对战中，你的野兽拥有+7/+7（无论它们在哪）。",
+   "after": "[等级6] 5/5。亡语：在本局对战中，你的野兽拥有+5/+5（无论它们在哪）。",
+   "afterImage": "old-59955-goldrinn-the-great-wolf.webp",
+   "beforeImage": "59955-n.webp",
+   "afterImageId": "59955"
+  },
+  {
+   "name": "恶魔干扰者",
+   "before": "4/7。每当你对本随从施放法术，使酒馆中的随从在本局对战中获得+1/+2。",
+   "after": "5/8。每当你对本随从施放法术，使酒馆中的随从在本局对战中获得+1/+1。",
+   "afterImage": "old-132901-devilish-distractor.webp",
+   "beforeImage": "132901-n.webp",
+   "afterImageId": "132901"
+  },
+  {
+   "name": "提克迪奥斯",
+   "before": "[等级5] 4/4。在你的英雄受到伤害后，使你的恶魔获得+4/+4。",
+   "after": "[等级6] 4/8。在你的英雄受到伤害后，使你的恶魔获得+2/+2。在你的回合结束时，提升此效果。",
+   "afterImage": "old-99228-tichondrius.webp",
+   "beforeImage": "99228-n.webp",
+   "afterImageId": "99228"
+  },
+  {
+   "name": "血色幸存飞龙",
+   "before": "一旦本随从的攻击力达到6点，永久获得圣盾。",
+   "after": "使命：一旦本随从的攻击力达到6点，永久获得圣盾。",
+   "afterImage": "129749.webp",
+   "beforeImage": "129749-n.webp",
+   "afterImageId": "129749"
+  },
+  {
+   "name": "石器时代顽石",
+   "before": "在你购买一个随从后，使其获得+20/+20并使其属性值翻倍。（每回合一次。）",
+   "after": "发动（0）：使你在本回合中购买的下一个随从获得+20/+20并使其属性值翻倍。",
+   "afterImage": "old-126959-stone-age-slab.webp",
+   "beforeImage": "126959-n.webp",
+   "afterImageId": "126959"
+  },
+  {
+   "name": "吵吵模组",
+   "before": "[等级3]",
+   "after": "[等级2]",
+   "afterImage": "old-96812-annoy-o-module.webp",
+   "beforeImage": "96812-n.webp",
+   "afterImageId": "96812"
+  },
+  {
+   "name": "救援机器人",
+   "before": "[等级3]2/1。亡语：获取一张维修作业。",
+   "after": "[等级4] 4/1。战吼，亡语：获取一张维修作业。",
+   "afterImage": "old-132895-rescue-bot.webp",
+   "beforeImage": "132895-n.webp",
+   "afterImageId": "132895"
+  },
+  {
+   "name": "气泡枪手",
+   "before": "2/3。",
+   "after": "2/2。",
+   "afterImage": "old-116178-bubble-gunner.webp",
+   "beforeImage": "116178-n.webp",
+   "afterImageId": "116178"
+  },
+  {
+   "name": "浅鳍秘法师",
+   "before": "[等级3] 4/4。",
+   "after": "[等级2] 3/3。",
+   "afterImage": "old-120215-shoalfin-mystic.webp",
+   "beforeImage": "120215-n.webp",
+   "afterImageId": "120215"
+  },
+  {
+   "name": "黑客鱼人",
+   "before": "战吼：使你的其他随从获得+3/+2。（你的战队中每有一个不同的额外关键词都会提升！）",
+   "after": "战吼：使你的其他随从获得+3/+2。你的战队中每有一个不同的额外关键词，重复一次。",
+   "afterImage": "old-115848-hackerfin.webp",
+   "beforeImage": "115848-n.webp",
+   "afterImageId": "115848"
+  },
+  {
+   "name": "凶饿的觅食者",
+   "before": "战斗开始时：当你有空位时，召唤你手牌中攻击力最高的鱼人，其登场仅限本场战斗。",
+   "after": "每场战斗中，当你有空位时，召唤你手牌中攻击力最高的鱼人，其登场仅限本场战斗。",
+   "note": "开发团队注释：仅为表述改动。"
+  },
+  {
+   "name": "冲浪的希尔梵",
+   "before": "[等级2] 1/2。在你的回合结束时，使相邻的随从获得+1攻击力。每有一个友方金色随从，重复一次。",
+   "after": "[等级3] 2/4。在你的回合结束时，使相邻的随从获得+2攻击力。每有一个友方金色随从，重复一次。",
+   "afterImage": "old-119994-surfing-sylvar.webp",
+   "beforeImage": "119994-n.webp",
+   "afterImageId": "119994"
+  },
+  {
+   "name": "掠夺大师钩牙",
+   "before": "5/5。在你发现一张牌后，使你的海盗获得+1/+1。（在本局对战中你每使用过一张金色随从牌都会提升！）",
+   "after": "8/8。在你发现一张牌后，使你的其他海盗获得+2/+2。（在本局对战中你每使用过一张金色随从牌都会提升！）",
+   "afterImage": "old-132925-hooktusk-master-marauder.webp",
+   "beforeImage": "132925-n.webp",
+   "afterImageId": "132925"
+  },
+  {
+   "name": "回响咆哮",
+   "before": "[3枚铸币]使一个友方随从获得“在你的回合结束时，获得+2/+2。”",
+   "after": "[2枚铸币]使一个友方随从获得“在你的回合结束时，获得+3/+3。”",
+   "note": "经过调整后的回归酒馆法术",
+   "afterImage": "old-104440-echoing-roar.webp",
+   "beforeImage": "104440-n.webp",
+   "afterImageId": "104440"
+  },
+  {
+   "name": "圣洁庇护",
+   "before": "[等级5]使你具有圣盾的随从获得+6攻击力。",
+   "after": "[等级4]使你具有圣盾的随从获得+4攻击力。",
+   "note": "经过调整后的回归酒馆法术",
+   "afterImage": "old-122899-sanctify.webp",
+   "beforeImage": "122899-n.webp",
+   "afterImageId": "122899"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "dataVersion": 2,
+  "fetchedAt": "2026-11-03T00:00:00.000Z",
+  "source": "api.hearthstonejson.com build 256589（37.0.3）+ 37.2 页面改动前数据",
+  "patch": "37.0.3",
+  "season": "酒馆战棋第14赛季 · 达拉然的黑暗之赐",
+  "seasonState": "archived",
+  "cardCount": 894,
+  "imageCount": 894,
+  "note": "按 37.0.3 官方数据重建：仅 S14 卡池；改动卡文本/数值取 37.2 页面「改动前」，卡图用 -old-*；英雄补英雄技能描述",
+  "poolRestricted": true
+}

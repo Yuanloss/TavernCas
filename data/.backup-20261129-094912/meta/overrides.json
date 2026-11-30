@@ -1,0 +1,1574 @@
+{
+ "58535": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "heroText": "古神恩典：在回合结束时，使一个友方随从获得+1/+1。重复0次。（每回合都会提升！）",
+  "source": "bg-db 37.2"
+ },
+ "59814": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "heroText": "香蕉明猩：在每个回合开始时，获取2张香蕉果盘，并使其他所有人获得一张。",
+  "source": "bg-db 37.2"
+ },
+ "59935": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "59955": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "61930": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "62230": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "64062": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "70790": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "80754": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "80755": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "86783": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "87084": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "92397": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "95286": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "96758": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "96812": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "97535": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "98592": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "98831": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "98889": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "98930": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "98946": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "99228": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "100596": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "酒馆法术回归"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "103698": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "104440": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "105523": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "105852": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "108432": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "108922": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从",
+   "受影响的卡牌"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "110642": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "113128": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "113156": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "113766": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "114379": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "114486": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "115848": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "116023": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "116025": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "116178": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "116697": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "119994": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120025": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120215": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120223": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120299": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120301": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120662": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120664": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "120681": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "121719": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "121720": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "121721": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "121722": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "122281": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "122562": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "122564": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "122737": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "122899": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "122921": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "126830": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "经过调整后的回归随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "126955": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "126959": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "129749": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "130078": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "130145": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "130149": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "130153": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "130620": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "130711": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "131216": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "131218": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "酒馆法术回归"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "131694": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "131698": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "132895": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "132901": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "132925": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "132987": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "133026": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "133098": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "133104": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134504": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "heroText": "黑暗仪式：随机获取2张随从牌。当你使用其中一张时，弃掉另一张。双人模式中，使用或传递其中一张时，都会弃掉另一张。",
+  "source": "bg-db 37.2"
+ },
+ "134513": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134521": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134523": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134525": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134527": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134529": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134533": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134535": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134537": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134539": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134541": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134543": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134547": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134549": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134555": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134557": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134573": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134577": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134579": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134581": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134585": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134587": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134589": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134593": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134595": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134609": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134611": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134613": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134615": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134619": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "134693": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "135013": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135023": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135215": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135222": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135223": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135224": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135225": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135226": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135238": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135242": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135260": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135473": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135479": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135611": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135699": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135703": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135705": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135872": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135874": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135876": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135914": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135916": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135940": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135977": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135981": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "135985": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136015": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136053": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136070": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136099": {
+  "status": "新增/回归",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [],
+  "heroText": "战术利刃（2枚铸币）：发现一个等级1的随从。（在本回合中你每购买过一个随从都会提升！）",
+  "source": "bg-db 37.2"
+ },
+ "136104": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "全新酒馆法术"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136106": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136108": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136110": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136112": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136123": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136125": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136127": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136129": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136159": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136214": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136236": {
+  "status": "新增/回归",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [],
+  "heroText": "永恒黎明：跳过你的第一回合，改为前往大型时空扭曲。锁定你在其中购买的牌，直到你花掉45枚铸币才可以使用。（还剩45枚！）",
+  "source": "bg-db 37.2"
+ },
+ "136260": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136262": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136344": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136346": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ },
+ "136591": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新随从"
+  ],
+  "source": "bg-db 37.2"
+ }
+}

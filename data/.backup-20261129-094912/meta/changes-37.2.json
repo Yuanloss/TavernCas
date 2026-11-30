@@ -1,0 +1,155 @@
+{
+ "patch": "37.2",
+ "source": "hs.blizzard.cn/news/24316976 + bg-db 37.2",
+ "categories": [
+  "新英雄",
+  "英雄改动",
+  "英雄对局限制",
+  "神明（旧神）",
+  "机制与系统",
+  "其他内容"
+ ],
+ "glossary": "畸变怪＝种族；畸变（模式）＝全局规则；神明＝旧神（克苏恩 / 亚煞极 / 恩佐斯）",
+ "entries": [
+  {
+   "category": "新英雄",
+   "name": "伊特努丝",
+   "detail": "第一回合直接进入大型时空扭曲；锁定的牌需花掉 45 枚铸币后解锁。",
+   "cardId": 136236,
+   "hasImage": true
+  },
+  {
+   "category": "新英雄",
+   "name": "大头目梵妮莎",
+   "detail": "2 费发现一个等级 1 随从；本回合每购买一个随从，发现等级提升 1。",
+   "cardId": 136099,
+   "hasImage": true
+  },
+  {
+   "category": "英雄改动",
+   "name": "穆克拉",
+   "detail": "改为「香蕉明猩」：每回合开始获取 2 张香蕉果盘，其他所有人各获 1 张。",
+   "cardId": 59814,
+   "hasImage": true
+  },
+  {
+   "category": "英雄对局限制",
+   "name": "克隆大师泽里克",
+   "detail": "解除时空扭曲限制。",
+   "cardId": 117409,
+   "hasImage": true
+  },
+  {
+   "category": "英雄对局限制",
+   "name": "辛达苟萨",
+   "detail": "海盗对局中禁用。",
+   "cardId": 58435,
+   "hasImage": true
+  },
+  {
+   "category": "英雄对局限制",
+   "name": "米尔豪斯·法力风暴",
+   "detail": "海盗对局中禁用。",
+   "cardId": 60366,
+   "hasImage": true
+  },
+  {
+   "category": "英雄对局限制",
+   "name": "无限巨龙姆诺兹多",
+   "detail": "不再在畸变怪对局中禁用。",
+   "cardId": 127696,
+   "hasImage": true
+  },
+  {
+   "category": "英雄对局限制",
+   "name": "米罗克",
+   "detail": "不再在畸变怪对局中禁用。",
+   "cardId": 129173,
+   "hasImage": true
+  },
+  {
+   "category": "神明（旧神）",
+   "name": "克苏恩",
+   "detail": "神明召唤：仍需 4 个友方畸变怪（种族）死亡。",
+   "cardId": 58535,
+   "hasImage": true
+  },
+  {
+   "category": "神明（旧神）",
+   "name": "亚煞极",
+   "detail": "神明召唤：仍需 4 个友方畸变怪（种族）死亡。",
+   "cardId": 66196,
+   "hasImage": true
+  },
+  {
+   "category": "神明（旧神）",
+   "name": "恩佐斯",
+   "detail": "新神明：只需 3 个友方畸变怪（种族）死亡；所有神明改为在最近死亡的畸变怪处召唤。",
+   "cardId": 66483,
+   "hasImage": true
+  },
+  {
+   "category": "机制与系统",
+   "name": "使命",
+   "detail": "完成卡牌指定目标后获得一次性奖励；部分卡显示剩余计数。",
+   "cardId": 136159,
+   "hasImage": true
+  },
+  {
+   "category": "机制与系统",
+   "name": "坚韧",
+   "detail": "被攻击时受到的伤害减半（向上取整）；加入额外关键词池，潜行暂时退出。",
+   "cardId": 134521,
+   "hasImage": true
+  },
+  {
+   "category": "机制与系统",
+   "name": "元素祈咒",
+   "detail": "四种酒馆法术提供属性；对元素施放时额外给予直到下回合的关键词。",
+   "cardId": 135223,
+   "hasImage": true
+  },
+  {
+   "category": "机制与系统",
+   "name": "时空扭曲酒馆回归",
+   "detail": "第 6 / 第 9 回合用时光标记购买特殊牌。",
+   "cardId": 129090,
+   "hasImage": true
+  },
+  {
+   "category": "机制与系统",
+   "name": "饰品轮换下线",
+   "detail": "37.2 上线时饰品机制轮换下线（37.0.3 仍保留）。",
+   "cardId": 121132,
+   "hasImage": true
+  },
+  {
+   "category": "其他内容",
+   "name": "竞技模式调整",
+   "detail": "公告包含竞技模式更新（选牌与轮抽规则），本工具不展开。",
+   "cardId": null,
+   "hasImage": false
+  },
+  {
+   "category": "其他内容",
+   "name": "限时乱斗双打",
+   "detail": "37.2 期间限时开放双人乱斗模式。",
+   "cardId": null,
+   "hasImage": false
+  },
+  {
+   "category": "其他内容",
+   "name": "赠送五张活动卡牌",
+   "detail": "活动期间登录赠送 5 张新卡牌。",
+   "cardId": null,
+   "hasImage": false
+  },
+  {
+   "category": "其他内容",
+   "name": "奖励路线与外观更新",
+   "detail": "新增奖励路线奖励与英雄皮肤等外观。",
+   "cardId": null,
+   "hasImage": false
+  }
+ ]
+}

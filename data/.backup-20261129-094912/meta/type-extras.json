@@ -1,0 +1,14 @@
+{
+  "minionTypes": [
+    {
+      "id": 126,
+      "name": "畸变怪",
+      "extra": true
+    },
+    {
+      "id": 26,
+      "name": "全种族",
+      "extra": true
+    }
+  ]
+}

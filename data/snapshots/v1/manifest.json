@@ -1,0 +1,12 @@
+{
+  "dataVersion": 1,
+  "fetchedAt": "2026-11-28T13:39:09.442Z",
+  "source": "webapi.blizzard.cn",
+  "patch": "37.2",
+  "season": "酒馆战棋第15赛季 · 扭曲帝国",
+  "seasonState": "preview",
+  "cardCount": 881,
+  "imageCount": 881,
+  "note": "37.2 预览快照；已按 hsbg 索引 + 游戏 dbf 校正文本并补录漏卡",
+  "correctedAt": "2026-11-23T18:00:00.000Z"
+}

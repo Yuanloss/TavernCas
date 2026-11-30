@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>TavernCas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img class="logo" src="/icon.png" alt="TavernCas" width="38" height="38">
+    <div class="brand-text">
+      <h1>TavernCas</h1>
+      <p>酒馆战棋卡牌资料与版本对比</p>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <button id="patchBtn" class="ghost">补丁说明</button>
+    <button id="listsBtn" class="ghost">清单</button>
+    <button id="mechanicsBtn" class="ghost">机制看板</button>
+    <button id="exportNotesBtn" class="ghost">导出批注</button>
+    <button id="importBtn" class="ghost">导入数据</button>
+    <button id="obsBtn" class="ghost">OBS 用法</button>
+    <button id="compareBtn" class="ghost" hidden>对比 0</button>
+    <button id="aboutBtn" class="ghost">关于</button>
+    <button id="themeBtn" class="ghost" title="切换日间 / 夜间">🌙 夜间</button>
+    <span class="update-status" id="updateStatus"></span>
+    <label class="snapshot">
+      <span>数据版本</span>
+      <select id="versionSelect"></select>
+    </label>
+    <div class="snapshot-meta" id="snapshotMeta"></div>
+  </div>
+</header>
+
+<nav class="toolbar">
+  <div class="tabs-row">
+    <nav class="tabs" id="poolTabs"></nav>
+    <div class="mode-seg" id="modeSeg" title="单双打（可多选：都选=全部）">
+      <button class="mode-btn" data-mode="solos" title="单打"><img src="/assets/mode-solo.png" alt="单打"></button>
+      <button class="mode-btn" data-mode="duos" title="双打"><img src="/assets/mode-duo.png" alt="双打"></button>
+    </div>
+  </div>
+  <div class="tb-search">
+    <input id="search" type="search" placeholder="搜索卡名或文本，如“铜须  亡语”（ / 聚焦）" autocomplete="off">
+    <select id="sortSelect" title="等级排序">
+      <option value="tier">等级：低到高</option>
+      <option value="tierDesc">等级：高到低</option>
+      <option value="attack">攻击：高到低</option>
+      <option value="health">血量：高到低</option>
+      <option value="name">名称</option>
+    </select>
+  </div>
+  <div class="filter-panel">
+    <div class="f-row" id="rowTier"><span class="f-label">等级</span><div class="f-body" id="tierChips"></div></div>
+    <div class="f-row" id="rowSize"><span class="f-label">大小</span><div class="f-body" id="sizeChips"></div></div>
+    <div class="f-row" id="rowKind"><span class="f-label">类别</span><div class="f-body" id="kindChips"></div></div>
+    <div class="f-row" id="rowRace"><span class="f-label">种族</span><div class="f-body" id="raceChips"></div></div>
+    <div class="f-row" id="rowChange"><span class="f-label">改动卡牌</span><div class="f-body" id="changeChips"></div></div>
+    <div class="f-row" id="rowKeyword"><span class="f-label">关键词</span><div class="f-body" id="keywordChips"></div></div>
+    <div class="f-row f-bottom">
+      <button id="notesOnlyBtn" class="tab">仅看已评</button>
+      <button id="resetBtn" class="ghost">重置</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>没有匹配的卡牌</p>
+</main>
+
+<aside class="drawer" id="drawer" hidden>
+  <div class="drawer-bar">
+    <span id="drawerTitle">卡牌详情</span>
+    <button class="drawer-close" id="drawerClose" title="关闭（Esc）">✕</button>
+  </div>
+  <div class="cols">
+    <section class="col" id="colMain">
+  <div class="drawer-card">
+    <img id="detailImg" alt="">
+    <button class="gold-toggle" id="goldToggle">切金色 G</button>
+  </div>
+  <div class="col-tools">
+    <button class="ghost" id="addCompareBtn" title="把这张卡加入对比，再继续挑其他卡（C）">＋ 添加对比</button>
+    <button class="ghost" id="bigPicBtn" title="查看这张卡的大图（B）">查看大图</button>
+  </div>
+  <h2 id="detailName"></h2>
+  <div class="badges" id="detailBadges"></div>
+  <p class="detail-text" id="detailText"></p>
+  <dl class="detail-meta" id="detailMeta"></dl>
+  <div class="note" id="noteBlock">
+    <h3>我的评注</h3>
+    <div class="note-row">
+      <select id="noteRating">
+        <option value="">未评级</option>
+        <option value="S">S · 夯</option>
+        <option value="A">A · 顶级</option>
+        <option value="B">B · 人上人</option>
+        <option value="C">C · NPC</option>
+        <option value="D">D · 拉完了</option>
+      </select>
+      <span class="note-status" id="noteStatus"></span>
+    </div>
+    <textarea id="noteText" rows="3" placeholder="一句话点评，自动保存"></textarea>
+  </div>
+  <div class="related" id="detailRelated"></div>
+  <div class="drawer-nav">
+    <button id="prevBtn" class="ghost">← 上一张</button>
+    <span id="navPos"></span>
+    <button id="nextBtn" class="ghost">下一张 →</button>
+  </div>
+    </section>
+
+  </div>
+</aside>
+
+<div class="modal" id="compareModal" hidden>
+  <div class="modal-box cmp-box">
+    <div class="modal-head">
+      <h2>对比 <span class="cmp-count" id="cmpTitle">0 / 7</span></h2>
+      <span class="compare-acts">
+        <button class="ghost" id="cmpAddBtn" title="继续往对比里加卡">＋ 增加</button>
+        <button class="ghost" id="clearCompareBtn" title="清空全部对比卡">清空</button>
+        <button class="drawer-close" id="cmpClose" title="关闭，回到筛选页面（Esc）">✕</button>
+      </span>
+    </div>
+    <p class="cmp-tip">点上方卡片看它的详情 · 拖动卡片可调整顺序 · 「＋ 增加」回选卡模式继续加</p>
+    <div class="cmp-strip" id="cmpStrip"></div>
+    <div class="cmp-detail" id="cmpDetail"></div>
+  </div>
+</div>
+
+<div class="modal" id="aboutModal" hidden>
+  <div class="modal-box about-box">
+    <div class="about-head">
+      <img class="about-logo" src="/icon.png" alt="TavernCas">
+      <div class="about-title">
+        <h2>TavernCas <span class="about-ver" id="aboutVersion">v—</span></h2>
+        <p class="about-tagline">炉石传说酒馆战棋 · 卡牌资料 / 版本对比 / 补丁说明</p>
+      </div>
+      <button class="drawer-close" id="aboutClose" title="关闭（Esc）">✕</button>
+    </div>
+
+    <div class="about-body">
+      <div class="about-stats" id="aboutStats"></div>
+
+      <div class="about-cols">
+        <section class="about-card">
+          <h3>数据来源</h3>
+          <ul class="about-list" id="aboutSources">
+            <li>卡牌与卡图：暴雪国服卡池接口 <code>webapi.blizzard.cn</code></li>
+            <li>补丁说明：官方公告 <code>hs.blizzard.cn/news/24316976</code></li>
+            <li>37.2 预览与移除名单：社区数据 <code>bg-db.pages.dev</code>（旅法师营地「跳刀亚瑟」）</li>
+            <li>英雄技能 / 护甲 / 伙伴：HearthstoneJSON <code>api.hearthstonejson.com</code></li>
+            <li>被移除卡、时空扭曲与伙伴卡图：<code>hearthstone.wiki.gg</code></li>
+            <li>37.2 卡图索引与游戏客户端补全：本地 <code>dbf.unity3d</code> + hsbg.cards</li>
+          </ul>
+        </section>
+
+        <section class="about-card">
+          <h3>功能与快捷键</h3>
+          <div class="about-links">
+            <a href="/">资料库</a>
+            <a href="/patch">补丁说明</a>
+            <a href="/lists">清单与素材</a>
+            <a href="/mechanics">机制看板</a>
+            <a href="/panel">OBS 投屏</a>
+          </div>
+          <ul class="about-kbd">
+            <li><kbd>/</kbd> 搜索</li>
+            <li><kbd>←</kbd><kbd>→</kbd> 上一张 / 下一张</li>
+            <li><kbd>G</kbd> 金色卡图</li>
+            <li><kbd>C</kbd> 对比选卡</li>
+            <li><kbd>Esc</kbd> 关闭详情 / 弹层</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="about-card">
+        <h3>致谢</h3>
+        <ul class="about-list">
+          <li>暴雪娱乐《炉石传说》团队：卡牌数据、卡图与 37.2 官方公告</li>
+          <li>旅法师营地「跳刀亚瑟」：bg-db 的 37.2 预览数据与移除名单</li>
+          <li>HearthstoneJSON / HearthSim 社区：英雄技能、护甲、伙伴与历史版本数据</li>
+          <li>Hearthstone Wiki 社区：被移除卡、时空扭曲与伙伴的中文卡图</li>
+          <li>Dan Scott：鲍勃（Bob the Bartender）立绘，本工具图标取自该作</li>
+        </ul>
+      </section>
+
+      <section class="about-card">
+        <h3>维护</h3>
+        <div class="about-meta" id="aboutAuthor">—</div>
+        <div class="about-meta" id="aboutData">—</div>
+        <div class="about-meta" id="aboutRuntime">—</div>
+        <div class="note-row">
+          <button class="tab active" id="updateBtn">更新与数据</button>
+          <button class="ghost" id="aboutLogsBtn">显示日志</button>
+          <span class="note-status" id="aboutLogsStatus"></span>
+        </div>
+        <pre class="about-logs" id="aboutLogs" hidden></pre>
+      </section>
+
+      <p class="about-legal">非官方个人作品，与暴雪娱乐无关。卡牌名称、卡图与公告内容版权归暴雪娱乐所有，仅用于学习与内容创作。</p>
+    </div>
+  </div>
+</div>
+<div class="modal" id="updateModal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>更新中心</h2>
+      <button class="drawer-close" id="updateClose" title="关闭（Esc）">✕</button>
+    </div>
+
+    <section class="upd-block">
+      <h3>① 数据：本地抓取</h3>
+      <p class="hint">从官方卡池接口 + 社区数据源抓取最新卡牌、卡图、补丁说明。这是当前的主力方式。</p>
+      <div class="note-row">
+        <button class="tab active" id="updFetchBtn">抓取最新数据</button>
+        <span class="note-status" id="updFetchStatus"></span>
+      </div>
+    </section>
+
+    <section class="upd-block">
+      <h3>② 数据 / 软件：校验更新服务器</h3>
+      <p class="hint">填你自己的服务器地址（可留空）。服务器根目录放 <code>manifest.json</code>，文件通过 <code>/files/&lt;path&gt;</code> 提供。</p>
+      <div class="note-row">
+        <input id="updBaseUrl" type="url" placeholder="https://your-server.example/taverncas" style="flex:1">
+        <button class="ghost" id="updSaveCfg">保存地址</button>
+        <button class="tab active" id="updCheckBtn">检查远端</button>
+      </div>
+      <div class="upd-result" id="updRemoteResult">尚未检查</div>
+      <div class="note-row">
+        <button class="ghost" id="updPullBtn" disabled>补下缺失文件</button>
+        <span class="note-status" id="updPullStatus"></span>
+      </div>
+    </section>
+
+    <section class="upd-block">
+      <h3>③ 结果提示</h3>
+      <div class="upd-tips" id="updTips">—</div>
+    </section>
+  </div>
+</div>
+<div class="modal" id="importModal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>导入自己的数据</h2>
+      <button class="drawer-close" id="importClose" title="关闭（Esc）">✕</button>
+    </div>
+    <p class="hint">支持两种格式，导入后立刻生效并覆盖同 id 的官方数据：</p>
+    <div class="note-row">
+      <select id="importMode">
+        <option value="overrides">覆盖层 overrides（推荐）</option>
+        <option value="cards">完整卡牌 cards</option>
+      </select>
+      <input type="file" id="importFile" accept=".json,application/json">
+    </div>
+    <textarea id="importText" rows="10" placeholder='{
+  "136159": { "status": "新增", "sections": ["新随从"] },
+  "105752": { "name": "香蕉果盘", "text": "使一个随从获得 +2/+2。" }
+}'></textarea>
+    <div class="note-row">
+      <button class="tab active" id="importRun">导入</button>
+      <span class="note-status" id="importStatus"></span>
+    </div>
+    <p class="hint">overrides 的键是卡牌 id（数字），值会合并进 data/meta/overrides.json；cards 会写进 data/meta/custom.json 并合并到卡池。</p>
+  </div>
+</div>
+<div class="lightbox" id="lightbox" hidden>
+  <img id="lightboxImg" alt="">
+  <div class="lightbox-bar">
+    <span id="lightboxName"></span>
+    <span class="lightbox-hint">G 切金色 · Esc 关闭</span>
+    <button class="ghost" id="lightboxClose">✕</button>
+  </div>
+</div>
+<div class="pickbar" id="pickbar" hidden>
+  <span id="pickbarText">选卡模式：点卡面加入对比（0 / 7）</span>
+  <button class="ghost" id="pickbarDone">完成（Esc）</button>
+</div>
+
+
+<div class="modal" id="helpModal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>把 TavernCas 挂到 OBS / 直播里</h2>
+      <button class="drawer-close" id="helpClose" title="关闭（Esc）">✕</button>
+    </div>
+    <ol class="help-steps">
+      <li>
+        <strong>① 拿到投屏画面</strong>
+        <p>先在这个界面点顶部「投屏」——它会把<em>当前筛选结果</em>按顺序推给投屏页面并打开；也可以在 OBS 里直接加源。</p>
+        <div class="copy-row">
+          <button class="ghost" id="openPanelBtn">打开投屏页面试试</button>
+          <span class="hint">页面里按 ← → 切卡、G 切金色、H 隐藏底部提示</span>
+        </div>
+      </li>
+      <li>
+        <strong>② OBS 里添加「浏览器」源</strong>
+        <p>来源 → 加号 → 浏览器，粘贴下面地址；宽度建议 800、高度 1000（卡面是 3:4 竖图）。</p>
+        <div class="copy-row">
+          <code id="panelUrl">http://127.0.0.1:5178/panel</code>
+          <button class="ghost" data-copy="http://127.0.0.1:5178/panel">复制</button>
+        </div>
+        <p class="hint">页面本身是透明底、只有卡面，所以叠在游戏画面上不用抠像；OBS 里不用勾「关闭源时关闭」之类的选项。</p>
+      </li>
+      <li>
+        <strong>③ 切卡</strong>
+        <p>三种方式，随你顺手：</p>
+        <ul>
+          <li>OBS 里选中这个浏览器源 → 右键「交互」→ 直接在预览里按 <kbd>←</kbd> <kbd>→</kbd> 切卡、<kbd>G</kbd> 切金色、<kbd>H</kbd> 隐藏底部提示</li>
+          <li>回到 TavernCas 主界面，改筛选后再点「投屏」，整批重新推送</li>
+          <li>用 Stream Deck / 手机快捷指令直接打接口（见下）</li>
+        </ul>
+      </li>
+      <li>
+        <strong>④ 外部控制接口（可选）</strong>
+        <p>不切窗口、不用交互也能翻卡，适合 Stream Deck 或剪辑时对齐。</p>
+        <div class="copy-row"><code>POST /api/panel/step {"delta":1}</code><button class="ghost" data-copy="http://127.0.0.1:5178/api/panel/step">复制地址</button></div>
+        <div class="copy-row"><code>POST /api/panel/toggle-gold</code><button class="ghost" data-copy="http://127.0.0.1:5178/api/panel/toggle-gold">复制地址</button></div>
+        <div class="copy-row"><code>POST /api/panel/ids {"ids":[136159,116178],"index":0}</code><button class="ghost" data-copy="http://127.0.0.1:5178/api/panel/ids">复制地址</button></div>
+      </li>
+      <li>
+        <strong>⑤ 录点评视频的用法</strong>
+        <p>主界面「清单」→ 勾掉不想讲的卡 →「导出素材包」拿到讲稿和卡图；再把剩下的卡「投屏」，录制时一路 <kbd>→</kbd> 讲下去。评注里的评级会自动进讲稿。</p>
+      </li>
+    </ol>
+    <div class="help-warn">
+      <strong>采集黑屏？</strong> 不要用「窗口采集」抓 Edge 应用窗口（透明/GPU 合成容易黑），用上面的「浏览器」源。<br>
+      <strong>打不开 / 端口被占？</strong> 看 <code>S:\TavernCas\logs\serve.log</code>；改过端口（<code>TAVERNCAS_PORT</code>）记得同步改 OBS 源地址。
+    </div>
+  </div>
+</div>
+<script src="/shell.js" type="module"></script>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

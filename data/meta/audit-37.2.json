@@ -1,0 +1,81 @@
+{
+ "errors": [],
+ "warnings": [],
+ "info": {
+  "files": {
+   "v1": 577182,
+   "v2": 600554,
+   "pool": 228572,
+   "overrides": 96970,
+   "changed": 111370,
+   "removed": 61439,
+   "community": 707532,
+   "hsbg": 670715,
+   "staying": 80560,
+   "dicts": 4145,
+   "trinket_extras": 7840,
+   "mechanics": 4204,
+   "heroes": 151364,
+   "changes": 4414
+  },
+  "v1": {
+   "count": 881,
+   "types": {
+    "饰品": 242,
+    "英雄": 125,
+    "畸变": 75,
+    "法术": 35,
+    "奖励": 38,
+    "随从": 286,
+    "酒馆法术": 80
+   }
+  },
+  "dualRace": 18,
+  "keywordDict": 26,
+  "keywordNewUsage": {
+   "434": 16,
+   "443": 13,
+   "442": 3,
+   "427": 20,
+   "444": 4,
+   "334": 24
+  },
+  "v2": {
+   "count": 894,
+   "types": {
+    "酒馆法术": 76,
+    "随从": 289,
+    "奖励": 38,
+    "法术": 35,
+    "畸变": 75,
+    "英雄": 123,
+    "饰品": 258
+   },
+   "minions": 289
+  },
+  "pool": {
+   "timewarp": 230,
+   "timewarpCurrent": 206,
+   "timewarpRemoved": 24,
+   "buddy": 114,
+   "sizes": {
+    "small": 106,
+    "large": 124
+   }
+  },
+  "overrides": 384,
+  "changed": 79,
+  "removed": 166,
+  "hsbg": {
+   "cards": 732,
+   "sections": 27,
+   "staying": 217,
+   "highlights": [
+    "keywords",
+    "gods"
+   ]
+  },
+  "mechanics": 16,
+  "images": 2384
+ }
+}
