@@ -1,5 +1,7 @@
 import path from 'node:path';
 import fs from 'node:fs';
+import crypto from 'node:crypto';
+import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { app, BrowserWindow, Menu, shell, screen, ipcMain, Tray, nativeImage } from 'electron';
 
@@ -71,8 +73,40 @@ async function waitForServer(timeoutMs = 20000) {
   return false;
 }
 
+const ORIGIN = 'http://127.0.0.1:' + port + '/';
+// 优先加载 Vue 版（/next/），没有构建产物时回退到旧版
+let UI_URL = ORIGIN;
+try {
+  const r = await fetch(ORIGIN + 'next/');
+  if (r.ok) UI_URL = ORIGIN + 'next/';
+} catch {}
+log('UI 入口: ' + UI_URL);
+
 const APP_ID = 'com.taverncas.app';
 const ICON = path.join(here, 'icon.ico');
+
+// 云端 API 使用自签证书；按指纹固定（cert pinning），只信任打包进来的这一张
+const CLOUD_ORIGIN = 'https://58.87.104.12:8443';
+let cloudFingerprint = '';
+try {
+  cloudFingerprint = new crypto.X509Certificate(fs.readFileSync(path.join(here, 'cloud-cert.pem'))).fingerprint256;
+} catch (e) {
+  log('云端证书未找到，登录/评分/留言将不可用: ' + e);
+}
+app.on('certificate-error', (event, webContents, url, error, certificate, callback) => {
+  try {
+    if (url.startsWith(CLOUD_ORIGIN) && cloudFingerprint) {
+      const fp = new crypto.X509Certificate(certificate.data).fingerprint256;
+      if (fp === cloudFingerprint) {
+        event.preventDefault();
+        callback(true);
+        return;
+      }
+      log('云端证书指纹不匹配，已拒绝: ' + url);
+    }
+  } catch (e) {}
+  callback(false);
+});
 
 function fitSize(width, height) {
   const work = screen.getPrimaryDisplay().workAreaSize;
@@ -107,6 +141,19 @@ function makeWindow(url, width, height) {
     },
   });
   win.setMenuBarVisibility(false);
+  win.webContents.on('context-menu', (_event, params) => {
+    const items = [];
+    if (params.selectionText && params.selectionText.trim()) {
+      items.push({ role: 'copy', label: '复制' });
+    }
+    if (params.isEditable) {
+      items.push({ role: 'cut', label: '剪切' });
+      items.push({ role: 'paste', label: '粘贴' });
+    }
+    if (items.length) items.push({ type: 'separator' });
+    items.push({ role: 'selectAll', label: '全选' });
+    Menu.buildFromTemplate(items).popup({ window: win });
+  });
   try { win.setIcon(ICON); } catch {}
   const pushState = () => {
     if (!win.isDestroyed()) win.webContents.send('win:state', { maximized: win.isMaximized() });
@@ -148,7 +195,7 @@ let quitting = false;
 
 function showMain() {
   if (!mainWindow || mainWindow.isDestroyed()) {
-    mainWindow = makeWindow('http://127.0.0.1:' + port + '/', 1480, 940);
+    mainWindow = makeWindow(UI_URL, 1480, 940);
     return;
   }
   if (mainWindow.isMinimized()) mainWindow.restore();
@@ -215,21 +262,104 @@ ipcMain.on('win:close', (event) => {
   if (win) win.close();
 });
 
+ipcMain.handle('update:install', async (_event, payload) => {
+  const pkg = String(payload?.packagePath || '');
+  const kind = payload?.kind === 'core' ? 'core' : payload?.kind === 'standalone' ? 'standalone' : 'desktop';
+  if (!pkg || !fs.existsSync(pkg)) throw new Error('更新包不存在');
+  const appRoot = path.dirname(process.execPath);
+  // core 只覆盖 resources/app（web/主进程/工具），保留 data
+  const targetRoot = kind === 'core' ? path.join(appRoot, 'resources', 'app') : appRoot;
+  const updates = path.join(targetRoot, 'updates');
+  fs.mkdirSync(updates, { recursive: true });
+  const script = path.join(updates, 'apply-update.ps1');
+  const ps = [
+    'param([int]$WaitPid,[string]$Root,[string]$Package,[string]$Kind,[string]$ExePath,[string]$Version)',
+    "$log = Join-Path $Root 'updates\\update.log'",
+    'function Log($m) { Add-Content -LiteralPath $log -Value ("[" + (Get-Date -Format "yyyy-MM-dd HH:mm:ss") + "] " + $m) }',
+    "Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue",
+    'try { Wait-Process -Id $WaitPid -Timeout 30 -ErrorAction SilentlyContinue } catch {}',
+    'Start-Sleep -Milliseconds 800',
+    'try {',
+    "  if ($Kind -eq 'standalone') {",
+    '    Copy-Item -LiteralPath $Package -Destination $ExePath -Force',
+    '  } else {',
+    "    $stage = Join-Path $Root 'updates\\staging'",
+    '    Remove-Item $stage -Recurse -Force -ErrorAction SilentlyContinue',
+    '    New-Item -ItemType Directory -Path $stage -Force | Out-Null',
+    '    tar.exe -xf $Package -C $stage',
+    '    if ($LASTEXITCODE -ne 0) { throw ("tar exit " + $LASTEXITCODE) }',
+    "    $rc = Start-Process -FilePath 'robocopy.exe' -ArgumentList @($stage, $Root, '/E', '/XD', 'data', 'logs', 'updates', '/NFL', '/NDL', '/NJH', '/NJS', '/NP') -Wait -PassThru",
+    '    if ($rc.ExitCode -ge 8) { throw ("robocopy exit " + $rc.ExitCode) }',
+    '    Remove-Item $stage -Recurse -Force -ErrorAction SilentlyContinue',
+    '  }',
+    '  Log ("updated to " + $Version)',
+    '  Start-Process -FilePath $ExePath -WorkingDirectory $Root',
+    '} catch { Log ("ERR " + $_) }',
+  ].join('\r\n');
+  fs.writeFileSync(script, ps, 'utf8');
+  const args = [
+    '-NoProfile',
+    '-ExecutionPolicy',
+    'Bypass',
+    '-WindowStyle',
+    'Hidden',
+    '-File',
+    script,
+    '-WaitPid',
+    String(process.pid),
+    '-Root',
+    targetRoot,
+    '-Package',
+    pkg,
+    '-Kind',
+    kind,
+    '-ExePath',
+    process.execPath,
+    '-Version',
+    String(payload?.version || ''),
+  ];
+  const psExe = path.join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'WindowsPowerShell', 'v1.0', 'powershell.exe');
+  const launcher = path.join(updates, 'apply-update.cmd');
+  const q = (s) => '"' + String(s).replace(/"/g, '""') + '"';
+  fs.writeFileSync(launcher, '@echo off\r\nstart "" /b ' + q(psExe) + ' ' + args.map(q).join(' ') + '\r\n', 'utf8');
+  const child = spawn('cmd.exe', ['/c', launcher], { cwd: targetRoot, detached: true, stdio: 'ignore', windowsHide: true });
+  child.on('error', (e) => log('更新脚本启动失败: ' + (e && e.message ? e.message : e)));
+  child.unref();
+  await new Promise((r) => setTimeout(r, 2000));
+  app.quit();
+  return { ok: true };
+});
+
 app.whenReady().then(async () => {
   app.setAppUserModelId(APP_ID);
   app.setName('TavernCas');
-  Menu.setApplicationMenu(null);
+  Menu.setApplicationMenu(
+    Menu.buildFromTemplate([
+      {
+        label: '编辑',
+        submenu: [
+          { role: 'undo', label: '撤销' },
+          { role: 'redo', label: '重做' },
+          { type: 'separator' },
+          { role: 'cut', label: '剪切' },
+          { role: 'copy', label: '复制' },
+          { role: 'paste', label: '粘贴' },
+          { role: 'selectAll', label: '全选' },
+        ],
+      },
+    ])
+  );
   const ok = await waitForServer();
   log('服务就绪: ' + ok);
   if (!ok) {
     app.quit();
     return;
   }
-  mainWindow = makeWindow('http://127.0.0.1:' + port + '/', 1480, 940);
+  mainWindow = makeWindow(UI_URL, 1480, 940);
   ensureTray();
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) {
-      mainWindow = makeWindow('http://127.0.0.1:' + port + '/', 1480, 940);
+      mainWindow = makeWindow(UI_URL, 1480, 940);
     } else {
       showMain();
     }
@@ -240,5 +370,7 @@ app.on('before-quit', () => { quitting = true; });
 app.on('window-all-closed', () => {
   if (quitting) app.quit();
 });
+
+
 
 

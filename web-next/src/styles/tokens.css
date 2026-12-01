@@ -1,0 +1,57 @@
+:root {
+  --bg: #f3e8d0;
+  --bg-2: #f8f0de;
+  --panel: #fff8e9;
+  --panel-2: #f3e7cd;
+  --panel-3: #ead9ba;
+  --line: #d6c3a2;
+  --line-2: #bfa77f;
+  --text: #241a0f;
+  --muted: #6b5a42;
+  --muted-2: #8d7a5c;
+  --gold: #8a5a12;
+  --gold-2: #6d440a;
+  --gold-dim: rgba(138, 90, 18, 0.12);
+  --wood: #4a2f1b;
+  --red: #a33b2e;
+  --green: #3f6b2f;
+  --blue: #2f5f9e;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 16px 40px rgba(74, 47, 27, 0.18);
+  --font: "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --serif: "Noto Serif SC", "Songti SC", Georgia, serif;
+  --fs-sm: 12px;
+  --fs-xs: 11px;
+  --topbar-bg: rgba(250, 243, 229, 0.94);
+  --drawer-bg: linear-gradient(180deg, #fffaf0, #f4ecdc);
+  --modal-bg: linear-gradient(180deg, #fffaf0, #f4ecdc);
+  --art-bg: radial-gradient(circle at 50% 35%, #efe4cf, #e2d3b8 70%);
+  --input-bg: #fffdf7;
+}
+
+[data-theme='dark'] {
+  --bg: #0b0d12;
+  --bg-2: #0f1218;
+  --panel: #171d29;
+  --panel-2: #1e2636;
+  --panel-3: #283247;
+  --line: #2a3345;
+  --line-2: #3d4a63;
+  --text: #f1eadc;
+  --muted: #b3a892;
+  --muted-2: #877d6a;
+  --gold: #e8b45a;
+  --gold-2: #f7dda4;
+  --gold-dim: rgba(232, 180, 90, 0.14);
+  --wood: #2a1d12;
+  --red: #e06c75;
+  --green: #7bc86c;
+  --blue: #6aa9ff;
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --topbar-bg: rgba(10, 12, 16, 0.9);
+  --drawer-bg: linear-gradient(180deg, #171d29, #0f1218);
+  --modal-bg: linear-gradient(180deg, #171d29, #0f1218);
+  --art-bg: radial-gradient(circle at 50% 35%, #1b2436, #0b0e14 70%);
+  --input-bg: #0f1218;
+}

@@ -47,6 +47,7 @@ async function main() {
   await fs.mkdir(appDir, { recursive: true });
   await fs.copyFile(path.join(ROOT, 'main.mjs'), path.join(appDir, 'main.mjs'));
   await fs.copyFile(path.join(ROOT, 'preload.cjs'), path.join(appDir, 'preload.cjs'));
+  await fs.copyFile(path.join(ROOT, 'cloud-cert.pem'), path.join(appDir, 'cloud-cert.pem')).catch(() => {});
 
   await fs.copyFile(path.join(DIST, 'icon.ico'), path.join(appDir, 'icon.ico'));
   await fs.writeFile(path.join(appDir, 'package.json'), JSON.stringify({

@@ -1,4 +1,24 @@
 {
+ "58535": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "heroText": "古神恩典：在回合结束时，使一个友方随从获得+1/+1。重复0次。（每回合都会提升！）",
+  "source": "bg-db 37.2"
+ },
+ "59814": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "heroText": "香蕉明猩：在每个回合开始时，获取2张香蕉果盘，并使其他所有人获得一张。",
+  "source": "bg-db 37.2"
+ },
  "59815": {
   "status": "改动",
   "isNew": false,
@@ -11,118 +31,70 @@
   "source": "hsbg.cards 37.2 + Excel 索引",
   "heroText": "香蕉明猩：在每个回合开始时，获取2张香蕉果盘，并使其他所有人获得一张。"
  },
- "136099": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
+ "59935": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
   "isChanged": false,
   "sections": [
-   "新英雄"
+   "回归的随从"
   ],
-  "section": "新英雄",
-  "source": "hsbg.cards 37.2 + Excel 索引",
-  "heroText": "战术利刃：发现一个等级1的随从。（在本回合中你每购买一个随从都会提升！）"
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136100": {
-  "status": "新增",
-  "isNew": true,
+ "59955": {
+  "status": "改动",
+  "isNew": false,
   "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "61930": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
   "isChanged": false,
   "sections": [
-   "新英雄"
+   "回归的随从"
   ],
-  "section": "新英雄",
-  "source": "hsbg.cards 37.2 + Excel 索引",
-  "heroText": "战术利刃：发现一个等级1的随从。（在本回合中你每购买一个随从都会提升！）"
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136236": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
+ "62230": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "64062": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "70790": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
   "isChanged": false,
   "sections": [
-   "新英雄"
+   "回归的随从"
   ],
-  "section": "新英雄",
-  "source": "hsbg.cards 37.2 + Excel 索引",
-  "heroText": "永恒黎明：跳过你的第一回合，改为前往大型时空扭曲。锁定你在其中购买的牌，直到你花掉45枚铸币才可以使用。（还剩45枚！）"
- },
- "136237": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新英雄"
-  ],
-  "section": "新英雄",
-  "source": "hsbg.cards 37.2 + Excel 索引",
-  "heroText": "永恒黎明：跳过你的第一回合，改为前往大型时空扭曲。锁定你在其中购买的牌，直到你花掉45枚铸币才可以使用。（还剩45枚！）"
- },
- "108922": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "111403": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "113095": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120924": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "114208": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "115247": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
+  "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
  "80244": {
@@ -137,30 +109,6 @@
   "source": "hsbg.cards 37.2 + Excel 索引",
   "heroText": "霜狼热血：一旦你在战斗中有空位，召唤你攻击力最高的随从的一个复制。（第7回合解锁。）"
  },
- "123150": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引",
-  "heroText": "子弹上膛：移除一个酒馆中的随从。下场战斗中，一旦你有空位，随机对一个敌方随从发射该随从。"
- },
- "98728": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "功能更新"
-  ],
-  "section": "功能更新",
-  "source": "hsbg.cards 37.2 + Excel 索引",
-  "heroText": "飞速复活：选择一个友方随从。战斗开始时：将其消灭。一旦你有空位，重新召唤一个完全相同的复制。"
- },
  "80248": {
   "status": "改动",
   "isNew": false,
@@ -172,6 +120,25 @@
   "section": "功能更新",
   "source": "hsbg.cards 37.2 + Excel 索引",
   "heroText": "雷矛之力：一旦你在战斗中有空位，召唤你生命值最高的随从的一个复制。（第7回合解锁。）"
+ },
+ "80754": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "80755": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
  },
  "86014": {
   "status": "改动",
@@ -185,257 +152,34 @@
   "source": "hsbg.cards 37.2 + Excel 索引",
   "heroText": "触须：一旦你在战斗中有空位，召唤一条2/2并具有嘲讽的触须。（在你出售一个随从后获得+1/+1！）"
  },
- "130610": {
-  "status": "改动",
+ "86783": {
+  "status": "回归/改动",
   "isNew": false,
-  "isReturning": false,
+  "isReturning": true,
   "isChanged": true,
   "sections": [
-   "改动的随从"
+   "回归的随从"
   ],
-  "section": "改动的随从",
+  "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "132532": {
+ "87084": {
   "status": "改动",
   "isNew": false,
   "isReturning": false,
   "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
+  "sections": [],
+  "source": "bg-db 37.2"
  },
- "130620": {
-  "status": "改动",
+ "92397": {
+  "status": "回归/改动",
   "isNew": false,
-  "isReturning": false,
+  "isReturning": true,
   "isChanged": true,
   "sections": [
-   "改动的随从"
+   "回归的随从"
   ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "133098": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "133104": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "131694": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "131698": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "59955": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "130711": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "132987": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "132925": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "119994": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "115848": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120215": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "116178": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "132895": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "96812": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126959": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129749": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120299": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "99228": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "132901": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120223": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [
-   "改动的随从"
-  ],
-  "section": "改动的随从",
+  "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
  "95286": {
@@ -460,293 +204,18 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "98831": {
-  "status": "回归",
+ "96812": {
+  "status": "改动",
   "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "105523": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
+  "isReturning": false,
   "isChanged": true,
   "sections": [
-   "回归的随从"
+   "改动的随从"
   ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "70790": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "108432": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "130145": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "98930": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "113128": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "62230": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "116023": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "61930": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
+  "section": "改动的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
  "97535": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "98946": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120662": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120025": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "113766": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "123644": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120681": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "131216": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "130153": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "80754": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120664": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "130078": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "116025": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "105852": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "92397": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "64062": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126830": {
   "status": "回归/改动",
   "isNew": false,
   "isReturning": true,
@@ -768,7 +237,19 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "59935": {
+ "98728": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引",
+  "heroText": "飞速复活：选择一个友方随从。战斗开始时：将其消灭。一旦你有空位，重新召唤一个完全相同的复制。"
+ },
+ "98831": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -779,7 +260,15 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "114486": {
+ "98889": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "98930": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -790,11 +279,137 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "122737": {
+ "98946": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
   "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "99228": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "100596": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的法术"
+  ],
+  "section": "回归的法术",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "103698": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "104440": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的法术"
+  ],
+  "section": "回归的法术",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "105523": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "105852": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "108432": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "108922": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "110642": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "111403": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "113095": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "113128": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
   "sections": [
    "回归的随从"
   ],
@@ -812,7 +427,7 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "126955": {
+ "113766": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -823,70 +438,15 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "116697": {
-  "status": "回归",
+ "114208": {
+  "status": "改动",
   "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "120301": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "122281": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
+  "isReturning": false,
   "isChanged": true,
   "sections": [
-   "回归的随从"
+   "功能更新"
   ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "122921": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "122564": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "130149": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的随从"
-  ],
-  "section": "回归的随从",
+  "section": "功能更新",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
  "114379": {
@@ -900,7 +460,51 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "86783": {
+ "114486": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "115247": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "115848": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "116023": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "116025": {
   "status": "回归/改动",
   "isNew": false,
   "isReturning": true,
@@ -911,884 +515,209 @@
   "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "132156": {
-  "status": "新增",
-  "isNew": true,
+ "116178": {
+  "status": "改动",
+  "isNew": false,
   "isReturning": false,
-  "isChanged": false,
+  "isChanged": true,
   "sections": [
-   "新畸变怪随从"
+   "改动的随从"
   ],
-  "section": "新畸变怪随从",
+  "section": "改动的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136344": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135985": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135981": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134615": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134609": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "132510": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134611": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134613": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134619": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135977": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新畸变怪随从"
-  ],
-  "section": "新畸变怪随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136108": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136127": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136123": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136125": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136106": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136214": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136112": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136110": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136129": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136104": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野兽卡牌"
-  ],
-  "section": "新野兽卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134521": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新恶魔随从"
-  ],
-  "section": "新恶魔随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134527": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新恶魔随从"
-  ],
-  "section": "新恶魔随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134525": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新恶魔随从"
-  ],
-  "section": "新恶魔随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134523": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新恶魔随从"
-  ],
-  "section": "新恶魔随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135611": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新龙卡牌"
-  ],
-  "section": "新龙卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134533": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新龙卡牌"
-  ],
-  "section": "新龙卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134535": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新龙卡牌"
-  ],
-  "section": "新龙卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134529": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新龙卡牌"
-  ],
-  "section": "新龙卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136015": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新龙卡牌"
-  ],
-  "section": "新龙卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134541": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134543": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134537": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135874": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135872": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135215": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135876": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134539": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135223": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135224": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135225": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135222": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135226": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新元素卡牌"
-  ],
-  "section": "新元素卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135699": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新机械随从"
-  ],
-  "section": "新机械随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134547": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新机械随从"
-  ],
-  "section": "新机械随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134549": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新机械随从"
-  ],
-  "section": "新机械随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135916": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新机械随从"
-  ],
-  "section": "新机械随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135023": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新机械随从"
-  ],
-  "section": "新机械随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135013": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新机械随从"
-  ],
-  "section": "新机械随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135473": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新鱼人随从"
-  ],
-  "section": "新鱼人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135479": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新鱼人随从"
-  ],
-  "section": "新鱼人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135940": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新鱼人随从"
-  ],
-  "section": "新鱼人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134557": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新鱼人随从"
-  ],
-  "section": "新鱼人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134555": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新鱼人随从"
-  ],
-  "section": "新鱼人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136260": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新海盗随从"
-  ],
-  "section": "新海盗随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136262": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新海盗随从"
-  ],
-  "section": "新海盗随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134573": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新海盗随从"
-  ],
-  "section": "新海盗随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135705": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新海盗随从"
-  ],
-  "section": "新海盗随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135703": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新海盗随从"
-  ],
-  "section": "新海盗随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134577": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新海盗随从"
-  ],
-  "section": "新海盗随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134585": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野猪人随从"
-  ],
-  "section": "新野猪人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134587": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野猪人随从"
-  ],
-  "section": "新野猪人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134581": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野猪人随从"
-  ],
-  "section": "新野猪人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134579": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新野猪人随从"
-  ],
-  "section": "新野猪人随从",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134593": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134595": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135242": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136591": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134589": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135238": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135914": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135260": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新亡灵卡牌"
-  ],
-  "section": "新亡灵卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136159": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新中立卡牌"
-  ],
-  "section": "新中立卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "134513": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新中立卡牌"
-  ],
-  "section": "新中立卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136053": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新中立卡牌"
-  ],
-  "section": "新中立卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136346": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新中立卡牌"
-  ],
-  "section": "新中立卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136070": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新中立卡牌"
-  ],
-  "section": "新中立卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "100596": {
+ "116697": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
   "isChanged": false,
   "sections": [
-   "回归的法术"
+   "回归的随从"
   ],
-  "section": "回归的法术",
+  "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "104440": {
+ "119994": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120025": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120215": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120223": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120299": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120301": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120662": {
   "status": "回归/改动",
   "isNew": false,
   "isReturning": true,
   "isChanged": true,
   "sections": [
-   "回归的法术"
+   "回归的随从"
   ],
-  "section": "回归的法术",
+  "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "131218": {
+ "120664": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120681": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
   "isChanged": false,
   "sections": [
-   "回归的法术"
+   "回归的随从"
   ],
-  "section": "回归的法术",
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "120924": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "121719": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "121720": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "121721": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "121722": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "122281": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "122562": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "122564": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "122737": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
  "122899": {
@@ -1802,7 +731,41 @@
   "section": "回归的法术",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "126343": {
+ "122921": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "123150": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "功能更新"
+  ],
+  "section": "功能更新",
+  "source": "hsbg.cards 37.2 + Excel 索引",
+  "heroText": "子弹上膛：移除一个酒馆中的随从。下场战斗中，一旦你有空位，随机对一个敌方随从发射该随从。"
+ },
+ "123644": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126154": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -1813,18 +776,51 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "127097": {
+ "126156": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
   "isChanged": false,
   "sections": [
-   "回归的小型时空扭曲卡牌"
+   "回归的大型时空扭曲卡牌"
   ],
-  "section": "回归的小型时空扭曲卡牌",
+  "section": "回归的大型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "127714": {
+ "126157": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126159": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126165": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126235": {
   "status": "回归/改动",
   "isNew": false,
   "isReturning": true,
@@ -1835,139 +831,7 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "127556": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127126": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127721": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127723": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127539": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128003": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126524": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127725": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126754": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126756": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127246": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126757": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127727": {
+ "126237": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -1989,304 +853,7 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "127517": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127776": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127245": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127761": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127128": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127181": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126351": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127129": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126235": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127182": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127733": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127430": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127431": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127096": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126761": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127735": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127132": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126762": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129428": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127767": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126521": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127765": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127790": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127948": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127962": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126522": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128917": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126237": {
+ "126262": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -2319,29 +886,7 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "126276": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
  "126269": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127401": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -2385,7 +930,1019 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
+ "126276": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126285": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126343": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126351": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126397": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126398": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126399": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126401": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126404": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126514": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126517": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126521": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126522": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126524": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126525": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126548": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126558": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126560": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126565": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126568": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126574": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126578": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126580": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126583": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126584": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126754": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126756": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126757": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126761": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126762": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126830": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126955": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126959": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "126974": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127096": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127097": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127126": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127128": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127129": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127132": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127167": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127168": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127180": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127181": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127182": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127245": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127246": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127293": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127323": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
  "127324": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127401": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127430": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127431": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127441": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127443": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127498": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127508": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127510": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127517": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127539": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127556": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127567": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127568": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127647": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127709": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127710": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127714": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127721": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127723": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127725": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127727": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127733": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127735": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127739": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127761": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127765": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127767": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127769": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127771": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127773": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127774": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127776": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127780": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127790": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127799": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127800": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127801": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127830": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127865": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127868": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127877": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127948": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "127962": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -2407,18 +1964,7 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "126154": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127323": {
+ "127967": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -2440,17 +1986,6 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "126262": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的小型时空扭曲卡牌"
-  ],
-  "section": "回归的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
  "127972": {
   "status": "回归",
   "isNew": false,
@@ -2462,7 +1997,7 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "127967": {
+ "128003": {
   "status": "回归",
   "isNew": false,
   "isReturning": true,
@@ -2473,7 +2008,758 @@
   "section": "回归的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136270": {
+ "128015": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "128044": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "128111": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "128117": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "128177": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "128211": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "128917": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129101": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129109": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129114": {
+  "status": "回归/改动",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": true,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129119": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129128": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129289": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129428": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的小型时空扭曲卡牌"
+  ],
+  "section": "回归的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "129749": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130078": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130145": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130149": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130153": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130290": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的大型时空扭曲卡牌"
+  ],
+  "section": "回归的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130610": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130620": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "130711": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "131216": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的随从"
+  ],
+  "section": "回归的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "131218": {
+  "status": "回归",
+  "isNew": false,
+  "isReturning": true,
+  "isChanged": false,
+  "sections": [
+   "回归的法术"
+  ],
+  "section": "回归的法术",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "131694": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "131698": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132156": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132510": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132532": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132895": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132901": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132925": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "132987": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "133026": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "133098": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "133104": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [
+   "改动的随从"
+  ],
+  "section": "改动的随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134504": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "heroText": "黑暗仪式：随机获取2张随从牌。当你使用其中一张时，弃掉另一张。双人模式中，使用或传递其中一张时，都会弃掉另一张。",
+  "source": "bg-db 37.2"
+ },
+ "134513": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新中立卡牌"
+  ],
+  "section": "新中立卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134521": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新恶魔随从"
+  ],
+  "section": "新恶魔随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134523": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新恶魔随从"
+  ],
+  "section": "新恶魔随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134525": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新恶魔随从"
+  ],
+  "section": "新恶魔随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134527": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新恶魔随从"
+  ],
+  "section": "新恶魔随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134529": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新龙卡牌"
+  ],
+  "section": "新龙卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134533": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新龙卡牌"
+  ],
+  "section": "新龙卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134535": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新龙卡牌"
+  ],
+  "section": "新龙卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134537": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134539": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134541": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134543": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134547": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新机械随从"
+  ],
+  "section": "新机械随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134549": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新机械随从"
+  ],
+  "section": "新机械随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134555": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新鱼人随从"
+  ],
+  "section": "新鱼人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134557": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新鱼人随从"
+  ],
+  "section": "新鱼人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134573": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新海盗随从"
+  ],
+  "section": "新海盗随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134577": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新海盗随从"
+  ],
+  "section": "新海盗随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134579": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野猪人随从"
+  ],
+  "section": "新野猪人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134581": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野猪人随从"
+  ],
+  "section": "新野猪人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134585": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野猪人随从"
+  ],
+  "section": "新野猪人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134587": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野猪人随从"
+  ],
+  "section": "新野猪人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134589": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134593": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134595": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134609": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134611": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134613": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134615": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134619": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "134693": {
+  "status": "改动",
+  "isNew": false,
+  "isReturning": false,
+  "isChanged": true,
+  "sections": [],
+  "source": "bg-db 37.2"
+ },
+ "135007": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -2484,7 +2770,304 @@
   "section": "新的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136264": {
+ "135013": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新机械随从"
+  ],
+  "section": "新机械随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135019": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135023": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新机械随从"
+  ],
+  "section": "新机械随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135215": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135222": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135223": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135224": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135225": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135226": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135238": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135242": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135260": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135473": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新鱼人随从"
+  ],
+  "section": "新鱼人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135479": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新鱼人随从"
+  ],
+  "section": "新鱼人随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135611": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新龙卡牌"
+  ],
+  "section": "新龙卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135699": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新机械随从"
+  ],
+  "section": "新机械随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135703": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新海盗随从"
+  ],
+  "section": "新海盗随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135705": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新海盗随从"
+  ],
+  "section": "新海盗随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135750": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135872": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135874": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135876": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新元素卡牌"
+  ],
+  "section": "新元素卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135896": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135898": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135902": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135904": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135906": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135908": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -2495,7 +3078,18 @@
   "section": "新的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136272": {
+ "135910": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135912": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -2506,117 +3100,40 @@
   "section": "新的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136266": {
+ "135914": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
   "isChanged": false,
   "sections": [
-   "新的小型时空扭曲卡牌"
+   "新亡灵卡牌"
   ],
-  "section": "新的小型时空扭曲卡牌",
+  "section": "新亡灵卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136274": {
+ "135916": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
   "isChanged": false,
   "sections": [
-   "新的小型时空扭曲卡牌"
+   "新机械随从"
   ],
-  "section": "新的小型时空扭曲卡牌",
+  "section": "新机械随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136268": {
+ "135940": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
   "isChanged": false,
   "sections": [
-   "新的小型时空扭曲卡牌"
+   "新鱼人随从"
   ],
-  "section": "新的小型时空扭曲卡牌",
+  "section": "新鱼人随从",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136232": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136230": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136228": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136388": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136443": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136445": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136447": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135962": {
+ "135959": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -2638,73 +3155,7 @@
   "section": "新的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "135007": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136276": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135912": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136149": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136342": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136278": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135989": {
+ "135962": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -2737,40 +3188,7 @@
   "section": "新的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "136016": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136151": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135908": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136064": {
+ "135968": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -2792,1228 +3210,7 @@
   "section": "新的小型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "135968": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136060": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136058": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136061": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136057": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136062": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136063": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135959": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的小型时空扭曲卡牌"
-  ],
-  "section": "新的小型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126525": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128111": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128211": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126548": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127769": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127771": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126560": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127780": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126558": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127567": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127293": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127441": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126565": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127710": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126285": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126514": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127167": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126568": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127647": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127830": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129101": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127773": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127739": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129109": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "130290": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127498": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127799": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127180": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127801": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127800": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126574": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126517": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129114": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127508": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126580": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126578": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127568": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127868": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126583": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126974": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128117": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127877": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126584": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128177": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128044": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129119": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127443": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129128": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127168": {
-  "status": "回归/改动",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": true,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127510": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126399": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126165": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126404": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126401": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126398": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127865": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126156": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126157": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126159": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127709": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "127774": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "129289": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "126397": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "128015": {
-  "status": "回归",
-  "isNew": false,
-  "isReturning": true,
-  "isChanged": false,
-  "sections": [
-   "回归的大型时空扭曲卡牌"
-  ],
-  "section": "回归的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136284": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136308": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136280": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135987": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136290": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136310": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136286": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136238": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136024": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136433": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136435": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
  "135972": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136407": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136409": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136405": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136067": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135898": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135896": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136292": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136298": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136294": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135019": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135750": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136296": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135902": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136300": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136302": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136304": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136133": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135904": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136135": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136429": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136022": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135906": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136139": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136141": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136137": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136143": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "136018": {
-  "status": "新增",
-  "isNew": true,
-  "isReturning": false,
-  "isChanged": false,
-  "sections": [
-   "新的大型时空扭曲卡牌"
-  ],
-  "section": "新的大型时空扭曲卡牌",
-  "source": "hsbg.cards 37.2 + Excel 索引"
- },
- "135910": {
   "status": "新增",
   "isNew": true,
   "isReturning": false,
@@ -4057,6 +3254,780 @@
   "section": "新的大型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
+ "135977": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135981": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135985": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135987": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "135989": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136015": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新龙卡牌"
+  ],
+  "section": "新龙卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136016": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136018": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136022": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136024": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136053": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新中立卡牌"
+  ],
+  "section": "新中立卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136057": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136058": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136060": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136061": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136062": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136063": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136064": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136067": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136070": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新中立卡牌"
+  ],
+  "section": "新中立卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136099": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新英雄"
+  ],
+  "section": "新英雄",
+  "source": "hsbg.cards 37.2 + Excel 索引",
+  "heroText": "战术利刃：发现一个等级1的随从。（在本回合中你每购买一个随从都会提升！）"
+ },
+ "136100": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新英雄"
+  ],
+  "section": "新英雄",
+  "source": "hsbg.cards 37.2 + Excel 索引",
+  "heroText": "战术利刃：发现一个等级1的随从。（在本回合中你每购买一个随从都会提升！）"
+ },
+ "136104": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136106": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136108": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136110": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136112": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136123": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136125": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136127": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136129": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136133": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136135": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136137": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136139": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136141": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136143": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136149": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136151": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136159": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新中立卡牌"
+  ],
+  "section": "新中立卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136214": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新野兽卡牌"
+  ],
+  "section": "新野兽卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136228": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136230": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136232": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136236": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新英雄"
+  ],
+  "section": "新英雄",
+  "source": "hsbg.cards 37.2 + Excel 索引",
+  "heroText": "永恒黎明：跳过你的第一回合，改为前往大型时空扭曲。锁定你在其中购买的牌，直到你花掉45枚铸币才可以使用。（还剩45枚！）"
+ },
+ "136237": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新英雄"
+  ],
+  "section": "新英雄",
+  "source": "hsbg.cards 37.2 + Excel 索引",
+  "heroText": "永恒黎明：跳过你的第一回合，改为前往大型时空扭曲。锁定你在其中购买的牌，直到你花掉45枚铸币才可以使用。（还剩45枚！）"
+ },
+ "136238": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136260": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新海盗随从"
+  ],
+  "section": "新海盗随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136262": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新海盗随从"
+  ],
+  "section": "新海盗随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136264": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136266": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136268": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136270": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136272": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136274": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136276": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136278": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136280": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136284": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136286": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136290": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136292": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136294": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136296": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136298": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136300": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136302": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136304": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136308": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
+ "136310": {
+  "status": "新增",
+  "isNew": true,
+  "isReturning": false,
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
+ },
  "136340": {
   "status": "新增",
   "isNew": true,
@@ -4068,129 +4039,158 @@
   "section": "新的大型时空扭曲卡牌",
   "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "58535": {
-  "status": "改动",
-  "isNew": false,
+ "136342": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
+  "isChanged": false,
   "sections": [
-   "改动的随从"
+   "新的小型时空扭曲卡牌"
   ],
-  "heroText": "古神恩典：在回合结束时，使一个友方随从获得+1/+1。重复0次。（每回合都会提升！）",
-  "source": "bg-db 37.2"
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "59814": {
-  "status": "改动",
-  "isNew": false,
+ "136344": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "heroText": "香蕉明猩：在每个回合开始时，获取2张香蕉果盘，并使其他所有人获得一张。",
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新畸变怪随从"
+  ],
+  "section": "新畸变怪随从",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "80755": {
-  "status": "改动",
-  "isNew": false,
+ "136346": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新中立卡牌"
+  ],
+  "section": "新中立卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "87084": {
-  "status": "改动",
-  "isNew": false,
+ "136388": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "98889": {
-  "status": "改动",
-  "isNew": false,
+ "136405": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "103698": {
-  "status": "改动",
-  "isNew": false,
+ "136407": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "110642": {
-  "status": "改动",
-  "isNew": false,
+ "136409": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "121719": {
-  "status": "改动",
-  "isNew": false,
+ "136429": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "121720": {
-  "status": "改动",
-  "isNew": false,
+ "136433": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "121721": {
-  "status": "改动",
-  "isNew": false,
+ "136435": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的大型时空扭曲卡牌"
+  ],
+  "section": "新的大型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "121722": {
-  "status": "改动",
-  "isNew": false,
+ "136443": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "122562": {
-  "status": "改动",
-  "isNew": false,
+ "136445": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "133026": {
-  "status": "改动",
-  "isNew": false,
+ "136447": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新的小型时空扭曲卡牌"
+  ],
+  "section": "新的小型时空扭曲卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  },
- "134504": {
-  "status": "改动",
-  "isNew": false,
+ "136591": {
+  "status": "新增",
+  "isNew": true,
   "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "heroText": "黑暗仪式：随机获取2张随从牌。当你使用其中一张时，弃掉另一张。双人模式中，使用或传递其中一张时，都会弃掉另一张。",
-  "source": "bg-db 37.2"
- },
- "134693": {
-  "status": "改动",
-  "isNew": false,
-  "isReturning": false,
-  "isChanged": true,
-  "sections": [],
-  "source": "bg-db 37.2"
+  "isChanged": false,
+  "sections": [
+   "新亡灵卡牌"
+  ],
+  "section": "新亡灵卡牌",
+  "source": "hsbg.cards 37.2 + Excel 索引"
  }
 }

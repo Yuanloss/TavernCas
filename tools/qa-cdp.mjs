@@ -254,7 +254,7 @@ async function main() {
   const aboutText = await text('#aboutStats');
   const aboutApi = await (await fetch(BASE + '/api/about')).json();
   ok('关于页统计 881 / 卡图数', aboutText.includes('881') && aboutText.includes(String((aboutApi.stats || {}).images)), aboutText.replace(/\s+/g, ' ').slice(0, 80));
-  ok('关于页显示版本', (await text('#aboutVersion')).startsWith('v0.3.1'));
+  ok('关于页显示版本', (await text('#aboutVersion')).startsWith('v0.7.12'));
   await js(`document.querySelector('#aboutClose').click()`);
   await sleep(100);
 
@@ -534,6 +534,36 @@ async function main() {
 }
 
 main().catch((e) => { console.error('测试脚本异常:', e); process.exit(2); });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

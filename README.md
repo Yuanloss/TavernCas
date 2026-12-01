@@ -1,68 +1,108 @@
 # TavernCas
 
-> 炉石传说·酒馆战棋 卡牌资料库与版本对比工具 —— 离线可用的桌面版卡图鉴。
+> 炉石传说·酒馆战棋 卡牌资料库 / 版本对比 / 补丁说明 / OBS 投屏工具。
 
-TavernCas 把「当前赛季卡池 + 下个版本预览 + 被移除卡 + 时空扭曲 + 伙伴池 + 补丁改动」整合到一个本地应用里：
-一张张卡按等级、种族、关键词、改动状态筛选，看到改动前后的卡图和文字，还能写评注并导出成做视频用的素材包。
+TavernCas 把「当前赛季卡池 + 下个版本预览 + 被移除卡 + 时空扭曲 + 伙伴池 + 补丁改动」整合到一个桌面应用里：按等级、种族、关键词、改动状态筛选卡牌，查看改动前后的卡图与文字，写评分批注，导出素材，并直接用于 OBS 直播投屏。
 
-- 数据来源公开（官方国服卡池接口 / 官方补丁公告 / 社区预览数据 / 社区维基）
-- 完全离线可用（数据与卡图都在本地）
-- 自带版本对比：当前版本 vs 上一个版本，标出新增 / 回归 / 移除 / 数值与描述改动
-- 桌面应用形态（Electron，自绘标题栏 + 系统托盘），不是浏览器标签页
+**项目地址：** https://github.com/Yuanloss/TavernCas  
+**作者：** [Yuanloss](https://github.com/Yuanloss)  
+**哔哩哔哩：** https://space.bilibili.com/296879856  
+**开源协议：** [MIT License](LICENSE)
 
 ---
 
-## 功能一览
+## 开源声明
+
+本项目是开源的，代码托管在 GitHub：
+
+- 仓库：https://github.com/Yuanloss/TavernCas
+- 协议：**MIT License**
+- 你可以自由使用、修改、分发代码，保留版权与许可声明即可
+- 卡牌名称、卡图、公告内容版权归暴雪娱乐所有，不随 MIT 协议授权
+
+如果这个项目对你有帮助，欢迎 Star、提 Issue 或 PR。
+
+---
+
+## 功能
 
 ### 卡牌浏览
-- **一级分类**：英雄 · 随从 · 酒馆法术 · 时空扭曲 · 饰品 · 伙伴 · 奖励 · 畸变
-- **筛选**：等级（1–7 星多选）、种族（多选）、关键词（多选）、大小 / 类别（时空扭曲、饰品）、改动状态（新增 / 回归 / 移除 / 改动）
-- **单双打**：单打 / 双打可单选或多选，默认单打
-- **搜索**：卡名与描述文本（`/` 聚焦）
-- 每个分类下的筛选行独立，"改动"筛选与其它维度可叠加
+
+- 分类：英雄 · 随从 · 酒馆法术 · 法术 · 时空扭曲 · 饰品 · 伙伴 · 奖励 · 畸变
+- 筛选：等级、种族、关键词、单双打、大小 / 类别、改动状态
+- 时空扭曲支持「移除 / 新增 / 回归 / 改动」筛选
+- 搜索卡名与描述（`/` 聚焦）
 
 ### 卡牌详情
-- 居中窗口：卡图 + 星级/身材/种族/关键词 + 完整描述 + 属性表
-- 金色卡图切换（`G`）、查看大图（`B`）
-- **改动对照**：改动前（旧版本卡图）‖ 改动后（新版本卡图）并列 + 文字差异
-- 评注：评级（S/A/B/C/D）+ 一句话点评，自动保存
+
+- 卡图、星级、身材、种族、关键词、完整描述
+- 金色卡图切换（`G`）、大图查看（`B`）
+- 改动前后卡图/文字对照
+- 评级与批注，本地保存
 - 上一张 / 下一张快速翻卡
 
-### 对比（联动卡牌）
-- 从详情点「＋ 添加对比」，在列表里继续挑卡（最多 7 张）
-- 独立的对比窗口：上方卡片条可拖动排序，点某张卡下方只显示它的详细信息
-- 「＋ 增加」「清空」「关闭」逻辑分离，关闭即回到筛选页
+### 对比与版本
 
-### 清单与素材
-- 四类清单：新增 / 调整 / 移除 / 回归，可勾选后导出
-- 导出**素材包**：讲稿 Markdown + 所选卡图 + 播放列表（`.zip`）
-- 导出**批注**：把已评卡的评级与点评导成 Markdown
+- 最多 7 张卡的对比组
+- 新增 / 调整 / 移除 / 回归清单
+- 当前版本 vs 基准版本差异
+- 版本快照切换
 
-### 补丁说明
-- 「改动速览」：新英雄 / 英雄改动 / 英雄对局限制 / 神明（旧神）/ 机制与系统 / 其他内容，每条带缩略图
-- 27 个公告分区（新增、回归、移除、饰品、时空扭曲、错误修复等）
-- 从改动筛选可直接跳转到对应分区并高亮
+### 导出
+
+- 当前卡 / 当前筛选 / 对比组 / 评分批注：
+  - Word（带图，普通/金色可同时勾选）
+  - TXT
+  - PNG / 图片 ZIP
+- 版本清单：Word（带图）、图片 ZIP
+- 导出前确认大文件，进度可见
+
+### 投屏 / 直播
+
+- OBS 浏览器源，透明底卡面
+- 筛选结果投屏、单张投屏、自定义投屏卡牌集
+- 卡牌集支持增删、排序、仅推送、打开投屏
+- 投屏弹层可再次点击「投屏中 / 仅推送中」关闭投屏
+
+### 社区
+
+- 交流广场：攻略 / 阵容 / 提问 / 闲聊
+- 帖子、评论、回复、点赞
+- 卡牌评分、留言、回复、点赞
+- 云端账号；游客可浏览
 
 ### 更新
-- 本地抓取：官方卡池接口 + 社区数据源，一键刷新快照与卡图
-- 自建更新服务器：`manifest.json` 协议，按文件 sha256 校验，只补缺失文件
+
+- 顶栏「更新」按钮
+- 检查软件与数据版本
+- **app-core 增量更新**：日常软件更新约 2 MB，不再重复下载 266 MB 整包
+- 数据按文件 sha256 增量同步，只补缺失/损坏文件
+- 软件更新自动重启，保留本地评分、批注与设置
+
+### 管理后台
+
+- 管理员：封禁 / 解封用户、隐藏 / 恢复评论、查看反馈、修改反馈状态与备注
+- 超级管理员：新建 / 编辑 / 删除账号、调整角色、重置密码
+
+> 密码使用 scrypt 单向哈希保存，无法查看明文；忘记密码时由超级管理员重置。
 
 ---
 
-## 下载与安装
+## 下载
 
-到 [Releases](https://github.com/Yuanloss/TavernCas/releases) 下载对应包：
+从 [GitHub Releases](https://github.com/Yuanloss/TavernCas/releases) 下载：
 
 | 包 | 大小 | 说明 |
 |---|---|---|
-| `TavernCas-<版本>-desktop.zip` | ~250 MB | **推荐**。Electron 桌面应用，解压后双击 `TavernCas.exe` |
-| `TavernCas-<版本>-exe.zip` | ~128 MB | 单文件 exe，复用系统 Edge 内核（体积更小） |
-| `TavernCas-<版本>-full.zip` | ~128 MB | 目录版，自带 Node 运行时 |
-| `TavernCas-<版本>-lite.zip` | ~36 MB | 不含卡图，首次运行点「更新」下载 |
+| `TavernCas-<版本>-desktop.zip` | ~266 MB | **推荐**。Electron 桌面版，解压后运行 `TavernCas.exe` |
+| `TavernCas-<版本>-standalone.exe` | ~210 MB | 单文件版，首次运行释放数据，用浏览器打开 |
+| `TavernCas-<版本>-full.zip` | ~143 MB | 目录版，含卡图，浏览器运行 |
+| `TavernCas-<版本>-lite.zip` | ~37 MB | 不含卡图，首次运行下载数据 |
+| `TavernCas-<版本>-exe.zip` | ~143 MB | 单文件浏览器版，复用系统 Edge |
 
-- 首次启动会在 `127.0.0.1:5178` 起本地服务，仅本机可访问
-- 端口被占用时会自动换端口；已有一个实例在跑时再双击只会复用
-- 桌面版关闭窗口会收进系统托盘，托盘右键可退出
+- 首次启动会在 `127.0.0.1:5178` 启动本地服务，只监听本机
+- 端口被占用时自动切换端口
+- 软件未做代码签名，Windows SmartScreen 提示时选择「更多信息 → 仍要运行」
 
 ---
 
@@ -73,8 +113,14 @@ TavernCas 把「当前赛季卡池 + 下个版本预览 + 被移除卡 + 时空�
 ```bash
 git clone https://github.com/Yuanloss/TavernCas.git
 cd TavernCas
+
 npm install
-npm run fetch          # 首次抓取数据与卡图（约 5-10 分钟）
+cd web-next
+npm install
+npm run build
+cd ..
+
+npm run fetch          # 首次抓取数据与卡图
 npm start              # 浏览器方式运行
 npm run start:desktop  # Electron 桌面方式运行
 ```
@@ -82,11 +128,54 @@ npm run start:desktop  # Electron 桌面方式运行
 ### 打包
 
 ```bash
-npm run package:exe      # 单文件 exe
-npm run package:desktop  # Electron 便携版
-npm run package          # lite 包
-npm run package -- --full  # 含卡图的完整包
-npm run manifest         # 生成自建更新服务器用的 manifest.json
+npm run package:desktop    # Electron 便携版
+npm run package:standalone # 单文件版
+npm run package:exe        # 单文件浏览器版
+npm run package:full       # 含卡图完整包
+npm run package:lite       # 不含卡图 lite 包
+```
+
+---
+
+## 更新与发布
+
+- 顶栏「更新」：检查软件/数据版本，支持同步数据、更新软件、全部更新。
+- 软件更新优先下载 **app-core**（约 2 MB，仅 `resources/app` 代码，不含 Electron 运行时和 data）；服务器没有 core 包时才回退到完整包。
+- 数据按 `manifest.json` 的 sha256 增量同步，更新前备份到 `data/.backup-update-*`。
+- 发布新版本：
+
+```bash
+node tools/publish-release.mjs
+```
+
+生成 `dist/release/`，上传到服务器：
+
+```
+/opt/taverncas/releases/release.json
+/opt/taverncas/releases/TavernCas-<版本>-core.zip
+/opt/taverncas/releases/TavernCas-<版本>-desktop.zip
+/opt/taverncas/releases/TavernCas-<版本>-standalone.exe
+/opt/taverncas/data-files/manifest.json
+/opt/taverncas/data-files/data/...
+```
+
+---
+
+## 目录结构
+
+```
+main.mjs / preload.cjs     Electron 主进程 / 预加载脚本
+server/                    云端 API（Fastify + SQLite）
+web-next/                  Vue 3 + TypeScript + Vite + Pinia 前端源码
+web/next/                  前端构建产物
+web/                       OBS 投屏页等静态页面
+tools/                     数据抓取、构建、打包、发布脚本
+  serve.mjs                本地服务与 REST 接口
+  fetch.mjs                官方卡池抓取
+  publish-release.mjs      生成 app-core / 更新清单
+data/snapshots/            版本快照
+data/meta/                 字典、机制、改动、移除名单等
+data/images/               卡图（webp，<dbfId>-n.webp / -g.webp）
 ```
 
 ---
@@ -97,33 +186,10 @@ npm run manifest         # 生成自建更新服务器用的 manifest.json
 |---|---|
 | 卡牌数据与卡图 | 暴雪国服卡池接口 `webapi.blizzard.cn` |
 | 补丁说明 | 官方公告 `hs.blizzard.cn` |
-| 37.2 预览、移除名单、时空扭曲 | 社区预览数据 `bg-db.pages.dev`（旅法师营地作者「跳刀亚瑟」）+ 官方公告 `时空扭曲酒馆` |
-| 英雄技能 / 护甲 / 伙伴 | HearthstoneJSON |
+| 37.2 预览、移除名单、时空扭曲 | 社区预览数据 `bg-db.pages.dev`（旅法师营地「跳刀亚瑟」）+ 官方公告 |
+| 英雄技能 / 护甲 / 伙伴 | HearthstoneJSON / HearthSim |
 | 被移除卡、时空扭曲、伙伴卡图 | `hearthstone.wiki.gg`、`hsbg.cards` |
-| 等级盾牌 / 单双打图标 | `battlegrounds.gamerhub.cn`（仅作素材参考） |
-
-### 免责声明
-
-- 本项目是**个人制作的资料工具**，与暴雪娱乐无关，不使用任何官方标识作为品牌
-- 「预览」数据来自公告与社区整理，**不等于当前对局已开放**；未公布的金色文字不做推算
-- 卡图版权归暴雪娱乐所有，仅供个人查阅使用；如需公开分发请替换为自己的素材
-- 应用图标使用酒馆战棋角色「鲍勃」立绘（作者 Dan Scott），同样仅供个人使用
-
----
-
-## 目录结构
-
-```
-web/            前端（原生 HTML/CSS/JS，无框架）
-tools/          数据抓取、打包、构建脚本
-  serve.mjs     本地服务与 REST 接口
-  fetch.mjs     官方卡池抓取
-  fetch-community.mjs  社区预览数据
-  build-exe.mjs / build-desktop.mjs / package.mjs  三种打包
-data/snapshots/ 版本快照（cards.json + manifest.json）
-data/meta/      字典、机制、改动、移除名单、更新配置等 JSON
-data/images/    卡图（webp，按 <dbfId>-n.webp / -g.webp 命名）
-```
+| 等级盾牌 / 单双打图标 | `battlegrounds.gamerhub.cn` |
 
 ---
 
@@ -131,33 +197,39 @@ data/images/    卡图（webp，按 <dbfId>-n.webp / -g.webp 命名）
 
 | 键 | 作用 |
 |---|---|
-| `/` | 聚焦搜索框 |
+| `/` | 聚焦搜索 |
 | `B` | 查看大图 |
 | `G` | 切换金色卡图 |
 | `C` | 进入选卡对比 |
 | `←` `→` | 上一张 / 下一张 |
 | `Esc` | 关闭浮层 / 退出选卡 / 关闭详情 |
-
----
-
-## 已知限制
-
-- 时空扭曲部分卡（37.2 未在公告中展示的）只有文字与数值，卡图暂用占位图
-- 饰品的大小 / 类别筛选暂时没有数据源（官方快照里饰品没有该字段）
-- 伙伴池按英雄的 buddyDbfId 去重后为 114 条，与个别第三方统计口径略有差异
-- 数据更新依赖第三方源，官方接口变动时需要同步调整抓取脚本
+| `Ctrl+C` | 复制选中文字 |
 
 ---
 
 ## 致谢
 
-- 暴雪娱乐《炉石传说》团队：卡牌数据、卡图与 37.2 官方公告
-- 旅法师营地作者「跳刀亚瑟」：bg-db 的 37.2 预览数据与移除名单
+- 暴雪娱乐《炉石传说》团队：卡牌数据、卡图与官方公告
+- 旅法师营地「跳刀亚瑟」：bg-db 预览数据与移除名单
 - HearthstoneJSON / HearthSim 社区：英雄技能、护甲、伙伴与历史版本数据
-- Hearthstone Wiki 与 hsbg.cards：被移除卡、时空扭曲与伙伴的中文卡图
-- `battlegrounds.gamerhub.cn`：等级盾牌与单双打图标的参考
-- Dan Scott：鲍勃立绘
+- Hearthstone Wiki 社区：被移除卡、时空扭曲与伙伴中文卡图
+- `battlegrounds.gamerhub.cn`：等级盾牌与单双打图标参考
+- Dan Scott：鲍勃（Bob the Bartender）立绘，本工具图标取自该作
+- Vue / Vite / Electron / JSZip / docx 等开源项目
+- 所有参与评分、留言、反馈和测试的玩家
+
+---
+
+## 免责声明
+
+- 本项目是个人制作的资料工具，与暴雪娱乐无关，不使用官方标识作为品牌
+- 「预览」数据来自公告与社区整理，不代表当前对局已开放
+- 卡牌名称、卡图与公告内容版权归暴雪娱乐所有，仅用于学习与内容创作
+- 应用图标使用鲍勃立绘（作者 Dan Scott），仅供个人使用
+
+---
 
 ## License
 
-代码以 MIT 协议开源；卡牌数据与卡图版权归暴雪娱乐，不随本协议授权。
+代码以 [MIT License](LICENSE) 开源。  
+卡牌数据、卡图与公告内容版权归暴雪娱乐所有，不随 MIT 协议授权。

@@ -47,16 +47,20 @@ async function main() {
     'web/index.html', 'web/app.js', 'web/style.css', 'web/panel.html', 'web/favicon.ico',
     'web/icon.png', 'web/icon-32.png', 'web/mechanics.html', 'web/mechanics.js',
     'web/lists.html', 'web/lists.js', 'web/patch.html', 'web/patch.js', 'web/shell.js',
+    'cloud-cert.pem',
     'data/current.json', 'data/meta/dictionaries.json', 'data/meta/seasons.json', 'data/meta/mechanics.json',
   ]) {
     try { await fs.access(path.join(ROOT, rel)); assets[rel] = path.join(ROOT, rel); } catch {}
   }
+  const webAssets = {};
+  await collect(path.join(ROOT, 'web', 'next'), 'web/next', webAssets);
+  Object.assign(assets, webAssets);
   const dataAssets = {};
   await collect(path.join(ROOT, 'data', 'snapshots'), 'data/snapshots', dataAssets);
   await collect(path.join(ROOT, 'data', 'meta'), 'data/meta', dataAssets);
   await collect(path.join(ROOT, 'data', 'images'), 'data/images', dataAssets);
   Object.assign(assets, dataAssets);
-  const manifest = Object.keys(dataAssets).sort();
+  const manifest = [...Object.keys(dataAssets), ...Object.keys(webAssets)].sort();
   const manifestPath = path.join(BUILD, 'embedded-manifest.json');
   await fs.writeFile(manifestPath, JSON.stringify(manifest), 'utf8');
   assets['embedded-manifest.json'] = manifestPath;

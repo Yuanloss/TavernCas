@@ -1,4 +1,5 @@
 import http from 'node:http';
+import https from 'node:https';
 import fs from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -92,6 +93,233 @@ const UPDATE_CONFIG = path.join(DATA, 'meta', 'update-config.json');
 async function readUpdateConfig() {
   const cfg = await libReadJson(UPDATE_CONFIG, {});
   return { baseUrl: (cfg.baseUrl || '').replace(/\/+$/, ''), channel: cfg.channel || 'stable' };
+}
+
+const DEFAULT_UPDATE_BASE = 'https://58.87.104.12:8443';
+const CLOUD_CERT = path.join(ROOT, 'cloud-cert.pem');
+const updateSync = {
+  running: false,
+  phase: 'idle',
+  done: 0,
+  total: 0,
+  message: '',
+  ok: null,
+  error: '',
+  log: [],
+  appPath: '',
+  version: '',
+  installKind: '',
+};
+
+function syncLog(line) {
+  updateSync.log.push(String(line).slice(0, 300));
+  if (updateSync.log.length > 80) updateSync.log.shift();
+  updateSync.message = String(line).slice(0, 300);
+}
+
+async function updateBase() {
+  const cfg = await readUpdateConfig();
+  return cfg.baseUrl || DEFAULT_UPDATE_BASE;
+}
+
+function remoteUrl(base, rel) {
+  return base + '/' + String(rel || '').replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+}
+
+async function remoteJson(url) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(
+      url,
+      { ca: fsSync.readFileSync(CLOUD_CERT), timeout: 30000, headers: { 'User-Agent': 'TavernCas-Update' } },
+      (res) => {
+        if (res.statusCode !== 200) {
+          res.resume();
+          reject(new Error('更新服务器返回 ' + res.statusCode));
+          return;
+        }
+        let body = '';
+        res.setEncoding('utf8');
+        res.on('data', (c) => (body += c));
+        res.on('end', () => {
+          try {
+            resolve(JSON.parse(body));
+          } catch {
+            reject(new Error('更新服务器返回格式错误'));
+          }
+        });
+      }
+    );
+    req.on('timeout', () => req.destroy(new Error('更新服务器超时')));
+    req.on('error', reject);
+  });
+}
+
+async function remoteDownload(url, dest) {
+  await fs.mkdir(path.dirname(dest), { recursive: true });
+  return new Promise((resolve, reject) => {
+    const req = https.get(
+      url,
+      { ca: fsSync.readFileSync(CLOUD_CERT), timeout: 60000, headers: { 'User-Agent': 'TavernCas-Update' } },
+      (res) => {
+        if (res.statusCode !== 200) {
+          res.resume();
+          reject(new Error('下载失败 ' + res.statusCode + ' ' + path.basename(dest)));
+          return;
+        }
+        const hash = crypto.createHash('sha256');
+        let size = 0;
+        const ws = fsSync.createWriteStream(dest);
+        res.on('data', (b) => {
+          hash.update(b);
+          size += b.length;
+        });
+        res.pipe(ws);
+        ws.on('finish', () => resolve({ size, sha256: hash.digest('hex') }));
+        ws.on('error', reject);
+        res.on('error', reject);
+      }
+    );
+    req.on('timeout', () => req.destroy(new Error('下载超时：' + path.basename(dest))));
+    req.on('error', reject);
+  });
+}
+
+async function localVersions() {
+  const pkg = await fs.readFile(path.join(ROOT, 'package.json'), 'utf8').then(JSON.parse).catch(() => ({}));
+  const cur = await libReadJson(path.join(DATA, 'current.json'), { dataVersion: 1 });
+  return { app: pkg.version || '0.0.0', data: Number(cur.dataVersion) || 1 };
+}
+
+async function checkRemoteUpdate() {
+  const base = await updateBase();
+  const local = await localVersions();
+  const data = await remoteJson(
+    base + '/api/update/check?app=' + encodeURIComponent(local.app) + '&data=' + encodeURIComponent(local.data)
+  );
+  return { base, local, ...data };
+}
+
+async function syncDataFromServer() {
+  if (updateSync.running) return;
+  updateSync.running = true;
+  updateSync.phase = 'data';
+  updateSync.done = 0;
+  updateSync.total = 0;
+  updateSync.ok = null;
+  updateSync.error = '';
+  updateSync.appPath = '';
+  updateSync.log = [];
+  syncLog('开始同步数据…');
+  try {
+    const base = await updateBase();
+    const rel = await remoteJson(base + '/api/update/release');
+    const release = rel.release || {};
+    const manifestPath = release.data?.manifestUrl || '/data-files/manifest.json';
+    const manifest = await remoteJson(remoteUrl(base, manifestPath));
+    const files = Array.isArray(manifest.files) ? manifest.files : [];
+    updateSync.total = files.length;
+    syncLog(`服务器数据 v${release.data?.version ?? manifest.version ?? '?'} · ${files.length} 个文件`);
+
+    const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
+    const backupRoot = path.join(DATA, '.backup-update-' + stamp);
+    let changed = 0;
+    for (const item of files) {
+      const relPath = String(item.path || '').replace(/^\/+/, '');
+      if (!relPath.startsWith('data/')) {
+        updateSync.done += 1;
+        continue;
+      }
+      const localPath = path.join(ROOT, relPath.split('/').join(path.sep));
+      let needs = true;
+      const stat = await fs.stat(localPath).catch(() => null);
+      if (stat && stat.size === item.size) {
+        const hash = await fileSha256(localPath);
+        needs = hash !== item.sha256;
+      }
+      if (needs) {
+        const tmp = localPath + '.update-tmp';
+        await fs.mkdir(path.dirname(localPath), { recursive: true });
+        const got = await remoteDownload(remoteUrl(base, '/data-files/' + relPath), tmp);
+        if (item.size && got.size !== item.size) throw new Error('大小不符：' + relPath);
+        if (item.sha256 && got.sha256 !== item.sha256) throw new Error('校验失败：' + relPath);
+        if (stat) {
+          const backup = path.join(backupRoot, relPath.split('/').join(path.sep));
+          await fs.mkdir(path.dirname(backup), { recursive: true });
+          await fs.copyFile(localPath, backup).catch(() => undefined);
+        }
+        await fs.rename(tmp, localPath);
+        changed += 1;
+      }
+      updateSync.done += 1;
+      if (updateSync.done % 25 === 0 || updateSync.done === files.length) {
+        syncLog(`数据 ${updateSync.done}/${files.length}`);
+      }
+    }
+
+    if (release.data?.version) {
+      await fs.writeFile(
+        path.join(DATA, 'current.json'),
+        JSON.stringify({ dataVersion: Number(release.data.version) }, null, 1),
+        'utf8'
+      );
+    }
+    updateSync.ok = true;
+    updateSync.phase = 'done';
+    syncLog(`数据同步完成，更新 ${changed} 个文件`);
+  } catch (e) {
+    updateSync.ok = false;
+    updateSync.phase = 'error';
+    updateSync.error = e instanceof Error ? e.message : String(e);
+    syncLog('ERR ' + updateSync.error);
+  } finally {
+    updateSync.running = false;
+  }
+}
+
+async function downloadAppPackage(kind) {
+  if (updateSync.running) return;
+  updateSync.running = true;
+  updateSync.phase = 'app';
+  updateSync.done = 0;
+  updateSync.total = 1;
+  updateSync.ok = null;
+  updateSync.error = '';
+  updateSync.appPath = '';
+  updateSync.installKind = '';
+  updateSync.log = [];
+  syncLog('检查软件版本…');
+  try {
+    const base = await updateBase();
+    const rel = await remoteJson(base + '/api/update/release');
+    const app = rel.release?.app || {};
+    let installKind = kind;
+    let info = kind === 'core' ? app.core : kind === 'standalone' ? app.standalone : app.desktop;
+    if (!info && kind === 'core') {
+      info = app.desktop;
+      installKind = 'desktop';
+    }
+    if (!info || !info.url) throw new Error('服务器没有提供该软件包');
+    const ext = path.extname(new URL(info.url, base).pathname) || '.zip';
+    const dest = path.join(ROOT, 'updates', `TavernCas-${info.version || app.version}-${installKind}${ext}`);
+    syncLog(`下载 ${info.url}`);
+    const got = await remoteDownload(new URL(info.url, base).toString(), dest);
+    if (info.size && got.size !== info.size) throw new Error('软件包大小不符');
+    if (info.sha256 && got.sha256 !== info.sha256) throw new Error('软件包校验失败');
+    updateSync.appPath = dest;
+    updateSync.installKind = installKind;
+    updateSync.version = info.version || app.version || '';
+    updateSync.done = 1;
+    updateSync.ok = true;
+    updateSync.phase = 'done';
+    syncLog('软件包下载并校验完成');
+  } catch (e) {
+    updateSync.ok = false;
+    updateSync.phase = 'error';
+    updateSync.error = e instanceof Error ? e.message : String(e);
+    syncLog('ERR ' + updateSync.error);
+  } finally {
+    updateSync.running = false;
+  }
 }
 
 async function fileSha256(file) {
@@ -374,9 +602,11 @@ async function handler(req, res) {
     if (action === 'set') {
       panel.ids = Array.isArray(body.ids) ? body.ids.map(Number).filter(Boolean) : [];
       panel.index = 0;
+      panel.gold = false;
     } else if (action === 'ids') {
       panel.ids = Array.isArray(body.ids) ? body.ids.map(Number).filter(Boolean) : [];
       panel.index = Math.max(0, Math.min(panel.ids.length - 1, Number(body.index) || 0));
+      panel.gold = false;
     } else if (action === 'step') {
       const total = panel.ids.length;
       if (total) panel.index = (panel.index + (Number(body.delta) || 1) + total) % total;
@@ -386,6 +616,30 @@ async function handler(req, res) {
       panel.gold = !panel.gold;
     }
     return send(res, 200, JSON.stringify(await panelState()));
+  }
+
+  if (p === '/api/update/check') {
+    try {
+      const result = await checkRemoteUpdate();
+      return send(res, 200, JSON.stringify({ ok: true, ...result }));
+    } catch (e) {
+      return send(res, 502, JSON.stringify({ ok: false, error: e instanceof Error ? e.message : String(e) }));
+    }
+  }
+  if (p === '/api/update/status') {
+    return send(res, 200, JSON.stringify({ ok: true, ...updateSync }));
+  }
+  if (p === '/api/update/data' && req.method === 'POST') {
+    if (updateSync.running) return send(res, 409, JSON.stringify({ ok: false, error: '已有更新任务在进行' }));
+    syncDataFromServer();
+    return send(res, 200, JSON.stringify({ ok: true }));
+  }
+  if (p === '/api/update/app' && req.method === 'POST') {
+    if (updateSync.running) return send(res, 409, JSON.stringify({ ok: false, error: '已有更新任务在进行' }));
+    const body = await readBody(req);
+    const kind = body.kind === 'core' ? 'core' : body.kind === 'standalone' ? 'standalone' : 'desktop';
+    downloadAppPackage(kind);
+    return send(res, 200, JSON.stringify({ ok: true }));
   }
 
   if (p === '/api/update') {
@@ -682,7 +936,9 @@ async function handler(req, res) {
     }
   }
   let file;
-  if (p.startsWith('/data/')) file = path.join(DATA, p.slice(6));
+  if (p === '/next' || p === '/next/') file = path.join(WEB, 'next', 'index.html');
+  else if (p.startsWith('/next/')) file = path.join(WEB, 'next', p.slice('/next/'.length));
+  else if (p.startsWith('/data/')) file = path.join(DATA, p.slice(6));
   else {
     const rel = p === '/' ? 'index.html' : p.replace(/^\/+/, '');
     file = path.extname(rel) ? path.join(WEB, rel) : path.join(WEB, rel + '.html');
@@ -704,6 +960,7 @@ const EMBEDDED = [
   'web/index.html', 'web/app.js', 'web/style.css', 'web/panel.html', 'web/favicon.ico',
   'web/mechanics.html', 'web/mechanics.js', 'web/lists.html', 'web/lists.js',
   'web/patch.html', 'web/patch.js', 'web/shell.js',
+  'cloud-cert.pem',
   'data/meta/dictionaries.json', 'data/meta/seasons.json', 'data/meta/mechanics.json',
 ];
 
@@ -788,3 +1045,4 @@ server.listen(PORT, '127.0.0.1', () => {
   log('TavernCas 已启动 http://127.0.0.1:' + PORT + '/ · 数据目录 ' + DATA);
   if (OPEN) openWindow();
 });
+

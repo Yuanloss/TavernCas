@@ -12,12 +12,33 @@
     background: rgba(0,0,0,.45); padding: 4px 8px; border-radius: 6px; opacity: .7;
   }
   body.clean #hint { display: none; }
+  #electron-bar { position: fixed; top: 0; left: 0; right: 0; height: 34px; display: none; -webkit-app-region: drag; z-index: 9; }
+  #win-controls { position: fixed; top: 4px; right: 6px; display: none; gap: 2px; z-index: 20; -webkit-app-region: no-drag; }
+  body.electron #electron-bar, body.electron #win-controls { display: flex; }
+  #win-controls button {
+    width: 34px; height: 30px; border: 0; border-radius: 6px; padding: 0;
+    background: rgba(10, 12, 16, .55); color: #e8dcc4; font: 14px/1 "Microsoft YaHei UI", sans-serif;
+    cursor: pointer;
+  }
+  #win-controls button:hover { background: rgba(138, 90, 18, .55); color: #fff; }
+  #win-controls #winClose:hover { background: #b23a2e; }
 </style>
 </head>
 <body>
+<div id="electron-bar"></div>
+<div id="win-controls">
+  <button id="winMin" type="button" title="最小化">−</button>
+  <button id="winClose" type="button" title="关闭">✕</button>
+</div>
 <div id="stage"><img id="card" alt=""></div>
 <div id="hint">← / → 切卡 · G 切金色 · H 隐藏提示</div>
 <script>
+  if (window.tcWin) {
+    document.body.classList.add('electron');
+    document.getElementById('winMin').onclick = () => window.tcWin.minimize();
+    document.getElementById('winClose').onclick = () => window.tcWin.close();
+  }
+
   let state = { index: 0, total: 0, gold: false, id: null };
   let lastId = null, lastGold = null;
   const img = document.getElementById('card');

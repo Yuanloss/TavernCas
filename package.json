@@ -1,7 +1,7 @@
 {
   "name": "taverncas",
   "private": true,
-  "version": "0.3.1",
+  "version": "0.7.12",
   "type": "module",
   "scripts": {
     "start": "node tools/serve.mjs",

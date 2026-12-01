@@ -13,3 +13,7 @@ data/meta/bgdb-372.json
 data/meta/removed-art-report.json
 s-*.png
 dump.html
+
+web-next/preview*.png
+web-next/.test-downloads/
+
