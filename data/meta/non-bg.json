@@ -1,0 +1,33 @@
+[
+ {
+  "id": 1694,
+  "name": "香蕉",
+  "text": "使一个随从获得+1/+1。",
+  "textRaw": "使一个随从获得+1/+1。",
+  "flavor": "",
+  "tier": 0,
+  "type": "法术",
+  "typeId": 5,
+  "minionTypeId": 0,
+  "attack": null,
+  "health": 0,
+  "keywordIds": [],
+  "spellSchoolId": 0,
+  "hero": false,
+  "quest": false,
+  "reward": false,
+  "duosOnly": false,
+  "solosOnly": false,
+  "childIds": [],
+  "upgradeId": null,
+  "parentId": 1693,
+  "image": "https://hs.res.netease.com/pc/zt/20250225182549/static/img/a5413aa3b9aefb88fe44bb15eae052afa589ff81765a3c41f2c554bd6f6565c2.png",
+  "imageGold": "",
+  "artist": "",
+  "slug": "1694-bananas",
+  "minionTypeIds": [
+   0
+  ],
+  "nonBg": true
+ }
+]

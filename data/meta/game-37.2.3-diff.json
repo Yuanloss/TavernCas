@@ -1,0 +1,50 @@
+{
+ "generatedAt": "2026-12-07T08:31:15.003Z",
+ "gameVersion": "37.2.3.62133",
+ "parserDb": "G:\\砰砰解析台\\workspace\\cache\\69eb369ee9f04cc5df89\\index.sqlite3",
+ "before": {
+  "cards": 881,
+  "timewarp": 230,
+  "buddy": 114
+ },
+ "after": {
+  "cards": 879,
+  "timewarp": 230,
+  "buddy": 114,
+  "tokens": [
+   132802,
+   126816,
+   126667,
+   130610,
+   132532,
+   132156,
+   132510
+  ],
+  "nonBg": [
+   {
+    "id": 1694,
+    "name": "香蕉",
+    "type": "法术"
+   }
+  ],
+  "cardsWithTextAlt": 76
+ },
+ "fixes": [
+  {
+   "id": 127447,
+   "tier": 3
+  },
+  {
+   "id": 105523,
+   "attack": null
+  },
+  {
+   "id": 132802,
+   "attack": null
+  },
+  {
+   "id": 77784,
+   "attack": null
+  }
+ ]
+}

@@ -72,6 +72,7 @@ const removed = computed(() => !isPool.value && !!(raw.value as Card).removed);
 const tag = computed(() => cards.tagOf(raw.value));
 const diff = computed(() => (!isPool.value && !removed.value ? cards.diffOf(raw.value as Card) : null));
 const lightboxOpen = ref(false);
+const showRelated = ref(false);
 
 const diffStats = computed(() => {
   const d = diff.value;
@@ -158,6 +159,26 @@ const keywordNames = computed(() => {
   return [...out];
 });
 
+const heroBuddies = computed(() =>
+  typeLabel.value === '英雄' ? cards.pool.buddy.filter((b) => b.owner === name.value) : []
+);
+const heroSkill = computed(() => {
+  if (typeLabel.value !== '英雄') return null;
+  const first = ((raw.value as Card).childIds || [])[0];
+  if (!first) return null;
+  return (raw.value as Card).related?.find((x) => x.id === first) || null;
+});
+const heroSkillImage = computed(() => {
+  if (typeLabel.value !== '英雄') return '';
+  const first = ((raw.value as Card).childIds || [])[0];
+  return first ? `/data/images/${first}-n.webp` : '';
+});
+
+function openBuddy(b: { dbfId: number }) {
+  const buddy = cards.pool.buddy.find((x) => x.dbfId === b.dbfId);
+  if (buddy) ui.pushDetail({ kind: 'pool', card: buddy });
+}
+
 const inCompare = computed(() => cmp.has(id.value));
 const singleOpenActive = computed(() => proj.isSingleActive(id.value, 'open'));
 const singlePushActive = computed(() => proj.isSingleActive(id.value, 'push'));
@@ -187,15 +208,24 @@ const related = computed(() => {
   for (const cid of ids) {
     const c = cards.cards.find((x) => x.id === cid);
     if (c) {
+      if (c.name === name.value) continue;
       out.push({ kind: 'card', id: cid, name: c.name, img: `/data/images/${cid}-n.webp` });
       continue;
     }
     const b =
       cards.pool.buddy.find((x) => x.dbfId === cid) ||
       cards.pool.timewarp.find((x) => x.dbfId === cid);
-    if (b) out.push({ kind: 'pool', id: cid, name: b.name, img: `/data/images/${cid}-n.webp` });
+    if (b) {
+      if (b.name === name.value) continue;
+      out.push({ kind: 'pool', id: cid, name: b.name, img: `/data/images/${cid}-n.webp` });
+      continue;
+    }
+    const meta = (raw.value as Card).related?.find((x) => x.id === cid);
+    if (meta && meta.name !== name.value) {
+      out.push({ kind: 'card', id: cid, name: meta.name, img: `/data/images/${cid}-n.webp` });
+    }
   }
-  return out.slice(0, 8);
+  return out.slice(0, 12);
 });
 
 function openRelated(r: { kind: 'card' | 'pool'; id: number }) {
@@ -297,6 +327,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
           </span>
           <span v-for="r in raceNames" :key="r" class="badge">{{ r }}</span>
           <span v-for="k in keywordNames" :key="k" class="badge kw">{{ k }}</span>
+          <span v-if="!isPool && (raw as Card).noGold" class="badge">无官方金色图</span>
           <span v-if="(raw as Card).duosOnly" class="badge mode-badge">
             <img :src="asset('mode-duo.png')" alt="双打" />仅双打
           </span>
@@ -364,7 +395,28 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
           <button class="nav-btn" type="button" title="下一张（→）" @click="ui.step(1)">›</button>
         </div>
 
-        <p class="text">{{ text }}</p>
+        <div v-if="typeLabel === '英雄'" class="hero-skill">
+          <div class="hero-skill-head">
+            <h3>英雄技能</h3>
+            <span v-if="heroSkill && heroSkill.cost !== undefined && heroSkill.cost !== null" class="skill-cost">
+              {{ heroSkill.cost }} 枚铸币
+            </span>
+          </div>
+          <div v-if="heroSkillImage" class="hero-skill-art">
+            <img :src="heroSkillImage" alt="英雄技能" @error="hideImg" />
+          </div>
+          <p class="text">{{ text || '—' }}</p>
+          <div v-if="heroBuddies.length" class="buddies">
+            <h3>伙伴</h3>
+            <div class="rel-grid">
+              <button v-for="b in heroBuddies" :key="b.dbfId" type="button" @click="openBuddy(b)">
+                <img :src="`/data/images/${b.dbfId}-n.webp`" :alt="b.name" loading="lazy" @error="hideImg" />
+                <span>{{ b.name }}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p v-else class="text">{{ text }}</p>
 
         <p v-if="flavor" class="flavor">{{ flavor }}</p>
 
@@ -408,8 +460,10 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
         </div>
 
         <div v-if="related.length" class="related">
-          <h3>相关卡牌</h3>
-          <div class="rel-grid">
+          <button class="related-toggle" type="button" @click="showRelated = !showRelated">
+            {{ showRelated ? '收起衍生牌' : '衍生牌' }} <em>{{ related.length }}</em>
+          </button>
+          <div v-if="showRelated" class="rel-grid">
             <button v-for="r in related" :key="r.kind + r.id" type="button" @click="openRelated(r)">
               <img :src="r.img" :alt="r.name" loading="lazy" @error="hideImg" />
               <span>{{ r.name }}</span>
@@ -873,6 +927,41 @@ h2 {
   resize: vertical;
   min-height: 64px;
 }
+.hero-skill {
+  margin-top: 14px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.buddies {
+  margin-top: 10px;
+}
+.hero-skill-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.skill-cost {
+  font-size: 11px;
+  color: var(--gold-2);
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+.hero-skill-art {
+  margin: 6px 0 8px;
+  max-width: 180px;
+}
+.hero-skill-art img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.related {
+  margin-top: 14px;
+}
+.hero-skill h3,
+.buddies h3,
 .related h3 {
   margin: 0 0 6px;
   font-family: var(--serif);
@@ -880,7 +969,19 @@ h2 {
   color: var(--muted);
   font-weight: 500;
 }
-.rel-grid {
+.related-toggle {
+  border: 1px solid var(--line-2);
+  background: var(--panel);
+  color: var(--gold-2);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.related-toggle em {
+  font-style: normal;
+  color: var(--muted);
+}.rel-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
   gap: 8px;
@@ -934,6 +1035,18 @@ h2 {
   }
 }
 </style>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

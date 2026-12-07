@@ -167,7 +167,7 @@ export const useCardsStore = defineStore('cards', () => {
     const tab = TABS.find((t) => t.key === key);
     if (!tab) return [];
     if (tab.pool) return pool.value[tab.pool];
-    return cards.value.filter((c) => c.type === tab.type);
+    return cards.value.filter((c) => c.type === tab.type && !c.token);
   }
 
   function changeStats(key: TabKey): ChangeStats {
@@ -249,8 +249,8 @@ export const useCardsStore = defineStore('cards', () => {
   function tabCount(key: TabKey): number {
     const tab = TABS.find((t) => t.key === key);
     if (!tab) return 0;
-    if (tab.pool) return pool.value[tab.pool].length;
-    return cards.value.filter((c) => c.type === tab.type).length;
+    if (tab.pool) return pool.value[tab.pool].filter((c) => tagOf(c) !== 'removed').length;
+    return cards.value.filter((c) => c.type === tab.type && !c.token).length;
   }
 
   return {
@@ -284,3 +284,4 @@ export const useCardsStore = defineStore('cards', () => {
     removedOfTab,
   };
 });
+

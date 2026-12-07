@@ -78,7 +78,7 @@ async function main() {
   await waitFor(`(document.querySelector('#count')||{}).textContent && document.querySelectorAll('#poolTabs .tab-btn').length===8`);
   const startTs = Date.now();
   ok('首页加载 8 个分页', (await js(`document.querySelectorAll('#poolTabs .tab-btn').length`)) === 8);
-  const cardData = await (await fetch(BASE + '/api/cards/1')).json();
+  const cardData = await (await fetch(BASE + '/api/cards/3')).json();
   const poolData = await (await fetch(BASE + '/api/pool')).json();
   const typeCount = (t) => cardData.filter((c) => c.type === t && !c.duosOnly).length;
   const twCur = poolData.timewarp.filter((r) => (r.changeType || '') !== 'removed').length;
@@ -94,7 +94,7 @@ async function main() {
     const sc = await shown();
     const expect = Number(String(label).split(' ').pop());
     const total = String(label).startsWith('时空扭曲') ? twCur
-      : String(label).startsWith('伙伴') ? poolData.buddy.length : 881;
+      : String(label).startsWith('伙伴') ? poolData.buddy.length : 879;
     ok('分页 ' + label + ' 数量', sc.n === expect && sc.total === total, sc.n + '/' + sc.total + ' vs ' + total);
   }
 
@@ -253,8 +253,8 @@ async function main() {
   await waitFor(`!document.querySelector('#aboutModal').hidden && (document.querySelector('#aboutStats')||{}).textContent`);
   const aboutText = await text('#aboutStats');
   const aboutApi = await (await fetch(BASE + '/api/about')).json();
-  ok('关于页统计 881 / 卡图数', aboutText.includes('881') && aboutText.includes(String((aboutApi.stats || {}).images)), aboutText.replace(/\s+/g, ' ').slice(0, 80));
-  ok('关于页显示版本', (await text('#aboutVersion')).startsWith('v0.7.12'));
+  ok('关于页统计 879 / 卡图数', aboutText.includes('879') && aboutText.includes(String((aboutApi.stats || {}).images)), aboutText.replace(/\s+/g, ' ').slice(0, 80));
+  ok('关于页显示版本', (await text('#aboutVersion')).startsWith('v0.7.13'));
   await js(`document.querySelector('#aboutClose').click()`);
   await sleep(100);
 
@@ -282,6 +282,8 @@ async function main() {
 
   // ---------- 清单 / 机制 ----------
   await send('Page.navigate', { url: BASE + '/lists' });
+  await waitFor(`document.querySelectorAll('.tabs .tab').length >= 4`);
+  await js(`[...document.querySelectorAll('.tabs .tab')].find(b=>b.textContent.includes('移除'))?.click()`);
   await waitFor(`document.querySelectorAll('.tile').length > 10`);
   ok('清单页渲染卡片', (await js(`document.querySelectorAll('.tile').length`)) > 10);
   const listTabs = await js(`[...document.querySelectorAll('.tabs .tab')].map(b=>b.textContent.trim()).join('|')`);
@@ -534,6 +536,10 @@ async function main() {
 }
 
 main().catch((e) => { console.error('测试脚本异常:', e); process.exit(2); });
+
+
+
+
 
 
 

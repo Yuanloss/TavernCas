@@ -1,0 +1,13 @@
+{
+ "dataVersion": 3,
+ "fetchedAt": "2026-12-07T08:31:15.003Z",
+ "source": "游戏客户端 37.2.3.62133 + 砰砰解析台 index.sqlite3",
+ "patch": "37.2.3",
+ "season": "酒馆战棋第15赛季 · 扭曲帝国",
+ "seasonState": "current",
+ "cardCount": 879,
+ "imageCount": 881,
+ "note": "37.2.3 数据整理：880 张 BG 卡；衍生随从单独标记；非 BG 香蕉移出。",
+ "correctedAt": "2026-11-23T18:00:00.000Z",
+ "gameVersion": "37.2.3.62133"
+}

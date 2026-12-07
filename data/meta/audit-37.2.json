@@ -5,10 +5,10 @@
   "files": {
    "v1": 577182,
    "v2": 600554,
-   "pool": 228572,
+   "pool": 223178,
    "overrides": 92775,
    "changed": 111370,
-   "removed": 61439,
+   "removed": 59225,
    "community": 707532,
    "hsbg": 670715,
    "staying": 80560,
@@ -65,7 +65,7 @@
   },
   "overrides": 384,
   "changed": 79,
-  "removed": 166,
+  "removed": 167,
   "hsbg": {
    "cards": 732,
    "sections": 27,
@@ -76,6 +76,6 @@
    ]
   },
   "mechanics": 16,
-  "images": 2384
+  "images": 3408
  }
 }

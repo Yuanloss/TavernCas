@@ -2579,5 +2579,21 @@
   "health": null,
   "text": "获取一张腐泥侵蚀。在你弃掉一张法术牌后，获取一张腐泥侵蚀。",
   "source": "官方公告 37.2"
+ },
+ {
+  "name": "腐皮豺狼人",
+  "section": "被移除的随从",
+  "hsId": "95271-rot-hide-gnoll",
+  "dbfId": 95271,
+  "type": "MINION",
+  "tier": 1,
+  "attack": 1,
+  "health": 4,
+  "minionTypeId": 11,
+  "minionTypeIds": [
+   11
+  ],
+  "text": "在本场战斗中，每有一个友方随从死亡，便拥有+1攻击力。",
+  "source": "37.2.3 当前池校正"
  }
 ]

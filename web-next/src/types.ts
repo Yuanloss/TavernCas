@@ -3,6 +3,12 @@ export interface Card {
   name: string;
   text: string;
   textRaw?: string;
+  textAlt?: string[];
+  token?: boolean;
+  nonBg?: boolean;
+  noGold?: boolean;
+  size?: 'small' | 'large';
+  related?: Array<{ id: number; name: string; cost?: number | null }>;
   flavor?: string;
   tier: number;
   type: string;
@@ -98,6 +104,7 @@ export interface PoolCard {
   health: number | null;
   text: string;
   textHtml?: string;
+  textAlt?: string[];
   minionTypeId?: number;
   minionTypeIds?: number[];
   section?: string;
@@ -278,3 +285,7 @@ export interface Mechanic {
   aliases?: string[];
   cards: Array<{ id: number; name: string; tier: number; type: string }>;
 }
+
+
+
+

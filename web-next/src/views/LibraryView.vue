@@ -36,6 +36,8 @@ const visibleKeywords = computed(() =>
 const races = computed(() => (cards.dicts?.minionTypes ?? []).filter((r) => r.id !== -1));
 const isLatest = computed(() => (cards.patch || '').startsWith('37.2'));
 const showRemovedOnly = computed(() => ui.changes.includes('removed'));
+const showTokens = ref(false);
+const tokenCount = computed(() => cards.cards.filter((c) => c.token).length);
 
 type Item = { kind: 'card'; card: Card } | { kind: 'pool'; card: PoolCard };
 
@@ -70,8 +72,10 @@ const extraChangedHeroes = computed<Item[]>(() => {
 const sourceItems = computed<Item[]>(() => {
   const tab = tabDef.value;
   const base: Item[] = tab.pool
-    ? cards.pool[tab.pool].map((c) => ({ kind: 'pool' as const, card: c }))
-    : cards.cards.filter((c) => c.type === tab.type).map((c) => ({ kind: 'card' as const, card: c }));
+    ? cards.pool[tab.pool]
+        .filter((c) => (showRemovedOnly.value ? cards.tagOf(c) === 'removed' : cards.tagOf(c) !== 'removed'))
+        .map((c) => ({ kind: 'pool' as const, card: c }))
+    : cards.cards.filter((c) => c.type === tab.type && (!c.token || showTokens.value)).map((c) => ({ kind: 'card' as const, card: c }));
   if (ui.tab === 'hero' && ui.changes.includes('diff')) return [...base, ...extraChangedHeroes.value];
   return base;
 });
@@ -124,6 +128,10 @@ const removedItems = computed<Item[]>(() =>
     .filter((it) => passesBase(it.card))
 );
 
+const poolRemovedCount = computed(() =>
+  tabDef.value.pool ? cards.pool[tabDef.value.pool].filter((c) => cards.tagOf(c) === 'removed').length : 0
+);
+
 const stats = computed(() => {
   const s = { new: 0, returning: 0, diff: 0, removed: removedItems.value.length };
   for (const it of baseList.value) {
@@ -134,6 +142,7 @@ const stats = computed(() => {
     // 时空扭曲/伙伴等池卡的移除标记在 changeType 上，不在 removedCards 里
     if (cards.tagOf(it.card) === 'removed') s.removed += 1;
   }
+  if (tabDef.value.pool && !showRemovedOnly.value) s.removed += poolRemovedCount.value;
   if (ui.tab === 'hero' && !ui.changes.includes('diff')) s.diff += extraChangedHeroes.value.length;
   return s;
 });
@@ -329,6 +338,19 @@ function open(item: Item) {
           </button>
         </div>
 
+        <div v-if="ui.tab === 'minion' && tokenCount" class="chip-row">
+          <span class="fl">衍生</span>
+          <button
+            type="button"
+            class="chip"
+            :class="{ active: showTokens }"
+            :title="showTokens ? '隐藏不可购买的衍生随从' : '显示不可购买的衍生随从'"
+            @click="showTokens = !showTokens"
+          >
+            {{ showTokens ? '隐藏衍生' : '显示衍生' }} <em>{{ tokenCount }}</em>
+          </button>
+        </div>
+
         <div v-if="showTier" class="chip-row">
           <span class="fl">星级</span>
           <button
@@ -408,6 +430,8 @@ function open(item: Item) {
             <button type="button" class="chip" :class="{ active: ui.kind === 'spell' }" @click="ui.kind = 'spell'">
               酒馆法术
             </button>
+          </template>
+          <template v-if="ui.tab === 'timewarp' || ui.tab === 'trinket'">
             <button type="button" class="chip" :class="{ active: !ui.size }" @click="ui.size = ''">全部大小</button>
             <button type="button" class="chip" :class="{ active: ui.size === 'small' }" @click="ui.size = 'small'">
               小型
@@ -647,6 +671,8 @@ h1 {
   }
 }
 </style>
+
+
 
 
 

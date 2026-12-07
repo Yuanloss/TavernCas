@@ -93,17 +93,21 @@ async function main() {
     await fs.readFile(path.join(ROOT, 'data/current.json'), 'utf8').catch(() => '{"dataVersion":1}')
   );
   const dataVersion = Number(current.dataVersion) || 1;
+  const dataManifest = JSON.parse(await fs.readFile(path.join(ROOT, 'data/snapshots', 'v' + dataVersion, 'manifest.json'), 'utf8').catch(() => '{}'));
   const manifest = {
     schema: 1,
     version: dataVersion,
     appVersion: version,
-    patch: '37.2',
+    patch: dataManifest.patch || '37.2',
     generatedAt: new Date().toISOString(),
     files: rows,
   };
   await fs.writeFile(path.join(out, 'data-files', 'manifest.json'), JSON.stringify(manifest, null, 1), 'utf8');
 
-  const app = { version, notes: process.env.TAVERNCAS_NOTES || '更新系统上线：支持软件与数据同步。' };
+  const app = {
+    version,
+    notes: process.env.TAVERNCAS_NOTES || '0.7.13：37.2.3 数据整理、饰品大小、时空扭曲移除分类、英雄技能费用与衍生牌图片。',
+  };
   for (const p of packages) {
     const stat = await fs.stat(p.file);
     app[p.kind] = {
@@ -156,3 +160,4 @@ main().catch((e) => {
   console.error(e);
   process.exit(1);
 });
+
