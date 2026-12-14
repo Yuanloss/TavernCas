@@ -9,7 +9,7 @@ import { useUiStore } from '../stores/ui';
 const router = useRouter();
 const ui = useUiStore();
 const data = ref<ListsData | null>(null);
-const kind = ref<'added' | 'adjusted' | 'removed' | 'returning'>('added');
+const kind = ref<'adjusted' | 'returning'>('adjusted');
 const excluded = ref<Set<number>>(new Set());
 const error = ref('');
 const busy = ref(false);
@@ -23,9 +23,7 @@ const wordVariants = computed<WordVariant[]>(() => {
 });
 
 const KINDS: Array<{ key: typeof kind.value; label: string }> = [
-  { key: 'added', label: '新增' },
-  { key: 'adjusted', label: '调整' },
-  { key: 'removed', label: '移除' },
+  { key: 'adjusted', label: '改动' },
   { key: 'returning', label: '回归' },
 ];
 
@@ -36,9 +34,6 @@ const allPicked = computed(() => items.value.length > 0 && picked.value.length =
 const notice = computed(() => {
   if (!data.value) return '';
   if (!data.value.hasBase) return '还没有基准版本，清单为空。';
-  if (kind.value === 'removed' && data.value.basePoolRestricted) {
-    return '移除清单基于基准快照判定，可能不完整。';
-  }
   if (kind.value === 'returning' && !data.value.version) return '';
   return '';
 });
@@ -368,6 +363,7 @@ h1 {
   color: var(--muted);
 }
 </style>
+
 
 
 

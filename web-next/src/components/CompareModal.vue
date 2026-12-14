@@ -135,7 +135,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
       <header class="head">
         <div>
           <h3>卡牌对比 <span class="muted">{{ cmp.items.length }} / {{ cmp.MAX }}</span></h3>
-          <p class="muted small">拖动缩略图排序，点击查看详情；旧版数据 {{ cards.baseVersion === 2 ? '37.0.3' : '37.2' }}</p>
+          <p class="muted small">拖动缩略图排序，点击查看详情；旧版数据 37.2</p>
         </div>
         <div class="head-actions">
           <button class="btn ghost" type="button" @click="cmp.resumePicking()">＋ 继续添加</button>
@@ -188,11 +188,11 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
           <p class="text">{{ selected.card.text || '（无描述）' }}</p>
 
           <div v-if="diff" class="diff">
-            <h4>改动详情（37.0.3 → 37.2）</h4>
+            <h4>改动详情（37.2 → 37.2.2）</h4>
             <div v-if="diffImages" class="diff-imgs">
               <figure>
                 <img :src="diffImages.before" alt="改动前" />
-                <figcaption>改动前 37.0.3</figcaption>
+                <figcaption>改动前 37.2</figcaption>
               </figure>
               <figure>
                 <img :src="diffImages.after" alt="改动后" />
@@ -497,3 +497,4 @@ h2 {
   }
 }
 </style>
+

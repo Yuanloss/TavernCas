@@ -214,7 +214,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，召唤一只具有本随从属性值的雌斑虎。",
    "after": "在你的回合结束时，召唤一只具有本随从属性值的雌斑虎。",
    "hasImage": true,
@@ -239,7 +239,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每有三只友方时空扭曲野猪死亡，随机获取一张金色野兽牌。（还剩0只！）",
    "after": "每有三只友方时空扭曲野猪死亡，随机获取一张金色野兽牌。（还剩0只！）",
    "hasImage": true,
@@ -258,22 +258,45 @@
    "type": "MINION",
    "tier": 3,
    "attack": 3,
-   "health": 5,
-   "text": "每当一只友方野兽死亡，永久获得+2/+3。",
+   "health": 4,
+   "text": "每当一只友方野兽死亡，永久获得+3/+4。",
    "textHtml": "每当一只友方野兽死亡，永久获得+2/+3。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "每当一只友方野兽死亡，永久获得+2/+2。",
-   "after": "每当一只友方野兽死亡，永久获得+2/+3。",
+   "changeType": "changed",
+   "before": "每当一只友方野兽死亡，永久获得+2/+3。",
+   "after": "每当一只友方野兽死亡，永久获得+3/+4。",
    "hasImage": true,
    "minionTypeId": 20,
    "minionTypeIds": [
     20
    ],
    "slug": "timewarped-hyena",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 5,
+     "newValue": 4
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "每当一只友方野兽死亡，永久获得+2/+3。",
+     "newValue": "每当一只友方野兽死亡，永久获得+3/+4。"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -282,14 +305,14 @@
    "dbfId": 127556,
    "type": "MINION",
    "tier": 3,
-   "attack": 2,
-   "health": 6,
+   "attack": 8,
+   "health": 4,
    "text": "在每个回合开始时，为这艘船发现一位海盗船员。亡语：召唤并获取船上的海盗。",
    "textHtml": "在每个回合开始时，为这艘船<b>发现</b>一位海盗船员。<b>亡语：</b>召唤并获取船上的海盗。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在每个回合开始时，为这艘船发现一位海盗船员。亡语：召唤并获取船上的海盗。",
    "after": "在每个回合开始时，为这艘船发现一位海盗船员。亡语：召唤并获取船上的海盗。",
    "hasImage": true,
@@ -299,7 +322,30 @@
     23
    ],
    "slug": "timewarped-nellies-ship",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 2,
+     "newValue": 8
+    },
+    {
+     "field": "health",
+     "oldValue": 6,
+     "newValue": 4
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -308,23 +354,52 @@
    "dbfId": 127126,
    "type": "MINION",
    "tier": 3,
-   "attack": 4,
-   "health": 3,
-   "text": "在你触发一个亡语后，永久获得+4/+3。",
+   "attack": 5,
+   "health": 4,
+   "text": "在你触发一个亡语后，永久获得+5/+4。",
    "textHtml": "在你触发一个<b>亡语</b>后，永久获得+4/+3。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "在你触发一个亡语后，永久获得+3/+2。",
-   "after": "在你触发一个亡语后，永久获得+4/+3。",
+   "changeType": "changed",
+   "before": "在你触发一个亡语后，永久获得+4/+3。",
+   "after": "在你触发一个亡语后，永久获得+5/+4。",
    "hasImage": true,
    "minionTypeId": 20,
    "minionTypeIds": [
     20
    ],
    "slug": "timewarped-saurolisk",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 4,
+     "newValue": 5
+    },
+    {
+     "field": "health",
+     "oldValue": 3,
+     "newValue": 4
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你触发一个亡语后，永久获得+4/+3。",
+     "newValue": "在你触发一个亡语后，永久获得+5/+4。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -340,7 +415,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合开始时，吞食本随从右边的恶魔以获得其属性值以及3枚铸币。",
    "after": "发动（0）：吞食另一个友方随从以获得其属性值和3枚铸币。",
    "hasImage": true,
@@ -365,7 +440,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "嘲讽。亡语：随机获取一张恶魔牌。",
    "after": "嘲讽。亡语：随机获取一张恶魔牌。",
    "hasImage": true,
@@ -383,23 +458,52 @@
    "dbfId": 127539,
    "type": "MINION",
    "tier": 3,
-   "attack": 5,
-   "health": 6,
-   "text": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+2生命值。",
+   "attack": 6,
+   "health": 7,
+   "text": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+1生命值。",
    "textHtml": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+2生命值。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+1生命值。",
-   "after": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+2生命值。",
+   "changeType": "changed",
+   "before": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+2生命值。",
+   "after": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+1生命值。",
    "hasImage": true,
    "minionTypeId": 15,
    "minionTypeIds": [
     15
    ],
    "slug": "timewarped-rewinder",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 5,
+     "newValue": 6
+    },
+    {
+     "field": "health",
+     "oldValue": 6,
+     "newValue": 7
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+2生命值。",
+     "newValue": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+1生命值。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -415,7 +519,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "嘲讽。在你的回合结束时，施放富足之杖。",
    "after": "嘲讽。在你的回合结束时，施放富足之杖。",
    "hasImage": true,
@@ -440,7 +544,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "进击：触发你最右边的战吼和亡语。",
    "after": "进击：触发你最右边的战吼和亡语。",
    "hasImage": true,
@@ -465,7 +569,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "进击：随机获取一张龙牌。",
    "after": "进击：随机获取一张龙牌。",
    "hasImage": true,
@@ -488,9 +592,9 @@
    "text": "每当一个友方随从获得攻击力，使其获得+3生命值。",
    "textHtml": "每当一个友方随从获得攻击力，使其获得+3生命值。",
    "size": "small",
-   "cost": "",
+   "cost": 1,
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "每当一个友方随从获得攻击力，使其获得+3生命值。",
    "after": "每当一个友方随从获得攻击力，使其获得+3生命值。",
    "hasImage": true,
@@ -499,7 +603,18 @@
     24
    ],
    "slug": "timewarped-whelp-smuggler",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -515,7 +630,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "酒馆总会额外提供1张酒馆法术牌。你的酒馆法术使随从额外获得+1/+1。",
    "after": "酒馆总会额外提供1张酒馆法术牌。你的酒馆法术使随从额外获得+2/+2。",
    "hasImage": true,
@@ -541,7 +656,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：对生命值最高的敌方随从造成等同于本随从攻击力的伤害。",
    "after": "战斗开始时：对生命值最高的敌方随从造成等同于本随从攻击力的伤害。",
    "hasImage": true,
@@ -566,7 +681,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，获取一张商贩元素。",
    "after": "在你的回合结束时，获取一张商贩元素。",
    "hasImage": true,
@@ -591,7 +706,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每当酒馆刷新时，总会额外提供一个冻结的元素。",
    "after": "每当酒馆刷新时，总会额外提供一个冻结的元素。",
    "hasImage": true,
@@ -616,7 +731,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "嘲讽。圣盾。复生",
    "after": "嘲讽。圣盾。复生",
    "hasImage": true,
@@ -641,7 +756,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "圣盾。复仇（3）：随机获取一张机械牌。",
    "after": "圣盾。复仇（3）：随机获取一张机械牌。",
    "hasImage": true,
@@ -666,7 +781,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "复仇（4）：随机获取一张星灵随从牌。",
    "after": "复仇（4）：随机获取一张星灵随从牌。",
    "hasImage": true,
@@ -691,7 +806,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，使相邻的机械获得+3/+3。",
    "after": "在你的回合结束时，对相邻的机械施放维修作业。",
    "hasImage": true,
@@ -716,7 +831,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合开始时，转动尤格-萨隆的命运之轮。",
    "after": "在你的回合开始时，转动尤格-萨隆的命运之轮。",
    "hasImage": true,
@@ -741,7 +856,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "亡语：召唤你手牌中生命值最高的随从并使其获得圣盾，其登场仅限本场战斗。",
    "after": "亡语：召唤你手牌中生命值最高的随从并使其获得圣盾，其登场仅限本场战斗。",
    "hasImage": true,
@@ -759,23 +874,46 @@
    "dbfId": 127181,
    "type": "MINION",
    "tier": 3,
-   "attack": 10,
+   "attack": 9,
    "health": 5,
-   "text": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+4/+4。",
+   "text": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+6/+6。",
    "textHtml": "<b>圣盾</b>。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+4/+4。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+4/+4。",
-   "after": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+4/+4。",
+   "after": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+6/+6。",
    "hasImage": true,
    "minionTypeId": 14,
    "minionTypeIds": [
     14
    ],
    "slug": "timewarped-murcules",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 10,
+     "newValue": 9
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+4/+4。",
+     "newValue": "圣盾。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+6/+6。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -784,23 +922,52 @@
    "dbfId": 126351,
    "type": "MINION",
    "tier": 3,
-   "attack": 7,
-   "health": 7,
-   "text": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+7/+7并召唤它，其登场仅限本场战斗。",
+   "attack": 5,
+   "health": 5,
+   "text": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+10/+10并召唤它，其登场仅限本场战斗。",
    "textHtml": "<b><b>嘲讽</b>。</b><b>亡语：</b>随机使你手牌中的一张随从牌获得+7/+7并召唤它，其登场仅限本场战斗。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+7/+7并召唤它，其登场仅限本场战斗。",
-   "after": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+7/+7并召唤它，其登场仅限本场战斗。",
+   "after": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+10/+10并召唤它，其登场仅限本场战斗。",
    "hasImage": true,
    "minionTypeId": 14,
    "minionTypeIds": [
     14
    ],
    "slug": "timewarped-scourfin",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 7,
+     "newValue": 5
+    },
+    {
+     "field": "health",
+     "oldValue": 7,
+     "newValue": 5
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+7/+7并召唤它，其登场仅限本场战斗。",
+     "newValue": "嘲讽。亡语：随机使你手牌中的一张随从牌获得+10/+10并召唤它，其登场仅限本场战斗。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -816,7 +983,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你出售一个等级2的随从后，随机获取一张等级1的随从牌。",
    "after": "在你出售一个等级2的随从后，随机获取一张等级1的随从牌。",
    "hasImage": true,
@@ -825,7 +992,10 @@
     14
    ],
    "slug": "timewarped-skipper",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "disabled": true,
+   "disabledScope": "hero-power",
+   "disabledReason": "英雄技能来自沃恩、雷诺、泽里克、伊特努丝、米罗克或希尔瓦娜斯时禁用"
   },
   {
    "pool": "timewarp",
@@ -841,7 +1011,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战吼，亡语：下回合获得1枚铸币。",
    "after": "战吼，亡语：下回合获得1枚铸币。",
    "hasImage": true,
@@ -866,7 +1036,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每场战斗一次：当本随从攻击并消灭一个随从时，获取一份三连奖励。",
    "after": "每场战斗一次：当本随从攻击并消灭一个随从时，获取一份三连奖励。",
    "hasImage": true,
@@ -891,7 +1061,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "圣盾。每当酒馆刷新时，总会额外提供一个海盗。",
    "after": "圣盾。每当酒馆刷新时，总会额外提供一个海盗。",
    "hasImage": true,
@@ -914,9 +1084,9 @@
    "text": "复仇（5）：获取一张鲜血宝石。在本局对战中，你的鲜血宝石使随从额外获得+1/+1。",
    "textHtml": "<b>复仇（5）：</b>获取一张<b>鲜血宝石</b>。在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+1/+1。",
    "size": "small",
-   "cost": "",
+   "cost": 1,
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "复仇（5）：获取一张鲜血宝石。在本局对战中，你的鲜血宝石使随从额外获得+1/+1。",
    "after": "复仇（5）：获取一张鲜血宝石。在本局对战中，你的鲜血宝石使随从额外获得+1/+1。",
    "hasImage": true,
@@ -925,7 +1095,18 @@
     43
    ],
    "slug": "timewarped-geomancer",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -934,23 +1115,46 @@
    "dbfId": 127431,
    "type": "MINION",
    "tier": 3,
-   "attack": 5,
+   "attack": 6,
    "health": 3,
-   "text": "亡语：在本局对战中，你的鲜血宝石会额外获得+2生命值。",
+   "text": "亡语：在本局对战中，你的鲜血宝石使随从额外获得+3生命值。",
    "textHtml": "<b>亡语：</b>在本局对战中，你的<b>鲜血宝石</b>会额外获得+2生命值。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "亡语：在本局对战中，你的鲜血宝石会额外获得+2生命值。",
-   "after": "亡语：在本局对战中，你的鲜血宝石会额外获得+2生命值。",
+   "after": "亡语：在本局对战中，你的鲜血宝石使随从额外获得+3生命值。",
    "hasImage": true,
    "minionTypeId": 43,
    "minionTypeIds": [
     43
    ],
    "slug": "timewarped-jazzer",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 5,
+     "newValue": 6
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "亡语：在本局对战中，你的鲜血宝石会额外获得+2生命值。",
+     "newValue": "亡语：在本局对战中，你的鲜血宝石使随从额外获得+3生命值。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -960,13 +1164,13 @@
    "type": "MINION",
    "tier": 3,
    "attack": 2,
-   "health": 8,
+   "health": 10,
    "text": "每当本随从受到伤害，在本局对战中，你的鲜血宝石使随从额外获得+1攻击力。（每场战斗限3次。）",
    "textHtml": "每当本随从受到伤害，在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+1攻击力。<i>（每场战斗限3次。）</i>",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "每当本随从受到伤害，在本局对战中，你的鲜血宝石使随从额外获得+1攻击力。（每场战斗限3次。）",
    "after": "每当本随从受到伤害，在本局对战中，你的鲜血宝石使随从额外获得+1攻击力。（每场战斗限3次。）",
    "hasImage": true,
@@ -978,7 +1182,24 @@
    "source": "hsbg.cards 37.2 + Excel 索引",
    "textAlt": [
     "每当本随从受到伤害，在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+{1}攻击力。<i>（还剩{0}次！）</i>"
-   ]
+   ],
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 8,
+     "newValue": 10
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -994,7 +1215,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每当本随从受到伤害时，在本局对战中，你的亡灵拥有+1攻击力（无论它们在哪）。",
    "after": "每当本随从受到伤害时，在本局对战中，你的亡灵拥有+1攻击力（无论它们在哪）。",
    "hasImage": true,
@@ -1019,7 +1240,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "亡语：召唤并获取一个随机亡灵造物。",
    "after": "亡语：召唤并获取一个随机亡灵造物。",
    "hasImage": true,
@@ -1044,7 +1265,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "嘲讽。复生。亡语：获取一张酒馆币。",
    "after": "嘲讽。复生。亡语：获取一张酒馆币。",
    "hasImage": true,
@@ -1069,7 +1290,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "复仇（4）：你的铸币上限提高（1）枚。",
    "after": "复仇（4）：你的铸币上限提高(1)枚。",
    "hasImage": true,
@@ -1094,7 +1315,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每当本随从受到伤害，使每个类型的各一个友方随从永久获得+2/+1。",
    "after": "每当本随从受到伤害，使每个类型的各一个友方随从永久获得+2/+1。",
    "hasImage": true,
@@ -1119,7 +1340,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，随机获取一张你当前等级的随从牌。",
    "after": "在你的回合结束时，随机获取一张你当前等级的随从牌。",
    "hasImage": true,
@@ -1144,7 +1365,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你刷新5次后，使酒馆中等级最高的随从变为金色。（还剩5次！）",
    "after": "在你刷新5次后，使酒馆中等级最高的随从变为金色。（还剩5次！）",
    "hasImage": true,
@@ -1169,7 +1390,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每场战斗中，在你消灭第二个随从后，获取一张它的原始版复制。",
    "after": "每场战斗中，在你消灭第二个随从后，获取一张它的原始版复制。",
    "hasImage": true,
@@ -1187,14 +1408,14 @@
    "dbfId": 127790,
    "type": "MINION",
    "tier": 3,
-   "attack": 3,
-   "health": 5,
+   "attack": 5,
+   "health": 7,
    "text": "在你的回合开始时，获取你的英雄技能对应的伙伴。",
    "textHtml": "在你的回合开始时，获取你的英雄技能对应的<b>伙伴</b>。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在你的回合开始时，获取你的英雄技能对应的伙伴。",
    "after": "在你的回合开始时，获取你的英雄技能对应的伙伴。",
    "hasImage": true,
@@ -1203,7 +1424,30 @@
     0
    ],
    "slug": "timewarped-lei",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 3,
+     "newValue": 5
+    },
+    {
+     "field": "health",
+     "oldValue": 5,
+     "newValue": 7
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1219,7 +1463,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，如果你有未花费的铸币，你的铸币上限提高1枚。",
    "after": "发动（1）：你的铸币上限提高1枚。",
    "hasImage": true,
@@ -1237,23 +1481,46 @@
    "dbfId": 127962,
    "type": "MINION",
    "tier": 3,
-   "attack": 4,
+   "attack": 3,
    "health": 8,
-   "text": "复仇（4）：随机获取一张来自小型时空扭曲的消耗为1的牌。",
+   "text": "复仇（3）：随机获取一张来自小型时空扭曲的消耗为1的牌。",
    "textHtml": "<b>复仇（4）：</b>随机获取一张来自小型<b>时空扭曲</b>的消耗为1的牌。",
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "复仇（4）：随机获取一张来自小型时空扭曲的消耗为1的牌。",
-   "after": "复仇（4）：随机获取一张来自小型时空扭曲的消耗为1的牌。",
+   "after": "复仇（3）：随机获取一张来自小型时空扭曲的消耗为1的牌。",
    "hasImage": true,
    "minionTypeId": 0,
    "minionTypeIds": [
     0
    ],
    "slug": "timewarped-traveler",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 4,
+     "newValue": 3
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "复仇（4）：随机获取一张来自小型时空扭曲的消耗为1的牌。",
+     "newValue": "复仇（3）：随机获取一张来自小型时空扭曲的消耗为1的牌。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1269,7 +1536,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "潜行。在你的回合开始时，如果本随从在上一场战斗中存活下来，获取一份三连奖励。",
    "after": "潜行。在你的回合开始时，如果本随从在上一场战斗中存活下来，获取一份三连奖励。",
    "hasImage": true,
@@ -1294,7 +1561,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每回合一次：从2个来自小型时空扭曲的随从中选择一个，变形成为该随从，并保留本随从的属性值。",
    "after": "每回合一次：从2个来自小型时空扭曲的随从中选择一个，变形成为该随从，并保留本随从的属性值。",
    "hasImage": true,
@@ -1319,7 +1586,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“随风而行”变为你的第二英雄技能。",
    "after": "购买时施放将“随风而行”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1344,7 +1611,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“探险者领队”变为你的第二英雄技能。",
    "after": "购买时施放将“探险者领队”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1369,7 +1636,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“圣光恩泽”变为你的第二英雄技能。",
    "after": "购买时施放将“圣光恩泽”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1394,7 +1661,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“自然的平衡”变为你的第二英雄技能。",
    "after": "购买时施放将“自然的平衡”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1419,7 +1686,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“奇诡尖啸”变为你的第二英雄技能。",
    "after": "购买时施放将“奇诡尖啸”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1444,7 +1711,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“重拾灵魂”变为你的第二英雄技能。",
    "after": "购买时施放将“重拾灵魂”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1469,7 +1736,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“飞速复活”变为你的第二英雄技能。",
    "after": "购买时施放将“飞速复活”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1494,7 +1761,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“复生庇佑”变为你的第二英雄技能。",
    "after": "购买时施放将“复生庇佑”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1519,7 +1786,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放将“三个愿望”变为你的第二英雄技能。",
    "after": "购买时施放将“三个愿望”变为你的第二英雄技能。",
    "hasImage": true,
@@ -1544,7 +1811,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现一张来自大型时空扭曲的消耗为（1）的卡牌，并将其锁入你的手牌1个回合。",
    "after": "发现一张来自大型时空扭曲的消耗为（1）的卡牌，并将其锁入你的手牌1个回合。",
    "hasImage": true,
@@ -1569,7 +1836,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现一个等级3的暗月奖品。每三个回合，在回合开始时重复一次。",
    "after": "发现一个等级3的暗月奖品。每三个回合，在回合开始时重复一次。",
    "hasImage": true,
@@ -1594,7 +1861,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "获取一张酒馆异变。在每个回合开始时重复一次。",
    "after": "获取一张酒馆异变。在每个回合开始时重复一次。",
    "hasImage": true,
@@ -1619,7 +1886,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放在你的下一次时空扭曲中额外获得1枚时光标记。",
    "after": "购买时施放在你的下一次时空扭曲中额外获得1枚时光标记。",
    "hasImage": true,
@@ -1644,7 +1911,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "获取一张附魔链索。在每个回合开始时重复一次。",
    "after": "获取一张附魔链索。在每个回合开始时重复一次。",
    "hasImage": true,
@@ -1669,7 +1936,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在本局对战中，使酒馆中的随从获得+2/+2。酒馆中始终会有7张牌。",
    "after": "在本局对战中，使酒馆中的随从获得+2/+2。酒馆中始终会有7张牌。",
    "hasImage": true,
@@ -1694,7 +1961,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "如果这张牌在你的手牌中，每个回合都会随机变成一张来自小型时空扭曲的消耗为2的牌。",
    "after": "如果这张牌在你的手牌中，每个回合都会随机变成一张来自小型时空扭曲的消耗为2的牌。",
    "hasImage": true,
@@ -1719,7 +1986,7 @@
    "size": "small",
    "cost": "",
    "section": "回归的小型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "获取等级1，2和3的随机随从牌各一张。",
    "after": "获取等级1，2和3的随机随从牌各一张。",
    "hasImage": true,
@@ -1737,23 +2004,52 @@
    "dbfId": 136270,
    "type": "MINION",
    "tier": 3,
-   "attack": 4,
-   "health": 4,
-   "text": "在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+   "attack": 3,
+   "health": 3,
+   "text": "在本局对战中，你每弃掉一张牌，便拥有+3/+3（无论本随从在哪）。",
    "textHtml": "在本局对战中，你每弃掉一张牌，便拥有+4/+4<i>（无论本随从在哪）</i>。",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+   "after": "在本局对战中，你每弃掉一张牌，便拥有+3/+3（无论本随从在哪）。",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 4,
+     "newValue": 3
+    },
+    {
+     "field": "health",
+     "oldValue": 4,
+     "newValue": 3
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在本局对战中，你每弃掉一张牌，便拥有+4/+4（无论本随从在哪）。",
+     "newValue": "在本局对战中，你每弃掉一张牌，便拥有+3/+3（无论本随从在哪）。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1767,18 +2063,29 @@
    "text": "复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
    "textHtml": "<b>复生</b>。<b>发动（0）：</b>弃掉一张牌，使你最左边的畸变怪获得<b>复生</b>。",
    "size": "small",
-   "cost": "",
+   "cost": 2,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
+   "after": "复生。发动（0）：弃掉一张牌，使你最左边的畸变怪获得复生。",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1787,16 +2094,16 @@
    "dbfId": 136272,
    "type": "MINION",
    "tier": 3,
-   "attack": 5,
-   "health": 6,
+   "attack": 3,
+   "health": 4,
    "text": "在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
    "textHtml": "在你对本随从施放法术后，获取一张成长软泥怪。<i>（每回合限2次。）</i>",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
+   "after": "在你对本随从施放法术后，获取一张成长软泥怪。（每回合限2次。）",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
@@ -1806,7 +2113,30 @@
    "source": "hsbg.cards 37.2 + Excel 索引",
    "textAlt": [
     "在你对本随从施放法术后，获取一张成长软泥怪。<i>（还剩{0}次！）</i>"
-   ]
+   ],
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 5,
+     "newValue": 3
+    },
+    {
+     "field": "health",
+     "oldValue": 6,
+     "newValue": 4
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1815,23 +2145,52 @@
    "dbfId": 136266,
    "type": "MINION",
    "tier": 3,
-   "attack": 4,
-   "health": 6,
-   "text": "每当本随从获得属性值，使你的神明获得等量属性值。",
+   "attack": 5,
+   "health": 7,
+   "text": "在战斗之外，每当本随从获得属性值，使你的神明获得等量属性值。",
    "textHtml": "每当本随从获得属性值，使你的<b>神明</b>获得等量属性值。",
    "size": "small",
-   "cost": "",
+   "cost": 2,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "每当本随从获得属性值，使你的神明获得等量属性值。",
+   "after": "在战斗之外，每当本随从获得属性值，使你的神明获得等量属性值。",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 4,
+     "newValue": 5
+    },
+    {
+     "field": "health",
+     "oldValue": 6,
+     "newValue": 7
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    },
+    {
+     "field": "text",
+     "oldValue": "每当本随从获得属性值，使你的神明获得等量属性值。",
+     "newValue": "在战斗之外，每当本随从获得属性值，使你的神明获得等量属性值。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1845,18 +2204,29 @@
    "text": "每当你弃掉一张随从牌，获得其额外关键词和属性值。",
    "textHtml": "每当你弃掉一张随从牌，获得其<b><b>额外关键词</b></b>和属性值。",
    "size": "small",
-   "cost": "",
+   "cost": 1,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "每当你弃掉一张随从牌，获得其额外关键词和属性值。",
+   "after": "每当你弃掉一张随从牌，获得其额外关键词和属性值。",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -1872,7 +2242,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -1900,7 +2270,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -1925,7 +2295,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -1950,7 +2320,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -1975,7 +2345,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -1998,18 +2368,29 @@
    "text": "发动（0）：选择酒馆中的一个随从，吞食该随从并获得其额外关键词和属性值。",
    "textHtml": "<b>发动（0）：</b>选择酒馆中的一个随从，吞食该随从并获得其<b><b>额外关键词</b></b>和属性值。",
    "size": "small",
-   "cost": "",
+   "cost": 1,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（0）：选择酒馆中的一个随从，吞食该随从并获得其额外关键词和属性值。",
+   "after": "发动（0）：选择酒馆中的一个随从，吞食该随从并获得其额外关键词和属性值。",
    "hasImage": true,
    "minionTypeId": 15,
    "minionTypeIds": [
     15
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2023,18 +2404,29 @@
    "text": "发动（0）：对本随从和另一个友方随从施放回响咆哮。",
    "textHtml": "<b>发动（0）：</b>对本随从和另一个友方随从施放回响咆哮。",
    "size": "small",
-   "cost": "",
+   "cost": 1,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（0）：对本随从和另一个友方随从施放回响咆哮。",
+   "after": "发动（0）：对本随从和另一个友方随从施放回响咆哮。",
    "hasImage": true,
    "minionTypeId": 24,
    "minionTypeIds": [
     24
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2048,18 +2440,29 @@
    "text": "在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
    "textHtml": "在你的回合结束时，随机获取一张<b>多彩幼龙</b>并触发其<b>战吼</b>。",
    "size": "small",
-   "cost": "",
+   "cost": 2,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
+   "after": "在你的回合结束时，随机获取一张多彩幼龙并触发其战吼。",
    "hasImage": true,
    "minionTypeId": 24,
    "minionTypeIds": [
     24
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2075,7 +2478,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2100,7 +2503,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2118,16 +2521,16 @@
    "dbfId": 135007,
    "type": "MINION",
    "tier": 3,
-   "attack": 4,
-   "health": 4,
+   "attack": 6,
+   "health": 6,
    "text": "使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3个！）",
    "textHtml": "<b>使命：</b>对本随从<b>磁力吸附</b>3个机械即可使本随从属性值翻倍。<i>（还剩3个！）</i>",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3个！）",
+   "after": "使命：对本随从磁力吸附3个机械即可使本随从属性值翻倍。（还剩3个！）",
    "hasImage": true,
    "minionTypeId": 17,
    "minionTypeIds": [
@@ -2137,7 +2540,30 @@
    "source": "hsbg.cards 37.2 + Excel 索引",
    "textAlt": [
     "<b>使命：</b>对本随从<b>磁力吸附</b>{1}个机械即可使本随从属性值翻倍。<i>（已完成！）</i>"
-   ]
+   ],
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 4,
+     "newValue": 6
+    },
+    {
+     "field": "health",
+     "oldValue": 4,
+     "newValue": 6
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2146,23 +2572,52 @@
    "dbfId": 136276,
    "type": "MINION",
    "tier": 3,
-   "attack": 8,
-   "health": 10,
-   "text": "当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+   "attack": 6,
+   "health": 8,
+   "text": "当你出售本随从，获取2张具有本随从额外关键词和属性值的磁力卫星。",
    "textHtml": "当你出售本随从，获取一张具有本随从<b><b>额外关键词</b></b>和属性值的<b>磁力</b>卫星。",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+   "after": "当你出售本随从，获取2张具有本随从额外关键词和属性值的磁力卫星。",
    "hasImage": true,
    "minionTypeId": 17,
    "minionTypeIds": [
     17
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 8,
+     "newValue": 6
+    },
+    {
+     "field": "health",
+     "oldValue": 10,
+     "newValue": 8
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "当你出售本随从，获取一张具有本随从额外关键词和属性值的磁力卫星。",
+     "newValue": "当你出售本随从，获取2张具有本随从额外关键词和属性值的磁力卫星。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2171,23 +2626,46 @@
    "dbfId": 135912,
    "type": "MINION",
    "tier": 3,
-   "attack": 3,
-   "health": 5,
+   "attack": 4,
+   "health": 8,
    "text": "进击：你的酒馆法术在本局对战中使随从额外获得+1/+1。",
    "textHtml": "<b>进击：</b>你的酒馆法术在本局对战中使随从额外获得+1/+1。",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "进击：你的酒馆法术在本局对战中使随从额外获得+1/+1。",
+   "after": "进击：你的酒馆法术在本局对战中使随从额外获得+1/+1。",
    "hasImage": true,
    "minionTypeId": 14,
    "minionTypeIds": [
     14
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 3,
+     "newValue": 4
+    },
+    {
+     "field": "health",
+     "oldValue": 5,
+     "newValue": 8
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2203,7 +2681,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2223,21 +2701,38 @@
    "tier": 3,
    "attack": 5,
    "health": 7,
-   "text": "发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+   "text": "发动（2）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
    "textHtml": "<b>发动（1）：</b><b>发现</b>一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+   "after": "发动（2）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
    "hasImage": true,
    "minionTypeId": 14,
    "minionTypeIds": [
     14
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "发动（1）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+     "newValue": "发动（2）：发现一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。"
+    }
+   ],
+   "fields": [
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2253,7 +2748,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2278,7 +2773,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2306,7 +2801,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2329,18 +2824,29 @@
    "text": "战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
    "textHtml": "<b>战吼，亡语：</b>获取一张能使野猪人获得<b>嘲讽</b>，<b>圣盾</b>或<b>复生</b>的<b>鲜血宝石</b>。",
    "size": "small",
-   "cost": "",
+   "cost": 2,
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
+   "after": "战吼，亡语：获取一张能使野猪人获得嘲讽，圣盾或复生的鲜血宝石。",
    "hasImage": true,
    "minionTypeId": 43,
    "minionTypeIds": [
     43
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2356,7 +2862,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2381,7 +2887,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2401,21 +2907,41 @@
    "tier": 3,
    "attack": 4,
    "health": 4,
-   "text": "发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+   "text": "发动（3）：使你攻击力最低的两个随从的属性值翻倍。",
    "textHtml": "<b>发动（2）：</b>使你攻击力最低的两个随从的属性值翻倍。",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+   "after": "发动（3）：使你攻击力最低的两个随从的属性值翻倍。",
    "hasImage": true,
    "minionTypeId": 0,
    "minionTypeIds": [
     0
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "发动（2）：使你攻击力最低的两个随从的属性值翻倍。",
+     "newValue": "发动（3）：使你攻击力最低的两个随从的属性值翻倍。"
+    }
+   ],
+   "fields": [
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2",
+   "disabled": true,
+   "disabledScope": "hero-power",
+   "disabledReason": "英雄技能来自沃恩、雷诺、泽里克、伊特努丝、米罗克或希尔瓦娜斯时禁用"
   },
   {
    "pool": "timewarp",
@@ -2426,21 +2952,38 @@
    "tier": 3,
    "attack": 3,
    "health": 6,
-   "text": "发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+   "text": "发动（2）：发现一张来自小型时空扭曲的消耗为2的随从牌。",
    "textHtml": "<b><b>发动（4）：</b>发现</b>一张来自小型<b>时空扭曲</b>的消耗为（2）的随从牌。",
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+   "after": "发动（2）：发现一张来自小型时空扭曲的消耗为2的随从牌。",
    "hasImage": true,
    "minionTypeId": 0,
    "minionTypeIds": [
     0
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "发动（4）：发现一张来自小型时空扭曲的消耗为（2）的随从牌。",
+     "newValue": "发动（2）：发现一张来自小型时空扭曲的消耗为2的随从牌。"
+    }
+   ],
+   "fields": [
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -2456,7 +2999,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2481,7 +3024,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2506,7 +3049,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2531,7 +3074,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2556,7 +3099,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2581,7 +3124,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2606,7 +3149,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2631,7 +3174,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -2656,7 +3199,7 @@
    "size": "small",
    "cost": "",
    "section": "新的小型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -3084,7 +3627,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：变形成为本随从左边的随从的复制。",
    "after": "战斗开始时：变形成为本随从左边的随从的复制。",
    "hasImage": true,
@@ -3107,10 +3650,10 @@
    "text": "亡语：施放戈德林的祝福，触发两次。",
    "textHtml": "<b>亡语：</b>施放戈德林的祝福，触发两次。",
    "size": "large",
-   "cost": "",
+   "cost": 2,
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "亡语：在本局对战中，你的野兽拥有+4/+4（无论它们在哪）。",
+   "changeType": "changed",
+   "before": "亡语：施放戈德林的祝福，触发两次。",
    "after": "亡语：施放戈德林的祝福，触发两次。",
    "hasImage": true,
    "minionTypeId": 20,
@@ -3118,7 +3661,18 @@
     20
    ],
    "slug": "timewarped-goldrinn",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3134,7 +3688,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：触发所有友方亡语。",
    "after": "战斗开始时：触发所有友方亡语。",
    "hasImage": true,
@@ -3153,22 +3707,45 @@
    "type": "MINION",
    "tier": 5,
    "attack": 8,
-   "health": 12,
-   "text": "潜行。在你召唤一只野兽后，使其获得+4/+3。在你施放一个法术后提升。",
+   "health": 11,
+   "text": "潜行。在你召唤一只野兽后，使其获得+4/+4。在你施放一个法术后提升。",
    "textHtml": "<b>潜行</b>。在你召唤一只野兽后，使其获得+4/+3。在你施放一个法术后提升。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "潜行。在你召唤一只野兽后，使其获得+4/+3。在你施放一个法术后提升。",
-   "after": "潜行。在你召唤一只野兽后，使其获得+4/+3。在你施放一个法术后提升。",
+   "after": "潜行。在你召唤一只野兽后，使其获得+4/+4。在你施放一个法术后提升。",
    "hasImage": true,
    "minionTypeId": 20,
    "minionTypeIds": [
     20
    ],
    "slug": "timewarped-jungle-king",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 12,
+     "newValue": 11
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "潜行。在你召唤一只野兽后，使其获得+4/+3。在你施放一个法术后提升。",
+     "newValue": "潜行。在你召唤一只野兽后，使其获得+4/+4。在你施放一个法术后提升。"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3184,7 +3761,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在战斗中，在你召唤一个随从后，使其属性值翻倍。",
    "after": "在战斗中，在你召唤一个随从后，使其属性值翻倍。",
    "hasImage": true,
@@ -3209,7 +3786,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的英雄受到伤害后，回溯该伤害并使你下一个酒馆法术消耗的铸币减少（1）枚。",
    "after": "在你的英雄受到伤害后，回溯该伤害并使你下一个酒馆法术消耗的铸币减少（1）枚。",
    "hasImage": true,
@@ -3228,22 +3805,45 @@
    "type": "MINION",
    "tier": 5,
    "attack": 13,
-   "health": 7,
-   "text": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。（还剩7枚！）",
+   "health": 8,
+   "text": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+4/+4。（还剩7枚！）",
    "textHtml": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。<i>（还剩7枚！）</i>",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "在你花掉8枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。（还剩8枚！）",
-   "after": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。（还剩7枚！）",
+   "changeType": "changed",
+   "before": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。（还剩7枚！）",
+   "after": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+4/+4。（还剩7枚！）",
    "hasImage": true,
    "minionTypeId": 15,
    "minionTypeIds": [
     15
    ],
    "slug": "timewarped-imp-filtrator",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 7,
+     "newValue": 8
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。（还剩7枚！）",
+     "newValue": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+4/+4。（还剩7枚！）"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3252,23 +3852,52 @@
    "dbfId": 127780,
    "type": "MINION",
    "tier": 5,
-   "attack": 7,
-   "health": 7,
-   "text": "每当酒馆刷新，酒馆额外提供两个具有+7/+7的恶魔。（每回合都会升级！）",
+   "attack": 11,
+   "health": 11,
+   "text": "每当酒馆刷新，酒馆额外提供两个具有+11/+11的恶魔。（每回合都会升级！）",
    "textHtml": "每当酒馆<b><b>刷新</b></b>，酒馆额外提供两个具有+7/+7的恶魔。<i>（每回合都会升级！）</i>",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "每当酒馆刷新，酒馆额外提供两个具有+7/+7的恶魔。（每回合都会升级！）",
-   "after": "每当酒馆刷新，酒馆额外提供两个具有+7/+7的恶魔。（每回合都会升级！）",
+   "after": "每当酒馆刷新，酒馆额外提供两个具有+11/+11的恶魔。（每回合都会升级！）",
    "hasImage": true,
    "minionTypeId": 15,
    "minionTypeIds": [
     15
    ],
    "slug": "timewarped-kiljaeden",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 7,
+     "newValue": 11
+    },
+    {
+     "field": "health",
+     "oldValue": 7,
+     "newValue": 11
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "每当酒馆刷新，酒馆额外提供两个具有+7/+7的恶魔。（每回合都会升级！）",
+     "newValue": "每当酒馆刷新，酒馆额外提供两个具有+11/+11的恶魔。（每回合都会升级！）"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3277,23 +3906,46 @@
    "dbfId": 126558,
    "type": "MINION",
    "tier": 5,
-   "attack": 7,
+   "attack": 5,
    "health": 13,
-   "text": "在你购买一张牌后，使你的恶魔获得+4/+4。",
+   "text": "在你购买一张牌后，使你的恶魔获得+5/+5。",
    "textHtml": "在你购买一张牌后，使你的恶魔获得+4/+4。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在你购买一张牌后，使你的恶魔获得+4/+4。",
-   "after": "在你购买一张牌后，使你的恶魔获得+4/+4。",
+   "after": "在你购买一张牌后，使你的恶魔获得+5/+5。",
    "hasImage": true,
    "minionTypeId": 15,
    "minionTypeIds": [
     15
    ],
    "slug": "timewarped-overfiend",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 7,
+     "newValue": 5
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你购买一张牌后，使你的恶魔获得+4/+4。",
+     "newValue": "在你购买一张牌后，使你的恶魔获得+5/+5。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3309,7 +3961,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每当一个随从被吞食，本随从获得其属性值。",
    "after": "每当一个随从被吞食，本随从获得其属性值。",
    "hasImage": true,
@@ -3334,7 +3986,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你施放一个酒馆法术后，额外获取它的一张复制。（每回合限3次。）",
    "after": "在你施放一个酒馆法术后，额外获取它的一张复制。（每回合限3次。）",
    "hasImage": true,
@@ -3362,7 +4014,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "圣盾。你的所有龙均可永久保留战斗阶段获得的额外关键词和属性值。",
    "after": "圣盾。你的所有龙均可永久保留战斗阶段获得的额外关键词和属性值。",
    "hasImage": true,
@@ -3387,7 +4039,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "复仇（2）：获取一张艾泽里特强化。",
    "after": "在你的回合结束时，施放艾泽里特强化，触发两次。",
    "hasImage": true,
@@ -3412,7 +4064,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "嘲讽。在你购买一个元素后，获得其属性值。",
    "after": "嘲讽。在你购买一个元素后，获得其属性值。",
    "hasImage": true,
@@ -3437,7 +4089,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你使用一张元素牌后，获得+1/+1并提升此效果。",
    "after": "在你使用一张元素牌后，获得+1/+1并提升此效果。",
    "hasImage": true,
@@ -3455,23 +4107,52 @@
    "dbfId": 126514,
    "type": "MINION",
    "tier": 5,
-   "attack": 10,
-   "health": 10,
-   "text": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+5/+5。",
+   "attack": 9,
+   "health": 9,
+   "text": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+6/+6。",
    "textHtml": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+5/+5。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+4/+3。",
-   "after": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+5/+5。",
+   "changeType": "changed",
+   "before": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+5/+5。",
+   "after": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+6/+6。",
    "hasImage": true,
    "minionTypeId": 18,
    "minionTypeIds": [
     18
    ],
    "slug": "timewarped-nomi",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 10,
+     "newValue": 9
+    },
+    {
+     "field": "health",
+     "oldValue": 10,
+     "newValue": 9
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+5/+5。",
+     "newValue": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+6/+6。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3482,14 +4163,14 @@
    "tier": 5,
    "attack": 10,
    "health": 8,
-   "text": "圣盾。进击：本随从的属性值翻倍。（每场战斗限2次。）",
+   "text": "进击：本随从的属性值翻倍。（每场战斗限2次）",
    "textHtml": "<b>圣盾</b>。<b>进击：</b>本随从的属性值翻倍。<i>（每场战斗限2次。）</i>",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "圣盾。进击：本随从的属性值翻倍。（每场战斗限2次。）",
-   "after": "圣盾。进击：本随从的属性值翻倍。（每场战斗限2次。）",
+   "after": "进击：本随从的属性值翻倍。（每场战斗限2次）",
    "hasImage": true,
    "minionTypeId": 18,
    "minionTypeIds": [
@@ -3499,7 +4180,24 @@
    "source": "hsbg.cards 37.2 + Excel 索引",
    "textAlt": [
     "<b>圣盾</b>。<b>进击：</b>本随从的属性值翻倍。<i>（还剩{0}次！）</i>"
-   ]
+   ],
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "圣盾。进击：本随从的属性值翻倍。（每场战斗限2次。）",
+     "newValue": "进击：本随从的属性值翻倍。（每场战斗限2次）"
+    }
+   ],
+   "fields": [
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3515,7 +4213,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "亡语，复仇（3）：获取一张酒馆旋风。",
    "after": "亡语，复仇（3）：获取一张酒馆旋风。",
    "hasImage": true,
@@ -3538,9 +4236,9 @@
    "text": "圣盾。在你的回合结束时，获取一张寒热骤变。",
    "textHtml": "<b>圣盾</b>。在你的回合结束时，获取一张寒热骤变。",
    "size": "large",
-   "cost": "",
+   "cost": 1,
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "圣盾。在你的回合结束时，获取一张寒热骤变。",
    "after": "圣盾。在你的回合结束时，获取一张寒热骤变。",
    "hasImage": true,
@@ -3549,7 +4247,18 @@
     18
    ],
    "slug": "timewarped-substrate",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3565,7 +4274,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "塑造法术：选择一个随从，将酒馆中的所有随从变形成为原有等级的所选类型的随从。",
    "after": "塑造法术：选择一个随从，将酒馆中的所有随从变形成为原有等级的所选类型的随从。",
    "hasImage": true,
@@ -3591,7 +4300,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你出售5个元素后，随机获取一张元素牌。（还剩5个！）",
    "after": "在你出售5个元素后，随机获取一张元素牌。（还剩5个！）",
    "hasImage": true,
@@ -3616,7 +4325,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：获得相邻随从的属性值。",
    "after": "战斗开始时：获得相邻随从的属性值。",
    "hasImage": true,
@@ -3635,22 +4344,45 @@
    "type": "MINION",
    "tier": 5,
    "attack": 6,
-   "health": 8,
-   "text": "每当你使用或磁力吸附一个机械时，使你的机械获得+3/+3。",
+   "health": 6,
+   "text": "每当你使用或磁力吸附一个机械时，使你的机械获得+6/+6。",
    "textHtml": "每当你使用或<b>磁力吸附</b>一个机械时，使你的机械获得+3/+3。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "每当你使用或磁力吸附一个机械时，使你的机械获得+3/+3。",
-   "after": "每当你使用或磁力吸附一个机械时，使你的机械获得+3/+3。",
+   "after": "每当你使用或磁力吸附一个机械时，使你的机械获得+6/+6。",
    "hasImage": true,
    "minionTypeId": 17,
    "minionTypeIds": [
     17
    ],
    "slug": "timewarped-interpreter",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 8,
+     "newValue": 6
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "每当你使用或磁力吸附一个机械时，使你的机械获得+3/+3。",
+     "newValue": "每当你使用或磁力吸附一个机械时，使你的机械获得+6/+6。"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3666,7 +4398,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "磁力。在你磁力吸附本随从后，目标的属性值翻倍。",
    "after": "磁力。在你磁力吸附本随从后，目标的属性值翻倍。",
    "hasImage": true,
@@ -3691,7 +4423,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "当本牌在你手牌中时，在一个不同的友方鱼人获得属性值后，获得+3/+2。",
    "after": "当本牌在你手牌中时，在一个不同的友方鱼人获得属性值后，获得+3/+2。",
    "hasImage": true,
@@ -3716,7 +4448,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：使相邻的鱼人获得你手牌中所有随从牌的属性值。",
    "after": "战斗开始时：使相邻的鱼人获得你手牌中所有随从牌的属性值。",
    "hasImage": true,
@@ -3741,7 +4473,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，触发所有友方战吼。",
    "after": "在你的回合结束时，触发所有友方战吼。",
    "hasImage": true,
@@ -3766,7 +4498,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，获得+2/+2。（在本局对战中你每触发一个战吼都会提升！）",
    "after": "在你的回合结束时，获得+2/+2。（在本局对战中你每触发一个战吼都会提升！）",
    "hasImage": true,
@@ -3791,7 +4523,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你出售3个鱼人后，在本局对战中，你的酒馆法术使随从额外获得+2/+1。（还剩3个！）",
    "after": "在你出售3个鱼人后，在本局对战中，你的酒馆法术使随从额外获得+2/+1。（还剩3个！）",
    "hasImage": true,
@@ -3816,7 +4548,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合结束时，使相邻的随从获得+3/+2。在你使用一张等级3或以下的牌后提升此效果。",
    "after": "在你的回合结束时，使你的随从获得+1/+1。在你使用一张等级3或以下的牌后提升此效果。",
    "hasImage": true,
@@ -3834,23 +4566,46 @@
    "dbfId": 126574,
    "type": "MINION",
    "tier": 5,
-   "attack": 6,
+   "attack": 5,
    "health": 14,
-   "text": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+2/+2。",
+   "text": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+3/+2。",
    "textHtml": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+2/+2。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+2/+2。",
-   "after": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+2/+2。",
+   "after": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+3/+2。",
    "hasImage": true,
    "minionTypeId": 14,
    "minionTypeIds": [
     14
    ],
    "slug": "timewarped-squallfin",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 6,
+     "newValue": 5
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+2/+2。",
+     "newValue": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+3/+2。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3866,7 +4621,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "嘲讽。塑造法术：使一个随从获得圣盾。",
    "after": "嘲讽。塑造法术：使一个随从获得圣盾。",
    "hasImage": true,
@@ -3891,7 +4646,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "同时对其攻击目标相邻的随从造成伤害。进击：如果你控制着4个金色随从，获得圣盾。",
    "after": "同时对其攻击目标相邻的随从造成伤害。进击：如果你控制着其他金色随从，获得圣盾。",
    "hasImage": true,
@@ -3909,23 +4664,52 @@
    "dbfId": 127508,
    "type": "MINION",
    "tier": 5,
-   "attack": 9,
-   "health": 5,
-   "text": "每当一张卡牌被置入你的手牌，使你的海盗获得+1/+1。",
+   "attack": 8,
+   "health": 4,
+   "text": "每当一张卡牌被置入你的手牌，使你的海盗获得+2/+3。",
    "textHtml": "每当一张卡牌被置入你的手牌，使你的海盗获得+1/+1。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "每当一张卡牌被置入你的手牌，使你的海盗获得+1/+1。",
-   "after": "每当一张卡牌被置入你的手牌，使你的海盗获得+1/+1。",
+   "after": "每当一张卡牌被置入你的手牌，使你的海盗获得+2/+3。",
    "hasImage": true,
    "minionTypeId": 23,
    "minionTypeIds": [
     23
    ],
    "slug": "timewarped-peggy",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 9,
+     "newValue": 8
+    },
+    {
+     "field": "health",
+     "oldValue": 5,
+     "newValue": 4
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "每当一张卡牌被置入你的手牌，使你的海盗获得+1/+1。",
+     "newValue": "每当一张卡牌被置入你的手牌，使你的海盗获得+2/+3。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3941,7 +4725,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "亡语：你的铸币上限提高2枚。",
    "after": "亡语：你的铸币上限提高2枚。",
    "hasImage": true,
@@ -3959,23 +4743,46 @@
    "dbfId": 126578,
    "type": "MINION",
    "tier": 5,
-   "attack": 14,
+   "attack": 13,
    "health": 6,
-   "text": "在你使用一张等级4或以上的牌后，使你的海盗获得+3/+2。",
+   "text": "在你使用一张等级4或以上的牌后，使你的海盗获得+5/+4。",
    "textHtml": "在你使用一张等级4或以上的牌后，使你的海盗获得+3/+2。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在你使用一张等级4或以上的牌后，使你的海盗获得+3/+2。",
-   "after": "在你使用一张等级4或以上的牌后，使你的海盗获得+3/+2。",
+   "after": "在你使用一张等级4或以上的牌后，使你的海盗获得+5/+4。",
    "hasImage": true,
    "minionTypeId": 23,
    "minionTypeIds": [
     23
    ],
    "slug": "timewarped-raider",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 14,
+     "newValue": 13
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你使用一张等级4或以上的牌后，使你的海盗获得+3/+2。",
+     "newValue": "在你使用一张等级4或以上的牌后，使你的海盗获得+5/+4。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -3991,7 +4798,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "亡语：召唤并获取4个随机海盗。",
    "after": "亡语：召唤并获取4个随机海盗。",
    "hasImage": true,
@@ -4009,23 +4816,52 @@
    "dbfId": 127868,
    "type": "MINION",
    "tier": 5,
-   "attack": 7,
-   "health": 13,
-   "text": "发动（0）：弃一张牌以使本随从对你的所有随从各使用4张鲜血宝石。",
+   "attack": 8,
+   "health": 14,
+   "text": "发动（0）：弃一张牌以使本随从对你的所有随从各使用3张鲜血宝石。",
    "textHtml": "<b>发动（0）：</b>弃一张牌以使本随从对你的所有随从各使用4张<b>鲜血宝石</b>。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
-   "before": "在你的回合开始时，弃掉一张法术牌，以使本随从对你的所有随从各使用4张鲜血宝石。",
-   "after": "发动（0）：弃一张牌以使本随从对你的所有随从各使用4张鲜血宝石。",
+   "changeType": "changed",
+   "before": "发动（0）：弃一张牌以使本随从对你的所有随从各使用4张鲜血宝石。",
+   "after": "发动（0）：弃一张牌以使本随从对你的所有随从各使用3张鲜血宝石。",
    "hasImage": true,
    "minionTypeId": 43,
    "minionTypeIds": [
     43
    ],
    "slug": "timewarped-bandit",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 7,
+     "newValue": 8
+    },
+    {
+     "field": "health",
+     "oldValue": 13,
+     "newValue": 14
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "发动（0）：弃一张牌以使本随从对你的所有随从各使用4张鲜血宝石。",
+     "newValue": "发动（0）：弃一张牌以使本随从对你的所有随从各使用3张鲜血宝石。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4041,7 +4877,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "在你的回合开始时，获取5张视为酒馆法术的鲜血宝石。",
    "after": "发动（0）：获取5张视为酒馆法术的鲜血宝石。",
    "hasImage": true,
@@ -4066,7 +4902,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "风怒。进击：本随从对你的所有其他随从各使用2张永久的鲜血宝石。",
    "after": "风怒。进击：本随从对你的所有其他随从各使用2张永久的鲜血宝石。",
    "hasImage": true,
@@ -4091,7 +4927,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "圣盾。在一个友方随从失去圣盾后，你的鲜血宝石会在本局对战中使随从额外获得+1攻击力。",
    "after": "圣盾。在一个友方随从失去圣盾后，你的鲜血宝石会在本局对战中使随从额外获得+1攻击力。",
    "hasImage": true,
@@ -4116,7 +4952,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "复生。亡语：本随从对你的所有野猪人各使用3张鲜血宝石。",
    "after": "复生。亡语：本随从对你的所有野猪人各使用3张鲜血宝石。",
    "hasImage": true,
@@ -4134,23 +4970,46 @@
    "dbfId": 126584,
    "type": "MINION",
    "tier": 5,
-   "attack": 12,
+   "attack": 10,
    "health": 8,
-   "text": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+3攻击力。",
+   "text": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+5攻击力。",
    "textHtml": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+3攻击力。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+3攻击力。",
-   "after": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+3攻击力。",
+   "after": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+5攻击力。",
    "hasImage": true,
    "minionTypeId": 11,
    "minionTypeIds": [
     11
    ],
    "slug": "timewarped-anubarak",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 12,
+     "newValue": 10
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+3攻击力。",
+     "newValue": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+5攻击力。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4166,7 +5025,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "亡语：召唤五个1/1的骷髅。每有一个放不下的骷髅，使你的亡灵在本局对战中获得+1攻击力（无论它们在哪）。",
    "after": "亡语：召唤五个1/1的骷髅。每有一个放不下的骷髅，使你的亡灵在本局对战中获得+1攻击力（无论它们在哪）。",
    "hasImage": true,
@@ -4185,15 +5044,15 @@
    "type": "MINION",
    "tier": 5,
    "attack": 6,
-   "health": 15,
-   "text": "在你触发一个亡语后，使你的随从永久获得+3/+2。",
+   "health": 14,
+   "text": "在你触发一个亡语后，使你的随从永久获得+4/+3。",
    "textHtml": "在你触发一个<b>亡语</b>后，使你的随从永久获得+3/+2。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "在你触发一个亡语后，使你的随从永久获得+3/+2。",
-   "after": "在你触发一个亡语后，使你的随从永久获得+3/+2。",
+   "after": "在你触发一个亡语后，使你的随从永久获得+4/+3。",
    "hasImage": true,
    "minionTypeId": 11,
    "minionTypeIds": [
@@ -4201,7 +5060,30 @@
     20
    ],
    "slug": "timewarped-ghoul-acabra",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 15,
+     "newValue": 14
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "在你触发一个亡语后，使你的随从永久获得+3/+2。",
+     "newValue": "在你触发一个亡语后，使你的随从永久获得+4/+3。"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4217,7 +5099,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：使本随从右边的亡灵获得复生和“本随从复生时会具有所有生命值和附加效果”。",
    "after": "战斗开始时：使本随从右边的亡灵获得复生和“本随从复生时会具有所有生命值和附加效果”。",
    "hasImage": true,
@@ -4240,9 +5122,9 @@
    "text": "嘲讽。亡语：触发一个相邻随从的亡语（时空扭曲战争食尸鬼除外）。",
    "textHtml": "<b>嘲讽</b>。<b>亡语：</b>触发一个相邻随从的<b>亡语</b><i>（时空扭曲战争食尸鬼除外）</i>。",
    "size": "large",
-   "cost": "",
+   "cost": 2,
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "嘲讽。亡语：触发一个相邻随从的亡语（时空扭曲战争食尸鬼除外）。",
    "after": "嘲讽。亡语：触发一个相邻随从的亡语（时空扭曲战争食尸鬼除外）。",
    "hasImage": true,
@@ -4251,7 +5133,18 @@
     11
    ],
    "slug": "timewarped-warghoul",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4267,7 +5160,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "战斗开始时：获得不同类型的3个友方随从的属性值（时空扭曲米斯拉克斯除外）。",
    "after": "战斗开始时：获得不同类型的3个友方随从的属性值（时空扭曲米斯拉克斯除外）。",
    "hasImage": true,
@@ -4292,7 +5185,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "每当你施放一个法术，使每个类型的各一个友方随从获得+4/+3。",
    "after": "在回合结束时，使每个类型的各一个友方随从获得+3/+3。（在本回合中，你每施放过一个酒馆法术都会提升！）",
    "hasImage": true,
@@ -4317,7 +5210,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "当你出售本随从时，随机获取1张等级7的随从牌。（每回合都会提升！）",
    "after": "当你出售本随从时，随机获取1张等级7的随从牌。（每回合都会提升！）",
    "hasImage": true,
@@ -4342,7 +5235,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "购买时施放获得10点护甲值。",
    "after": "购买时施放获得10点护甲值。",
    "hasImage": true,
@@ -4367,7 +5260,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "用香蕉果盘填满你的手牌。在本局对战中，你的酒馆法术使随从额外获得+3/+3。",
    "after": "用香蕉果盘填满你的手牌。在本局对战中，你的酒馆法术使随从额外获得+3/+3。",
    "hasImage": true,
@@ -4392,7 +5285,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "选择一个随从，获取相同类型的等级4，5，6的随机随从牌各一张。",
    "after": "选择一个随从，获取相同类型的等级4，5，6的随机随从牌各一张。",
    "hasImage": true,
@@ -4417,7 +5310,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现一个等级5或以上的亡语随从，并使其获得复生。",
    "after": "发现一个等级5或以上的亡语随从，并使其获得复生。",
    "hasImage": true,
@@ -4437,21 +5330,38 @@
    "tier": 5,
    "attack": null,
    "health": null,
-   "text": "选择一个随从，将其变形成为你发现的等级6的随从。将其属性值变为30/30。",
+   "text": "选择一个随从。将其变形成为你发现的等级6的随从。其属性值变为40/40。",
    "textHtml": "选择一个随从，将其变形成为你<b>发现</b>的等级6的随从。将其属性值变为30/30。",
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "changed",
    "before": "选择一个随从，将其变形成为你发现的等级6的随从。将其属性值变为30/30。",
-   "after": "选择一个随从，将其变形成为你发现的等级6的随从。将其属性值变为30/30。",
+   "after": "选择一个随从。将其变形成为你发现的等级6的随从。其属性值变为40/40。",
    "hasImage": true,
    "minionTypeId": 0,
    "minionTypeIds": [
     0
    ],
    "slug": "timewarped-evolution",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "选择一个随从，将其变形成为你发现的等级6的随从。将其属性值变为30/30。",
+     "newValue": "选择一个随从。将其变形成为你发现的等级6的随从。其属性值变为40/40。"
+    }
+   ],
+   "fields": [
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4467,7 +5377,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "选择一个随从，将其变为金色。",
    "after": "选择一个随从，将其变为金色。",
    "hasImage": true,
@@ -4492,7 +5402,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "从你上一局对战的战队中发现一个随从，并保留其属性值和额外关键词。",
    "after": "从你上一局对战的战队中发现一个随从，并保留其属性值和额外关键词。",
    "hasImage": true,
@@ -4517,7 +5427,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现3个你当前等级的随从。",
    "after": "发现3个你当前等级的随从。",
    "hasImage": true,
@@ -4542,7 +5452,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "使一个随从获得+2/+2，然后使其属性值翻倍。",
    "after": "使一个随从获得+2/+2，然后使其属性值翻倍。",
    "hasImage": true,
@@ -4567,7 +5477,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现来自小型时空扭曲的消耗为（1）和（2）的随从牌各一张。",
    "after": "发现来自小型时空扭曲的消耗为（1）和（2）的随从牌各一张。",
    "hasImage": true,
@@ -4592,7 +5502,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现两个等级7的随从。",
    "after": "发现两个等级7的随从。",
    "hasImage": true,
@@ -4617,7 +5527,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "发现一个等级7的金色随从。",
    "after": "发现一个等级7的金色随从。",
    "hasImage": true,
@@ -4642,7 +5552,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "你的铸币上限提高4枚。获得4枚铸币。",
    "after": "你的铸币上限提高4枚。获得4枚铸币。",
    "hasImage": true,
@@ -4667,7 +5577,7 @@
    "size": "large",
    "cost": "",
    "section": "回归的大型时空扭曲卡牌",
-   "changeType": "returning",
+   "changeType": "",
    "before": "从你上一局对战的战队中发现一个随从，并将其属性值变为20/20。",
    "after": "从你上一局对战的战队中发现一个随从，并将其属性值变为20/20。",
    "hasImage": true,
@@ -4685,23 +5595,52 @@
    "dbfId": 136284,
    "type": "MINION",
    "tier": 5,
-   "attack": 7,
-   "health": 5,
-   "text": "亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+   "attack": 8,
+   "health": 6,
+   "text": "亡语：使你的神明获得+3/+3。（在本局对战中你每弃掉一张牌都会提升！）",
    "textHtml": "<b>亡语：</b>使你的<b>神明</b>获得+4/+4。<i>（在本局对战中你每弃掉一张牌都会提升！）</i>",
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+   "after": "亡语：使你的神明获得+3/+3。（在本局对战中你每弃掉一张牌都会提升！）",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 7,
+     "newValue": 8
+    },
+    {
+     "field": "health",
+     "oldValue": 5,
+     "newValue": 6
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "亡语：使你的神明获得+4/+4。（在本局对战中你每弃掉一张牌都会提升！）",
+     "newValue": "亡语：使你的神明获得+3/+3。（在本局对战中你每弃掉一张牌都会提升！）"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4717,7 +5656,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -4735,23 +5674,52 @@
    "dbfId": 136280,
    "type": "MINION",
    "tier": 5,
-   "attack": 6,
-   "health": 7,
-   "text": "发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+   "attack": 7,
+   "health": 8,
+   "text": "发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+3/+3。",
    "textHtml": "<b>发动（0）：</b>弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+   "after": "发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+3/+3。",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 6,
+     "newValue": 7
+    },
+    {
+     "field": "health",
+     "oldValue": 7,
+     "newValue": 8
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+     "newValue": "发动（0）：弃掉你的所有手牌。每弃掉一张，使你的随从获得+3/+3。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4767,7 +5735,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -4785,23 +5753,52 @@
    "dbfId": 136290,
    "type": "MINION",
    "tier": 5,
-   "attack": 7,
-   "health": 7,
-   "text": "亡语：使你的神明获得本随从的最大属性值。",
+   "attack": 8,
+   "health": 8,
+   "text": "亡语：使你的神明获得本随从的最大攻击力。",
    "textHtml": "<b>亡语：</b>使你的<b>神明</b>获得本随从的最大属性值。",
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "亡语：使你的神明获得本随从的最大属性值。",
+   "after": "亡语：使你的神明获得本随从的最大攻击力。",
    "hasImage": true,
    "minionTypeId": 126,
    "minionTypeIds": [
     126
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 7,
+     "newValue": 8
+    },
+    {
+     "field": "health",
+     "oldValue": 7,
+     "newValue": 8
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "亡语：使你的神明获得本随从的最大属性值。",
+     "newValue": "亡语：使你的神明获得本随从的最大攻击力。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4817,7 +5814,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -4842,7 +5839,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -4854,7 +5851,10 @@
    "source": "hsbg.cards 37.2 + Excel 索引",
    "textAlt": [
     "在你弃掉一张牌后，获取一张该牌的复制。<i>（还剩{0}次！）</i>"
-   ]
+   ],
+   "disabled": true,
+   "disabledScope": "duos",
+   "disabledReason": "战棋双打禁用"
   },
   {
    "pool": "timewarp",
@@ -4863,23 +5863,46 @@
    "dbfId": 136238,
    "type": "MINION",
    "tier": 5,
-   "attack": 4,
+   "attack": 3,
    "health": 12,
-   "text": "每当另一只友方野兽攻击时，施放戈德林的祝福。",
+   "text": "复仇（3）：施放戈德林的祝福。",
    "textHtml": "每当另一只友方野兽攻击时，施放戈德林的祝福。",
    "size": "large",
-   "cost": "",
+   "cost": 1,
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "每当另一只友方野兽攻击时，施放戈德林的祝福。",
+   "after": "复仇（3）：施放戈德林的祝福。",
    "hasImage": true,
    "minionTypeId": 20,
    "minionTypeIds": [
     20
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 4,
+     "newValue": 3
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    },
+    {
+     "field": "text",
+     "oldValue": "每当另一只友方野兽攻击时，施放戈德林的祝福。",
+     "newValue": "复仇（3）：施放戈德林的祝福。"
+    }
+   ],
+   "fields": [
+    "attack",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4889,22 +5912,45 @@
    "type": "MINION",
    "tier": 5,
    "attack": 10,
-   "health": 6,
-   "text": "每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+   "health": 7,
+   "text": "每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+2攻击力。",
    "textHtml": "每当一个友方<b>亡语</b>随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+   "after": "每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+2攻击力。",
    "hasImage": true,
    "minionTypeId": 20,
    "minionTypeIds": [
     20
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 6,
+     "newValue": 7
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+     "newValue": "每当一个友方亡语随从死亡，在本局对战中，你的酒馆法术使随从额外获得+2攻击力。"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4914,22 +5960,45 @@
    "type": "MINION",
    "tier": 5,
    "attack": 10,
-   "health": 11,
-   "text": "坚韧。发动（1）：使另一个恶魔获得+15生命值和坚韧。",
+   "health": 12,
+   "text": "坚韧。发动（1）：使另一个恶魔获得+30生命值和坚韧。",
    "textHtml": "<b>坚韧</b>。<b>发动（1）：</b>使另一个恶魔获得+15生命值和<b>坚韧</b>。",
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "坚韧。发动（1）：使另一个恶魔获得+15生命值和坚韧。",
+   "after": "坚韧。发动（1）：使另一个恶魔获得+30生命值和坚韧。",
    "hasImage": true,
    "minionTypeId": 15,
    "minionTypeIds": [
     15
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "health",
+     "oldValue": 11,
+     "newValue": 12
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    },
+    {
+     "field": "text",
+     "oldValue": "坚韧。发动（1）：使另一个恶魔获得+15生命值和坚韧。",
+     "newValue": "坚韧。发动（1）：使另一个恶魔获得+30生命值和坚韧。"
+    }
+   ],
+   "fields": [
+    "health",
+    "cost",
+    "text"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -4945,7 +6014,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -4970,7 +6039,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -4996,7 +6065,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5019,18 +6088,32 @@
    "text": "酒馆中战吼随从消耗的铸币减少（1）枚。",
    "textHtml": "酒馆中<b>战吼</b>随从消耗的铸币减少（1）枚。",
    "size": "large",
-   "cost": "",
+   "cost": 1,
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "酒馆中战吼随从消耗的铸币减少（1）枚。",
+   "after": "酒馆中战吼随从消耗的铸币减少（1）枚。",
    "hasImage": true,
    "minionTypeId": 24,
    "minionTypeIds": [
     24
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2",
+   "disabled": true,
+   "disabledScope": "hero-power",
+   "disabledReason": "英雄技能来自沃恩、雷诺、泽里克、伊特努丝、米罗克、希尔瓦娜斯、加里维克斯、米尔豪斯、弗洛格尔、凯尔萨斯或辛达苟萨时禁用"
   },
   {
    "pool": "timewarp",
@@ -5046,7 +6129,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5071,7 +6154,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5094,11 +6177,11 @@
    "text": "发动（1）：酒馆中的随从属性值翻倍。",
    "textHtml": "<b>发动（1）：</b>酒馆中的随从属性值翻倍。",
    "size": "large",
-   "cost": "",
+   "cost": 1,
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "发动（1）：酒馆中的随从属性值翻倍。",
+   "after": "发动（1）：酒馆中的随从属性值翻倍。",
    "hasImage": true,
    "minionTypeId": 18,
    "minionTypeIds": [
@@ -5106,7 +6189,18 @@
     15
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -5120,18 +6214,29 @@
    "text": "战吼，亡语：获取一张号令元素。",
    "textHtml": "<b>战吼，亡语：</b>获取一张号令元素。",
    "size": "large",
-   "cost": "",
+   "cost": 2,
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "战吼，亡语：获取一张号令元素。",
+   "after": "战吼，亡语：获取一张号令元素。",
    "hasImage": true,
    "minionTypeId": 18,
    "minionTypeIds": [
     18
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 2
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -5147,7 +6252,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5172,7 +6277,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5197,7 +6302,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5222,7 +6327,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5247,7 +6352,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5273,7 +6378,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5298,7 +6403,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5323,7 +6428,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5348,7 +6453,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5373,7 +6478,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5391,16 +6496,16 @@
    "dbfId": 136133,
    "type": "MINION",
    "tier": 5,
-   "attack": 5,
-   "health": 9,
+   "attack": 6,
+   "health": 13,
    "text": "在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
    "textHtml": "在你对随从使用<b>鲜血宝石</b>后，直到下回合，使其获得<b>坚韧</b>。<i>（每回合限3次。）</i>",
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
+   "after": "在你对随从使用鲜血宝石后，直到下回合，使其获得坚韧。（每回合限3次。）",
    "hasImage": true,
    "minionTypeId": 43,
    "minionTypeIds": [
@@ -5410,7 +6515,30 @@
    "source": "hsbg.cards 37.2 + Excel 索引",
    "textAlt": [
     "在你对随从使用<b>鲜血宝石</b>后，直到下回合，使其获得<b>坚韧</b>。<i>（还剩{0}次！）</i>"
-   ]
+   ],
+   "changesDetail": [
+    {
+     "field": "attack",
+     "oldValue": 5,
+     "newValue": 6
+    },
+    {
+     "field": "health",
+     "oldValue": 9,
+     "newValue": 13
+    },
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": ""
+    }
+   ],
+   "fields": [
+    "attack",
+    "health",
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -5426,7 +6554,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5451,7 +6579,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5476,7 +6604,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5502,7 +6630,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5527,7 +6655,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5550,18 +6678,29 @@
    "text": "圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
    "textHtml": "<b><b>圣盾</b>。</b><b><b>嘲讽</b>。</b><b>风怒</b>。<b>烈毒</b>。<b>亡语：</b>召唤两个1/1的植物。",
    "size": "large",
-   "cost": "",
+   "cost": 1,
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
-   "before": "",
-   "after": "",
+   "changeType": "changed",
+   "before": "圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
+   "after": "圣盾。嘲讽。风怒。烈毒。亡语：召唤两个1/1的植物。",
    "hasImage": true,
    "minionTypeId": 26,
    "minionTypeIds": [
     26
    ],
    "slug": "",
-   "source": "hsbg.cards 37.2 + Excel 索引"
+   "source": "hsbg.cards 37.2 + Excel 索引",
+   "changesDetail": [
+    {
+     "field": "cost",
+     "oldValue": null,
+     "newValue": 1
+    }
+   ],
+   "fields": [
+    "cost"
+   ],
+   "note": "37.2 → 37.2.2"
   },
   {
    "pool": "timewarp",
@@ -5577,7 +6716,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5602,7 +6741,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5627,7 +6766,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5652,7 +6791,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5677,7 +6816,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5702,7 +6841,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5727,7 +6866,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5752,7 +6891,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,
@@ -5777,7 +6916,7 @@
    "size": "large",
    "cost": "",
    "section": "新的大型时空扭曲卡牌",
-   "changeType": "added",
+   "changeType": "",
    "before": "",
    "after": "",
    "hasImage": true,

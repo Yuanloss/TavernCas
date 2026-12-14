@@ -8,6 +8,20 @@ export interface Card {
   nonBg?: boolean;
   noGold?: boolean;
   size?: 'small' | 'large';
+  cost?: number | string | null;
+  before?: string;
+  oldTier?: number;
+  oldAttack?: number | null;
+  oldHealth?: number | null;
+  changesDetail?: Array<{ field: string; oldValue?: string | number | null; newValue?: string | number | null }>;
+  note?: string;
+  disabled?: boolean;
+  disabledScope?: 'duos' | 'hero-power' | 'double-speed';
+  disabledReason?: string;
+  armorSolo?: number;
+  armorDuos?: number;
+  oldArmorSolo?: number;
+  oldArmorDuos?: number;
   related?: Array<{ id: number; name: string; cost?: number | null }>;
   flavor?: string;
   tier: number;
@@ -57,7 +71,7 @@ export interface ChangedEntry {
   oldStats?: Array<number | null>;
   newStats?: Array<number | null>;
   fields?: string[];
-  changesDetail?: Array<{ field: string; oldValue?: string; newValue?: string }>;
+  changesDetail?: Array<{ field: string; oldValue?: string | number | null; newValue?: string | number | null }>;
   beforeImageId?: string | number;
   afterImageId?: string | number;
   note?: string;
@@ -110,6 +124,16 @@ export interface PoolCard {
   section?: string;
   changeType?: string;
   size?: string;
+  cost?: number | string | null;
+  before?: string;
+  oldTier?: number;
+  oldAttack?: number | null;
+  oldHealth?: number | null;
+  changesDetail?: Array<{ field: string; oldValue?: string | number | null; newValue?: string | number | null }>;
+  note?: string;
+  disabled?: boolean;
+  disabledScope?: 'duos' | 'hero-power' | 'double-speed';
+  disabledReason?: string;
   hasImage?: boolean;
   owner?: string;
 }
@@ -211,6 +235,13 @@ export interface PatchCard {
   oldAttack?: number | null;
   oldHealth?: number | null;
   manaCost?: number;
+  cost?: number | string | null;
+  armorSolo?: number;
+  armorDuos?: number;
+  oldArmorSolo?: number;
+  oldArmorDuos?: number;
+  disabled?: boolean;
+  disabledReason?: string;
   tip?: string;
 }
 
@@ -285,6 +316,8 @@ export interface Mechanic {
   aliases?: string[];
   cards: Array<{ id: number; name: string; tier: number; type: string }>;
 }
+
+
 
 
 

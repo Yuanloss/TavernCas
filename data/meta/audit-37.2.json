@@ -1,11 +1,18 @@
 {
- "errors": [],
- "warnings": [],
+ "errors": [
+  "缺少文件 S:\\TavernCas\\data\\snapshots\\v2\\cards.json（v2）",
+  "JSON 读取失败 cards.json: [Errno 2] No such file or directory: 'S:\\\\TavernCas\\\\data\\\\snapshots\\\\v2\\\\cards.json'",
+  "JSON 读取失败 manifest.json: [Errno 2] No such file or directory: 'S:\\\\TavernCas\\\\data\\\\snapshots\\\\v2\\\\manifest.json'",
+  "缺少 v2 manifest.json",
+  "v2 没有随从数据"
+ ],
+ "warnings": [
+  "v2 卡牌数为 0（期望 894）"
+ ],
  "info": {
   "files": {
    "v1": 577182,
-   "v2": 600554,
-   "pool": 223178,
+   "pool": 238504,
    "overrides": 92775,
    "changed": 111370,
    "removed": 59225,
@@ -41,17 +48,9 @@
    "334": 24
   },
   "v2": {
-   "count": 894,
-   "types": {
-    "酒馆法术": 76,
-    "随从": 289,
-    "奖励": 38,
-    "法术": 35,
-    "畸变": 75,
-    "英雄": 123,
-    "饰品": 258
-   },
-   "minions": 289
+   "count": 0,
+   "types": {},
+   "minions": 0
   },
   "pool": {
    "timewarp": 230,
@@ -76,6 +75,6 @@
    ]
   },
   "mechanics": 16,
-  "images": 3408
+  "images": 3409
  }
 }

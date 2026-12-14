@@ -73,7 +73,7 @@ const sourceItems = computed<Item[]>(() => {
   const tab = tabDef.value;
   const base: Item[] = tab.pool
     ? cards.pool[tab.pool]
-        .filter((c) => (showRemovedOnly.value ? cards.tagOf(c) === 'removed' : cards.tagOf(c) !== 'removed'))
+        .filter((c) => cards.tagOf(c) !== 'removed')
         .map((c) => ({ kind: 'pool' as const, card: c }))
     : cards.cards.filter((c) => c.type === tab.type && (!c.token || showTokens.value)).map((c) => ({ kind: 'card' as const, card: c }));
   if (ui.tab === 'hero' && ui.changes.includes('diff')) return [...base, ...extraChangedHeroes.value];
@@ -133,16 +133,12 @@ const poolRemovedCount = computed(() =>
 );
 
 const stats = computed(() => {
-  const s = { new: 0, returning: 0, diff: 0, removed: removedItems.value.length };
+  const s = { returning: 0, diff: 0 };
   for (const it of baseList.value) {
     const tags = cards.tagsOf(it.card);
-    if (tags.includes('new')) s.new += 1;
     if (tags.includes('returning')) s.returning += 1;
     if (tags.includes('diff')) s.diff += 1;
-    // 时空扭曲/伙伴等池卡的移除标记在 changeType 上，不在 removedCards 里
-    if (cards.tagOf(it.card) === 'removed') s.removed += 1;
   }
-  if (tabDef.value.pool && !showRemovedOnly.value) s.removed += poolRemovedCount.value;
   if (ui.tab === 'hero' && !ui.changes.includes('diff')) s.diff += extraChangedHeroes.value.length;
   return s;
 });
@@ -159,19 +155,12 @@ function sortItems(arr: Item[]): Item[] {
 }
 
 const list = computed<Item[]>(() => {
-  let arr: Item[];
-  if (showRemovedOnly.value) {
-    arr = tabDef.value.pool
-      ? baseList.value.filter((it) => cards.tagOf(it.card) === 'removed')
-      : removedItems.value;
-  } else {
-    arr = baseList.value;
-    if (ui.changes.length) {
-      arr = arr.filter((it) => {
-        const tags = cards.tagsOf(it.card);
-        return tags.some((t) => ui.changes.includes(t));
-      });
-    }
+  let arr: Item[] = baseList.value;
+  if (ui.changes.length) {
+    arr = arr.filter((it) => {
+      const tags = cards.tagsOf(it.card);
+      return tags.some((t) => ui.changes.includes(t));
+    });
   }
   return sortItems([...arr]);
 });
@@ -217,6 +206,8 @@ function tileOf(item: Item) {
       tags: cards.tagsOf(c),
       archivedHero: archivedHeroIds.value.has(c.id),
       note: reviews.get(c.id).tier || (reviews.has(c.id) ? '✎' : ''),
+      disabled: !!c.disabled,
+      disabledReason: (c as any).disabledReason || '',
       compared: proj.building ? proj.hasBuild(c.id) : cmp.has(c.id),
       removed,
       picking: cmp.picking || !!proj.building,
@@ -235,6 +226,8 @@ function tileOf(item: Item) {
     owner: c.owner,
     tags: cards.tagsOf(c),
     note: reviews.get(c.dbfId).tier || (reviews.has(c.dbfId) ? '✎' : ''),
+    disabled: !!c.disabled,
+    disabledReason: c.disabledReason || '',
     compared: proj.building ? proj.hasBuild(c.dbfId) : cmp.has(c.dbfId),
     removed: c.changeType === 'removed',
     picking: cmp.picking || !!proj.building,
@@ -307,14 +300,6 @@ function open(item: Item) {
           <button
             type="button"
             class="chip"
-            :class="{ active: ui.changes.includes('new') }"
-            @click="ui.toggleChange('new')"
-          >
-            新增 <em>{{ stats.new }}</em>
-          </button>
-          <button
-            type="button"
-            class="chip"
             :class="{ active: ui.changes.includes('returning') }"
             @click="ui.toggleChange('returning')"
           >
@@ -327,14 +312,6 @@ function open(item: Item) {
             @click="ui.toggleChange('diff')"
           >
             改动 <em>{{ stats.diff }}</em>
-          </button>
-          <button
-            type="button"
-            class="chip removed"
-            :class="{ active: ui.changes.includes('removed') }"
-            @click="ui.toggleChange('removed')"
-          >
-            移除 <em>{{ stats.removed }}</em>
           </button>
         </div>
 
@@ -671,6 +648,7 @@ h1 {
   }
 }
 </style>
+
 
 
 

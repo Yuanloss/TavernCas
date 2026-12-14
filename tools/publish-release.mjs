@@ -106,7 +106,7 @@ async function main() {
 
   const app = {
     version,
-    notes: process.env.TAVERNCAS_NOTES || '0.7.13：37.2.3 数据整理、饰品大小、时空扭曲移除分类、英雄技能费用与衍生牌图片。',
+    notes: process.env.TAVERNCAS_NOTES || '0.7.14：37.2 → 37.2.2 改动、回归、卡图对比与禁用标记。',
   };
   for (const p of packages) {
     const stat = await fs.stat(p.file);
@@ -160,4 +160,5 @@ main().catch((e) => {
   console.error(e);
   process.exit(1);
 });
+
 

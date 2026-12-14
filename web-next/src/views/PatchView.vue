@@ -84,10 +84,8 @@ const visibleNav = computed(() =>
 const summaryChips = computed(() => {
   const s = hsbg.value?.summary || {};
   const items: Array<[string, string, number]> = [
-    ['new', '新增', s.added || 0],
     ['new', '回归', s.returning || 0],
     ['text', '改动', s.changed || 0],
-    ['down', '移除', s.removed || 0],
   ];
   return items;
 });
@@ -243,6 +241,7 @@ onMounted(async () => {
             <img :src="`/data/images/${c.id}-n.webp`" :alt="c.name" loading="lazy" />
             <span class="flag" :class="changeOf(c).cls">{{ changeOf(c).label }}</span>
             <span v-if="c.tier" class="badge">{{ c.tier }}★</span>
+            <span v-if="c.disabled" class="flag down">禁</span>
             <span class="cap">{{ c.name }}</span>
           </button>
         </div>
@@ -274,15 +273,18 @@ onMounted(async () => {
           <span class="flag" :class="changeOf(selected).cls">{{ changeOf(selected).label }}</span>
           <span>{{ typeLabel(selected.cardType) }}</span>
           <span v-if="stats(selected)">{{ stats(selected) }}</span>
+          <span v-if="selected.disabled" class="flag down">禁 · {{ selected.disabledReason }}</span>
+          <span v-if="selected.armorSolo != null" class="badge">护甲 {{ selected.armorSolo }} / {{ selected.armorDuos }}</span>
+          <span v-if="selected.cost != null && selected.cost !== ''" class="badge">费用 {{ selected.cost }}</span>
           <span v-for="r in selected.minionTypes || []" :key="r">{{ RACE_ZH[String(r).toUpperCase()] || r }}</span>
           <span v-for="k in selected.keywords || []" :key="k" class="kw">{{ KW_ZH[k] || k }}</span>
         </div>
         <p class="text">{{ plain(selected.text) || '（无描述）' }}</p>
         <div v-if="diffText(selected)" class="diff">
-          <h4>改动前（37.0.3）</h4>
+          <h4>改动前（37.2）</h4>
           <p class="old">{{ diffText(selected)?.before }}</p>
           <p v-if="oldStats(selected)" class="old">{{ oldStats(selected) }}</p>
-          <h4>改动后（37.2）</h4>
+          <h4>改动后（37.2.2）</h4>
           <p>{{ diffText(selected)?.after }}</p>
         </div>
         <p v-if="selected.tip" class="muted tip">{{ selected.tip }}</p>
@@ -655,5 +657,6 @@ h1 {
   }
 }
 </style>
+
 
 

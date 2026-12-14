@@ -404,7 +404,7 @@ async function buildLists(url) {
   const diff = diffSnapshots(current, baseCards, olderCards);
 
   // 官方接口只给当前卡池，diff 判不出「本次移除/回归」；用公告/社区数据补齐
-  const patchData = await libReadJson(path.join(DATA, 'meta', 'community-37.2.json'), {});
+  const patchData = await libReadJson(path.join(DATA, 'meta', 'community-37.2.2.json'), {});
   const removedIndex = await libReadJson(path.join(DATA, 'meta', 'removed-index.json'), []);
   const removedRows = Array.isArray(removedIndex) ? removedIndex : [];
   const hs = await hsIndex();
@@ -426,7 +426,7 @@ async function buildLists(url) {
       };
     });
   }
-  const overrides = await libReadJson(path.join(DATA, 'meta', 'overrides.json'), {});
+  const overrides = await libReadJson(path.join(DATA, 'meta', 'overrides-37.2.2.json'), {});
   const returningIds = new Set(Object.entries(overrides)
     .filter(([, v]) => v && (v.isReturning === true || (typeof v.status === 'string' && v.status.includes('回归'))))
     .map(([id]) => Number(id)));
@@ -772,7 +772,7 @@ async function handler(req, res) {
 
   if (p === '/api/import') {
     if (req.method !== 'POST') {
-      const ov = await libReadJson(path.join(DATA, 'meta', 'overrides.json'), {});
+      const ov = await libReadJson(path.join(DATA, 'meta', 'overrides-37.2.2.json'), {});
       const custom = await libReadJson(path.join(DATA, 'meta', 'custom.json'), {});
       return send(res, 200, JSON.stringify({
         overrides: Object.keys(ov).length,
@@ -783,7 +783,7 @@ async function handler(req, res) {
     const body = await readBody(req);
     const mode = body.mode === 'cards' ? 'cards' : 'overrides';
     if (mode === 'overrides') {
-      const file = path.join(DATA, 'meta', 'overrides.json');
+      const file = path.join(DATA, 'meta', 'overrides-37.2.2.json');
       const current = await libReadJson(file, {});
       const incoming = body.payload && typeof body.payload === 'object' ? body.payload : {};
       let count = 0;
@@ -818,17 +818,17 @@ async function handler(req, res) {
   }
 
   if (p === '/api/changed-cards') {
-    const data = await libReadJson(path.join(DATA, 'meta', 'changed-cards-37.2.json'), { cards: [] });
+    const data = await libReadJson(path.join(DATA, 'meta', 'changed-cards-37.2.2.json'), { cards: [] });
     return send(res, 200, JSON.stringify(data));
   }
 
   if (p === '/api/changes') {
-    const changes = await libReadJson(path.join(DATA, 'meta', 'changes-37.2.json'), { entries: [] });
+    const changes = await libReadJson(path.join(DATA, 'meta', 'changes-37.2.2.json'), { entries: [] });
     return send(res, 200, JSON.stringify(changes));
   }
 
   if (p === '/api/overrides') {
-    return send(res, 200, await fs.readFile(path.join(DATA, 'meta', 'overrides.json'), 'utf8').catch(() => '{}'));
+    return send(res, 200, await fs.readFile(path.join(DATA, 'meta', 'overrides-37.2.2.json'), 'utf8').catch(() => '{}'));
   }
 
   if (p === '/api/heroes') {
@@ -836,13 +836,13 @@ async function handler(req, res) {
   }
 
   if (p === '/api/hsbg') {
-    const data = await libReadJson(path.join(DATA, 'meta', 'hsbg-37.2.json'), null);
+    const data = await libReadJson(path.join(DATA, 'meta', 'hsbg-37.2.2.json'), null);
     if (!data) return send(res, 404, '{"error":"hsbg data not found"}');
     return send(res, 200, JSON.stringify(data));
   }
 
   if (p === '/api/patch') {
-    const patchFile = path.join(DATA, 'meta', 'community-37.2.json');
+    const patchFile = path.join(DATA, 'meta', 'community-37.2.2.json');
     const data = await libReadJson(patchFile, {});    const cards = data.cards || {};
     const hs = await hsIndex();
     const removedIndex = await libReadJson(path.join(DATA, 'meta', 'removed-index.json'), []);
@@ -884,6 +884,10 @@ async function handler(req, res) {
   }
 
   if (p === '/api/lists') {
+    if (!url.searchParams.get('v')) {
+      const fixed = await libReadJson(path.join(DATA, 'meta', 'lists-37.2.2.json'), null);
+      if (fixed) return send(res, 200, JSON.stringify(fixed));
+    }
     return send(res, 200, JSON.stringify(await buildLists(url)));
   }
 
@@ -1045,4 +1049,5 @@ server.listen(PORT, '127.0.0.1', () => {
   log('TavernCas 已启动 http://127.0.0.1:' + PORT + '/ · 数据目录 ' + DATA);
   if (OPEN) openWindow();
 });
+
 

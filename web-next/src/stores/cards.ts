@@ -124,7 +124,6 @@ export const useCardsStore = defineStore('cards', () => {
     if (o?.isReturning) return 'returning';
     if (o?.status === '移除') return 'removed';
     if (changedMap.value.has(c.id)) return 'diff';
-    if (c.type === '饰品' && isDiffBase(c)) return 'diff';
     return null;
   }
 
@@ -140,27 +139,14 @@ export const useCardsStore = defineStore('cards', () => {
     const out: ChangeTag[] = [];
     if (o?.isNew) out.push('new');
     if (o?.isReturning) out.push('returning');
-    if (changedMap.value.has(c.id) || (c.type === '饰品' && isDiffBase(c))) out.push('diff');
+    const entry = changedMap.value.get(c.id);
+    if (entry && entry.changeType !== 'returning') out.push('diff');
     return [...new Set(out)];
   }
 
   function diffOf(card: Card) {
     const entry = changedMap.value.get(card.id);
-    if (entry) return entry;
-    if (isDiffBase(card)) {
-      const b = baseMap.value.get(card.id)!;
-      return {
-        id: card.id,
-        name: card.name,
-        before: b.text,
-        after: card.text,
-        oldStats: [b.tier, b.attack, b.health],
-        newStats: [card.tier, card.attack, card.health],
-        changesDetail: [],
-        note: '按 37.0.3 基线对比',
-      } as ChangedEntry;
-    }
-    return null;
+    return entry && entry.changeType !== 'returning' ? entry : null;
   }
 
   function scopeOf(key: TabKey): Array<Card | PoolCard> {

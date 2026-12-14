@@ -1,0 +1,988 @@
+{
+ "patch": "37.2.2",
+ "source": "https://hs.blizzard.cn/news/24323167/index.html",
+ "categories": [
+  "随从改动",
+  "酒馆法术改动",
+  "英雄与护甲",
+  "时空扭曲改动",
+  "回归卡",
+  "禁用卡"
+ ],
+ "glossary": "",
+ "entries": [
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "艾德温·范克里夫",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 57633,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "迦拉克隆",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 57635,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "挂机的阿凯",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 57944,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "巫妖巴兹亚尔",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 58044,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "克苏恩",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 58535,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "疯狂金字塔",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 59831,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "巨狼戈德林",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 59955,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄与护甲",
+   "name": "雷诺·杰克逊",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 60212,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "奥术守护者卡雷苟斯",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 60630,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "阿莱克丝塔萨",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 61488,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "阿兰娜·逐星",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 61910,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "巨大的金刚鹦鹉",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 62230,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "格雷布",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 67553,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "路霸野猪人",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 70157,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "洛卡拉",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 70838,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "塔姆辛·罗姆",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 74646,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "奥妮克希亚",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 82110,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "希尔瓦娜斯·风行者",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 89293,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "虚空幼龙",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 92397,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "辛多雷直射手",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 95286,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "哼鸣蜂鸟",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 98939,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "大地母亲之眼",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 100601,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "风暴之王托里姆",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 103477,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "星元自动机",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 108432,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "雷鸣憎恶",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 113156,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "古墓捣蛋鬼",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 114379,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "混响幼龙",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 116023,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "森林之王塞纳留斯",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 116920,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "吉姆·雷诺",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 118509,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "阿塔尼斯",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 118510,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "冲浪的希尔梵",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 119994,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "自动装配机",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 120025,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "刀锋女王凯瑞甘",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 120358,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "戈姆蛴食客",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 120689,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "灰烬腐蚀者",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 121687,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "空军上将罗杰斯",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 122516,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "圣洁庇护",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 122899,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "幼体水波",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 126169,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "疫病行尸",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 126451,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "乘借东风",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 126909,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "石器时代顽石",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 126959,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "最后的生物",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 127109,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "米罗克",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 129173,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "虚空幼犬训练师",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 130078,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "刺背恶霸",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 130145,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "大地之歌萨满祭司",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 130149,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "深潜巨兽",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 130711,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "疑之影",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 131716,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "恶魔干扰者",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 132901,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "财宝鹦鹉",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 132987,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "孢林卵怪",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 133104,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "德雷阿佳丝",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134502,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "着魔的工匠",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134513,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "强韧地狱犬",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134521,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "小鬼大帝",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134527,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "裂地元素",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134539,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "原型构筑机",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134547,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "自由斗士",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134577,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "虚触大地祭司",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134579,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "无畏的冒险者",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134581,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "顽强的棘刺女巫",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134585,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "萨隆邪铁巨怪",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134589,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "地穴爬行者",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134595,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "虚空祭神复制师",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 134693,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "电涌圣洁庇护机",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 135013,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "明光生成机",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 135023,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "观潮元素",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 135215,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "邪恶仪式",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 135260,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "灰雾渗透者",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 135473,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "被缚的影魔",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 135914,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "神殿守卫",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136053,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "戈德林的祝福",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136104,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "蛙鸣魔法师",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136110,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "罗缇，魔暴龙形态",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136112,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "年迈的枭兽",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136129,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 英雄护甲",
+   "name": "伊特努丝",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136236,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "豪壮的火炮手",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136262,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "粘稠软泥怪",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136344,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 改动",
+   "name": "多面乐师",
+   "detail": "37.2 → 37.2.2",
+   "cardId": 136346,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 回归",
+   "name": "魔网浮灵",
+   "detail": "37.2.2 回归",
+   "cardId": 130294,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 回归",
+   "name": "奥术吸收",
+   "detail": "37.2.2 回归",
+   "cardId": 130311,
+   "hasImage": true
+  },
+  {
+   "category": "37.2.2 回归",
+   "name": "空气投球手",
+   "detail": "37.2.2 回归",
+   "cardId": 133455,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲废料铁匠",
+   "detail": "",
+   "cardId": 135966,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲暮光截击飞龙",
+   "detail": "",
+   "cardId": 136447,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲通灵师",
+   "detail": "",
+   "cardId": 136264,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲挑食魔犬",
+   "detail": "",
+   "cardId": 136443,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲地卜师",
+   "detail": "",
+   "cardId": 127430,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲雏龙走私商",
+   "detail": "",
+   "cardId": 126754,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲混响幼龙",
+   "detail": "",
+   "cardId": 136445,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲增生体",
+   "detail": "",
+   "cardId": 136274,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲戈德林",
+   "detail": "",
+   "cardId": 128111,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲雷霆骑士",
+   "detail": "",
+   "cardId": 135896,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲战争食尸鬼",
+   "detail": "",
+   "cardId": 127443,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲基材元素",
+   "detail": "",
+   "cardId": 127647,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲融合巨怪",
+   "detail": "",
+   "cardId": 136139,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲虚空构造体",
+   "detail": "",
+   "cardId": 135898,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲未来的斗士",
+   "detail": "",
+   "cardId": 136409,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲腐质",
+   "detail": "",
+   "cardId": 136272,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲氏族训练官",
+   "detail": "",
+   "cardId": 135908,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲士兵",
+   "detail": "",
+   "cardId": 136266,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲回溯者",
+   "detail": "",
+   "cardId": 127539,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲真菌学家",
+   "detail": "",
+   "cardId": 136342,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲公爵",
+   "detail": "",
+   "cardId": 136270,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲米罗克",
+   "detail": "",
+   "cardId": 136064,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲巨蜥",
+   "detail": "",
+   "cardId": 127126,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲柔术鱼人",
+   "detail": "",
+   "cardId": 135912,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲清理机器人",
+   "detail": "",
+   "cardId": 136276,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲摩拉克力斯",
+   "detail": "",
+   "cardId": 127181,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲爵士乐手",
+   "detail": "",
+   "cardId": 127431,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲吹笛人",
+   "detail": "",
+   "cardId": 127096,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲土狼",
+   "detail": "",
+   "cardId": 127714,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲旅行者",
+   "detail": "",
+   "cardId": 127962,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲健身肌器人",
+   "detail": "",
+   "cardId": 135007,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲奈利的船",
+   "detail": "",
+   "cardId": 127556,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲寻宝鱼人",
+   "detail": "",
+   "cardId": 126351,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲的雷",
+   "detail": "",
+   "cardId": 127790,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲强盗",
+   "detail": "",
+   "cardId": 127868,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲海玻璃",
+   "detail": "",
+   "cardId": 127167,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲恩佐斯的子嗣",
+   "detail": "",
+   "cardId": 136290,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲转化者",
+   "detail": "",
+   "cardId": 136284,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲克熙尔",
+   "detail": "",
+   "cardId": 136280,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲啮笼鼠",
+   "detail": "",
+   "cardId": 136238,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲刃豹",
+   "detail": "",
+   "cardId": 136024,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲阿努巴拉克",
+   "detail": "",
+   "cardId": 126584,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲摇滚堕落者",
+   "detail": "",
+   "cardId": 136433,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲基尔加丹",
+   "detail": "",
+   "cardId": 127780,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲解译者",
+   "detail": "",
+   "cardId": 127739,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲食尸卡布拉",
+   "detail": "",
+   "cardId": 128044,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲佩吉",
+   "detail": "",
+   "cardId": 127508,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲小鬼渗透者",
+   "detail": "",
+   "cardId": 126560,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲劫掠者",
+   "detail": "",
+   "cardId": 126578,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲丛林狮王",
+   "detail": "",
+   "cardId": 126548,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲惊涛鱼人",
+   "detail": "",
+   "cardId": 126574,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲诺米",
+   "detail": "",
+   "cardId": 126514,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲大恶魔",
+   "detail": "",
+   "cardId": 126558,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲坚忍野猪",
+   "detail": "",
+   "cardId": 136133,
+   "hasImage": true
+  },
+  {
+   "category": "时空扭曲改动",
+   "name": "时空扭曲异变",
+   "detail": "",
+   "cardId": 126398,
+   "hasImage": true
+  },
+  {
+   "category": "禁用卡",
+   "name": "时空扭曲虚空祭神师",
+   "detail": "战棋双打禁用",
+   "cardId": 136286,
+   "hasImage": true
+  },
+  {
+   "category": "禁用卡",
+   "name": "时空扭曲弹跳鱼",
+   "detail": "英雄技能来自沃恩、雷诺、泽里克、伊特努丝、米罗克或希尔瓦娜斯时禁用",
+   "cardId": 127129,
+   "hasImage": true
+  }
+ ]
+}

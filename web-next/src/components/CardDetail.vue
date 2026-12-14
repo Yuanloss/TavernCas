@@ -6,7 +6,7 @@ import { useCompareStore } from '../stores/compare';
 import { useProjectionStore } from '../stores/projection';
 import { imgUrl, poolImgUrl } from '../api/local';
 import { asset } from '../utils/asset';
-import type { Card, PoolCard } from '../types';
+import type { Card, ChangedEntry, PoolCard } from '../types';
 import CommentSection from './CommentSection.vue';
 import ReviewBox from './ReviewBox.vue';
 import Lightbox from './Lightbox.vue';
@@ -70,7 +70,32 @@ const artist = computed(() => (raw.value as Card).artist || '');
 const hasGold = computed(() => cards.hasGold(id.value));
 const removed = computed(() => !isPool.value && !!(raw.value as Card).removed);
 const tag = computed(() => cards.tagOf(raw.value));
-const diff = computed(() => (!isPool.value && !removed.value ? cards.diffOf(raw.value as Card) : null));
+const diff = computed(() => {
+  if (isPool.value) {
+    const p = raw.value as PoolCard;
+    if (!p.before && !p.changesDetail?.length) return null;
+    return {
+      id: p.dbfId,
+      name: p.name,
+      before: p.before || p.text,
+      after: p.text,
+      oldStats: [p.oldTier ?? 0, p.oldAttack ?? null, p.oldHealth ?? null],
+      newStats: [p.tier || 0, p.attack, p.health],
+      changesDetail: p.changesDetail || [],
+      beforeImageId: p.dbfId,
+      afterImageId: p.dbfId,
+      note: p.note || '37.2 → 37.2.2',
+    } as ChangedEntry;
+  }
+  return !removed.value ? cards.diffOf(raw.value as Card) : null;
+});
+const displayCost = computed(() => {
+  const rawCost = (raw.value as Card).cost ?? (raw.value as PoolCard).cost;
+  if (rawCost === null || rawCost === undefined || rawCost === '') return null;
+  const n = Number(rawCost);
+  return Number.isFinite(n) ? n : null;
+});
+
 const lightboxOpen = ref(false);
 const showRelated = ref(false);
 
@@ -263,7 +288,7 @@ function onImgError() {
 }
 
 function fieldLabel(f: string) {
-  return f === 'text' ? '描述' : f === 'attack' ? '攻击' : f === 'health' ? '生命' : f === 'tier' ? '星级' : f;
+  return f === 'text' ? '描述' : f === 'attack' ? '攻击' : f === 'health' ? '生命' : f === 'tier' ? '星级' : f === 'cost' ? '费用' : f === 'armorSolo' ? '护甲（单打）' : f === 'armorDuos' ? '护甲（双打）' : f;
 }
 function hideImg(e: Event) {
   (e.target as HTMLImageElement).style.display = 'none';
@@ -321,6 +346,8 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
 
         <div class="badges">
           <span class="badge">{{ typeLabel }}</span>
+          <span v-if="(raw as Card).disabled || (raw as PoolCard).disabled" class="badge disabled-badge" :title="(raw as Card).disabledReason || (raw as PoolCard).disabledReason || '禁用'">禁</span>
+          <span v-if="(raw as Card).armorSolo != null || (raw as PoolCard as any).armorSolo != null" class="badge armor-badge">护甲 {{ (raw as Card).armorSolo ?? (raw as any).armorSolo }} / {{ (raw as Card).armorDuos ?? (raw as any).armorDuos }}</span>
           <span v-if="owner" class="badge hero-badge">英雄：{{ owner }}</span>
           <span v-if="tier" class="badge tier-badge">
             <img :src="asset(`tiers/${tier}.png`)" :alt="`${tier}星`" />{{ tier }} 星
@@ -348,6 +375,8 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
             </button>
           </div>
         </div>
+
+        <div v-if="displayCost !== null" class="cost-line">费用 {{ displayCost }} 枚铸币</div>
 
         <div v-if="typeLabel === '随从'" class="stats">
           <span class="atk">{{ attack ?? '?' }}</span>
@@ -426,15 +455,15 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
         </div>
 
         <div v-if="diff" class="diffbox">
-          <h3>改动详情（37.0.3 → 37.2）</h3>
+          <h3>改动详情（37.2 → 37.2.2）</h3>
           <div v-if="diffImages" class="diff-imgs">
             <figure>
               <img :src="diffImages.before" alt="改动前" @error="hideImg" />
-              <figcaption>改动前 37.0.3</figcaption>
+              <figcaption>改动前 37.2</figcaption>
             </figure>
             <figure>
               <img :src="diffImages.after" alt="改动后" @error="hideImg" />
-              <figcaption>改动后 37.2</figcaption>
+              <figcaption>改动后 37.2.2</figcaption>
             </figure>
           </div>
           <div v-for="s in diffStats" :key="s.label" class="diff-row">
@@ -451,7 +480,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
               <span class="new">{{ plain(d.newValue) || '—' }}</span>
             </div>
           </div>
-          <div v-else-if="diffText" class="diff-text">
+          <div v-if="diffText" class="diff-text">
             <p class="old">{{ diffText.before }}</p>
             <p class="arrow">→</p>
             <p class="new">{{ diffText.after }}</p>
@@ -642,6 +671,19 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+}
+.badge.disabled-badge {
+  color: #ffd7d7;
+  border-color: rgba(255,145,145,.7);
+  background: rgba(120,28,32,.45);
+}
+.badge.armor-badge {
+  color: var(--gold-2);
+}
+.cost-line {
+  margin: 8px 0 4px;
+  color: var(--gold-2);
+  font-size: 13px;
 }
 .badge {
   font-size: 11px;
@@ -1035,6 +1077,9 @@ h2 {
   }
 }
 </style>
+
+
+
 
 
 

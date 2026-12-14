@@ -18,6 +18,8 @@ const props = defineProps<{
   note?: string;
   compared?: boolean;
   removed?: boolean;
+  disabled?: boolean;
+  disabledReason?: string;
   picking?: boolean;
 }>();
 
@@ -61,6 +63,7 @@ const rightTag = computed(() => (tagList.value.length > 1 ? tagList.value[1] : '
       </div>
       <span v-if="leftTag" class="tag tag-left" :class="'tag-' + leftTag">{{ TAG_LABEL[leftTag] }}</span>
       <span v-if="rightTag" class="tag tag-right" :class="'tag-' + rightTag">{{ TAG_LABEL[rightTag] }}</span>
+      <span v-if="disabled" class="tag tag-disabled" :title="disabledReason || '禁用'">禁</span>
       <span v-if="note" class="note">{{ note }}</span>
       <span v-if="picking" class="pick-mark" :class="{ on: compared }">{{ compared ? '✓' : '+' }}</span>
     </div>
@@ -166,6 +169,16 @@ const rightTag = computed(() => (tagList.value.length > 1 ? tagList.value[1] : '
   padding: 1px 6px;
   border-radius: 999px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+.tag-disabled {
+  top: 6px;
+  right: 6px;
+  left: auto;
+  background: rgba(120, 28, 32, 0.92);
+  color: #ffd7d7;
+  border: 1px solid rgba(255, 145, 145, 0.7);
+  font-size: 12px;
+  z-index: 3;
 }
 .tag-left {
   left: 6px;
